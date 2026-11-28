@@ -1289,5 +1289,29 @@
    "differs": "Format (qadamlar ham, varaqlash ham emas: har deka uchun butun kadr rangi almashadi), ochilish (slayd emas, katta savol; slaydlar pastda kichik yelpig‘ich), ko‘rinish (to‘q siyoh + uch rang nuri, keyin koinot / suv / krem olamlari — oldingi och qog‘oz va firuza fonlardan farqli), shrift (Space Grotesk — 19b dan beri birinchi marta), tovush (calm C-major 64 bpm, birinchi marta root 48; faqat ikki yumshoq swipe), dekalar (quyosh, suv, marketing — birinchi marta)"
   },
   "measured_at": "2026-11-28T14:29:34+00:00"
+ },
+ {
+  "name": "20261128-1930-V20261128c",
+  "published_at": "2026-11-28T14:33:36+00:00",
+  "style": "custom",
+  "hook": "V20261128c",
+  "gifts": [
+   "icecream-192500"
+  ],
+  "slot_hour": 19,
+  "seconds": 19.35,
+  "media_id": "18360897898168309",
+  "permalink": "https://www.instagram.com/reel/DgSemJZO8cj/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261128c",
+  "concept": {
+   "title": "Uch shar",
+   "hook": "Birinchi kadr — och binafsha (lilac) fonda, sekin aylanuvchi qaymoq-spiral ustida ulkan uch sharli Ice Cream (pushti, sariq, shokolad); tepada markazda malina pill \"Telegram NFT sovg‘a ijarasi\" va \"Kuniga 750 so‘m\" (Lilita One 196 px); 0,5 s da gift o‘z animatsiyasida pushti sharni tishlab yeydi, chapdagi uch nuqtali shar o‘lchagichdan pushti nuqta o‘chadi",
+   "format": "Tishlam bilan varaqlanadigan ro‘yxat (yangi): har yangi matn bloki giftning bitta sharini yeyishi bilan keladi — pushti (0,5 s), sariq (4,8 s, \"Ice Cream / Beanie belgisi — atigi 0,5%\"), shokolad (8,3 s, faqat tayoqcha qoladi), 9,4 s da muzqaymoq yana butun bo‘lib sakrab qaytadi — \"Profilingizda turadi / 3 kundan 30 kungacha\"; keyin narx, bot va havola. Fondagi uch rangli dog‘ va chapdagi o‘lchagich har tishlamda bo‘shaydi va tiklanishda gullaydi. Captionda izohga savol",
+   "why": "So‘nggi uch gift posti (27a \"Qadoq\" 41,5% / 5,2 s, 27c \"Vitrina\" 44% / 5,0 s, 28a \"Muz\" 42,9% / 6,1 s) eng barqaror seriya: uchalasida 0-kadrda mahsulot va narx yirik, gift ulkan va yagona yorqin obyekt, birinchi soniyada gift bilan jismoniy voqea sodir bo‘ladi, keyin uchta tinch blok. Uchchalasi ham shirinlik gifti — sabab gift oilasida bo‘lishi ham mumkin (ishonch past). Shu sababli birinchi soniyadagi voqea saqlandi (bu safar qopqoq emas, giftning o‘z tishlami), qolgani o‘zgartirildi. Ulashish/saqlash hamon 0: tomosha yaxshi, harakat yo‘q — captionda oddiy savol (qaysi shar?) izoh uchun sinov. Ice Cream #192500 hech qachon yolg‘iz ko‘rsatilmagan.",
+   "differs": "Format (har blok tishlam bilan keladi, gift tiklanadi — yangi), tartib (matn tepada markazda x = 470 bo‘yicha tekislangan, avvalgilar chapga tekis edi), ko‘rinish (och lilac + aylanuvchi qaymoq-spiral + uch rangli yumshoq dog‘lar + shar o‘lchagich — yangi), palitra (lilac + malina + shokolad siyoh), shrift (Lilita One — 18f dan beri birinchi marta), matn harakati (\"qaymoq tomchisi\" — yuqoridan cho‘zilib tushib tebranadi), tovush (yangi nibble.wav, calm D♭-major 74 bpm)"
+  }
  }
 ]
