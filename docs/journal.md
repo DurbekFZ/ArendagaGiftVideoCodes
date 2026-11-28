@@ -1464,3 +1464,50 @@ shrift yo‘q. Matn pastdan ko‘tarilib kiradi (3 kadr stagger), pastga cho‘k
 chetlab o‘tadi). Musiqa: `calm`, 64 bpm, C-major (root 48, birinchi marta), seed 613, `bed_V20261128b`, ovoz 0,28. Tovush: swipe.wav 2 marta
 juda past (birinchi olam va yakun). Ovoz: yo‘q. Dekalar: quyosh 01/03, suv 01/03, marketing 01/02. Keyingi taqdimot videosi uchun: siyoh fon +
 uch nur, "Ertaga taqdimotmi?" ochilishi, olam almashinuvi, qidiruv maydoni, Space Grotesk ni takrorlamang.
+
+## 2026-11-28 — V20261128c "Uch shar"
+
+**Tahlil (2026-11-28 14:18 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari 126b, 127b, 128b solishtirilmadi; `metrics_error` yo‘q).**
+So‘nggi uchta gift posti — 18-noyabrdan beri eng barqaror seriya: 27a "Qadoq" 132 ko‘rish / o‘tkazib yuborish 42% / o‘rtacha tomosha 5,2 s, 27c "Vitrina"
+123 / 44% / 5,0 s, 28a "Muz" (~8,5 soat) 125 / 42,9% / 6,1 s (18,7 s video). Ulardan oldingi 60–90% lik postlar: 25b "Suzani" 90,8% / 1,7 s,
+26c "Fokus" 63,7% / 3,5 s, 24a 73,3%, 24b 65%. Ko‘rishlar hamon 105–145 oralig‘ida (qamrov o‘smayapti), like 0–1, gift postlarida saqlash va ulashish
+hamon 0; obunachi 3 (o‘zgarmagan). Qiziq: taqdimot posti 128b (88% o‘tkazib yuborish) 2 marta ulashildi — sahifadagi birinchi ulashishlar.
+**Uchtasi birinchi soniyada nima qiladi (ishonch o‘rtacha-past, 3 post):** 0-kadrda tepada yirik "Telegram NFT sovg‘a ijarasi / Kuniga 750 so‘m",
+gift juda katta (quti 1150–1300 px) va kadrdagi yagona yorqin obyekt, fon bir oilali (gift ranglaridan), naqshsiz; 0,2–0,9 s ichida gift bilan
+jismoniy voqea yuz beradi (qadoq yirtiladi, shisha qopqoq ko‘tariladi, muz sinadi), bitta yumshoq tovush bilan; keyin uchta tinch blok (nodirlik,
+3–30 kun, narx + bot), ≤ 7 so‘z, ovozsiz. 25b va 26c da 0-kadr bezakli/to‘q edi va birinchi soniyada gift bilan hech narsa bo‘lmagan. Lekin uchala
+yaxshi post ham shirinlik gifti (Ice Cream, Whip Cupcake, Vice Cream) — sabab gift oilasida bo‘lishi ham mumkin, buni ajratib bo‘lmaydi.
+Endi tomosha qoniqarli, yetishmayotgani — qamrov va harakat (izoh, ulashish, obuna).
+
+**Gift tanlovi.** Ice Cream #192500 — hech qachon yolg‘iz ko‘rsatilmagan (faqat 16f va 20b da boshqalar bilan). Trio Scoop modeli 3%, Dark Green fon 1,5%,
+Beanie belgisi 0,5%; kuniga 750 so‘m (katalogdan, available). Holiday Drink #3492 (modeli "Crystal Shot") yana olinmadi.
+
+**G‘oya.** Uch shar — tishlam bilan varaqlanadigan ro‘yxat. 0-kadr: och lilac fon, sekin aylanuvchi qaymoq-spiral nurlari, gift ortida uchta
+yumshoq rangli dog‘ (pushti, sariq, kakao) va iliq oq nur; tepada markazda (x = 470) malina pill "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 750 so‘m"
+(Lilita One 196 px); pastda ulkan uch sharli Ice Cream (quti 1150, markaz 470,1170); chapda uch nuqtali "shar o‘lchagich". 0,5 s da gift o‘z
+animatsiyasida pushti sharni yeydi (nibble.wav, ushoqlar uchadi, o‘lchagichdagi pushti nuqta va pushti dog‘ so‘nadi). 4,8 s "Ice Cream / Beanie
+belgisi — atigi 0,5%" bilan sariq shar yeyiladi; 8,3 s shokolad shar ham — faqat tayoqcha; 9,4 s muzqaymoq sakrab butun qaytadi (malina halqa,
+dog‘lar va nuqtalar gullaydi, hover.wav juda past) — "Profilingizda turadi / 3 kundan 30 kungacha"; 13,7 s narx, 14,9 s @ArendagaGiftBot va
+"↑ Havola profilda". Matn "qaymoq tomchisi" bo‘lib kiradi (yuqoridan cho‘zilib tushadi, tebranib to‘xtaydi), pastga tushib chiqadi. 19,3 s, ovozsiz.
+**Harakat sinovi:** captionda "Sizga qaysi shar yoqadi: pushti, sariq yoki shokolad? Izohda yozing" — izoh soni 0 dan qo‘zg‘aladimi, kuzating.
+
+**Gift haqida muhim.** Trio Scoop Lottie (60 fps, 180 kadr = 3 s): video-kadrlarda 0 butun (diagonal, to‘g‘ri qaraydi); ~15 pushti tishlam,
+30 pushti yo‘q; ~48 sariq tishlam, 62 sariq yo‘q; ~80 shokolad tishlam, 89 faqat tayoqcha va yarim kosa. Bu modelda shar qayta to‘lmaydi
+(loop sakraydi) — shuning uchun pozalar `<Freeze>` bilan boshqarildi. Diqqat: `<Freeze frame>` kompozitsiya uzunligidan katta kadrni
+qisib qo‘yadi (28-noyabrdagi "Freeze ishlamadi" kuzatuvining sababi shu bo‘lishi mumkin: sinov kompozitsiyasi qisqa edi). Bar qutining
+~30–76% kengligi, ~20–80% balandligi; videoda o‘ng chekka x ≈ 770, tayoqcha uchi y ≈ 1515.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,2 s; blok A (6 so‘z) 5,0–8,7 s (3,8 s); blok B (6 so‘z) 9,8–13,1 s (3,6 s); narx 14,1–19,3 s (5,2 s),
+bot va havola 15,4–19,3 s (3,9 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. "750 so‘m" o‘ng cheti x ≈ 840.
+
+**Nimani kuzatish kerak.** 0,5 s dagi tishlam (qopqoq emas, giftning o‘z harakati) o‘tkazib yuborishni ≈ 42–44% da ushlaydimi; yorug‘ lilac fon;
+captiondagi savolga izoh keladimi. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: har blok giftning bir sharini yeyishi bilan keladi, gift tiklanadi (yangi). Tartib: matn tepada,
+x = 470 bo‘yicha markazga tekislangan (yangi), gift pastda. Ko‘rinish: och lilac gradient (#f3edff → #e2d6fb → #cbb9f1), aylanuvchi qaymoq-spiral
+(konik nurlar), uch rangli xira dog‘lar, iliq oq nur, uch nuqtali o‘lchagich, ushoqlar, malina halqa. Palitra: fon — lilac (pushti sharga analog,
+sariqqa split-komplementar); urg‘u — malina #d93a8e; neytral — shokolad siyoh #3a1b10 va krem #fff8ef; shar ranglari faqat o‘lchagich va dog‘larda.
+Shrift: Lilita One (18f dan beri) + Manrope 800. Matn harakati: "qaymoq tomchisi" squash-and-stretch. Musiqa: `calm`, 74 bpm, D♭-major (root 49),
+seed 733, `bed_V20261128c`, past ovozda. Yangi tovush `pipeline/audio.py` da: `nibble.wav` (yumshoq muzqaymoqni tishlash, xirillashsiz, 2 marta,
+ikkinchisi pastroq); hover.wav 1 marta juda past. Ovoz: yo‘q. Keyingi video uchun: lilac + malina, konik spiral, shar o‘lchagich, Lilita One,
+"tomchi" kirishni takrorlamang; uch shirinlik postidan keyin shirinlik bo‘lmagan giftni sinash kerak (oila ta’sirini ajratish uchun).

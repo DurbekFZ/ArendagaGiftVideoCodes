@@ -682,6 +682,15 @@ def icecrack():
     save("icecrack.wav", lowpass(track, 2600))
 
 
+def nibble():
+    """A soft bite into a scoop of soft ice cream: a muffled, wet little "nom" with no crunch (about 0.25 s)."""
+    x = t(0.25)
+    noise = lowpass(rng.standard_normal(len(x)), 1400) - lowpass(rng.standard_normal(len(x)), 250) * 0.3
+    env = np.minimum(1, x / 0.012) * np.exp(-x * 18)
+    body = np.sin(2 * np.pi * np.cumsum(210 - 90 * np.minimum(1, x / 0.08)) / SR) * np.exp(-x * 22) * 0.45
+    save("nibble.wav", lowpass(noise * env * 0.5 + body * np.minimum(1, x / 0.006), 2200) * 0.8)
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -811,6 +820,8 @@ def ensure():
         lift()
     if not (OUT / "icecrack.wav").exists():
         icecrack()
+    if not (OUT / "nibble.wav").exists():
+        nibble()
 
 
 if __name__ == "__main__":
