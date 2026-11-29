@@ -1553,3 +1553,37 @@ Shrift: Paytone One (24b dan beri) + Manrope 800. Matn harakati: o‘ngdan −5�
 o‘zi chiziladi. Musiqa: `calm`, 62 bpm, A-major (root 57), seed 857, `bed_V20261129a`, past ovozda. Yangi tovush `pipeline/audio.py` da: `surf.wav`
 (kichik dengiz to‘lqini kelib qaytishi — past filtrlangan shovqin, ohangsiz, jaranglamaydi; 2 marta, ikkinchisi pastroq). Ovoz: yo‘q. Keyingi video
 uchun: shaftoli + kobalt, retro chiziqli quyosh, qatlamli dengiz, Paytone One, "sirpanib kirish" ni takrorlamang.
+
+## 2026-11-29 — V20261129b "Qaysi fandan?" (@TaqdimotKerakBot, to‘rtinchi video)
+
+**Tahlil (2026-11-29 05:30 UTC o‘lchovi; faqat taqdimot postlari o‘zaro).** 126b "Uch qadam" 112 ko‘rish, qamrov 82, o‘tkazib yuborish 90,2%,
+o‘rtacha tomosha 6,7 s, 1 like; 127b "Varaqlash" 106 / 82 / 93% / 2,2 s, 1 like; 128b "Uch olam" 110 / 88 / 88% / 2,3 s, like 0, lekin **2 ta
+ulashish** — sahifadagi birinchi ulashishlar. Izoh va saqlash yo‘q; obunachi 3. Uchalasi ham ~105–112 ko‘rishda, ochilishda o‘ndan to‘qqiz kishi
+ketadi (gift videolari 37–44%). 128b (katta savol bilan ochilish) o‘tkazib yuborishni biroz kamaytirdi va ulashish oldi — uch post, bu xulosa emas,
+faqat tavsif. Navbat bo‘sh edi.
+
+**G‘oya.** Qaysi fandan? — xantal-sariq daftar varag‘i (chiziqlar sekin suzadi), to‘q ko‘k siyoh. 0-kadr: tepada 2×2 to‘rda to‘rt muqova (jahon/01,
+pvid/01, islom/01, quyosh/01; har biri oq hoshiyali karta, 500 px), pastda juda katta "Qaysi / fandan?" (Fraunces 900, 182 px), ostida to‘q ko‘k
+plashka "Tayyor taqdimot / buyurtma qiling" (Manrope 800, ikkinchi qatori sariq). 0,7 s dan to‘q ko‘k tanlov ramkasi muqovalar bo‘ylab sakraydi
+(pvid → quyosh → jahon) — qaysi biri ochilishini kutish. 3,7 s jahon muqovasi to‘liq kenglikka (1040 px) o‘sadi, boshqalari uchib ketadi. Keyin uchta
+fan papka ajratgich yorlig‘i bo‘lib keladi: "Tarix" + "Slaydlar matni bilan tayyor" (jahon/01, ustiga jahon/04 tarqatiladi), "Tibbiyot" + "Bular —
+haqiqiy namunalar" (pvid/01 → pvid/12), "Informatika" + "Botga kiring, narxlarni ko‘ring" (gemini/01 → gemini/06; gemini birinchi marta, o‘rtada,
+ochilish ham, muqova ham emas). 15,2 s to‘rt muqova to‘ri qaytadi (jahon, pvid, islom, gemini), to‘q ko‘k kartada "@TaqdimotKerakBot" (sariq @, 76 px),
+"Telegramda qidiring" (Fraunces 92 px), 16,9 s oq kartada ulashish belgisi bilan "Kursdoshingizga yuboring". 19,8 s, ovozsiz. islom slaydi
+o‘zgartirilmagan, ustida hech narsa yo‘q (ramka unga tushmaydi). pvid/02, pvid/03, chatgpt ishlatilmadi; "haqiqiy" faqat pvid yonida.
+Narx, muddat, tezlik, kafolat, "bepul", "Mavzuni botga yozing" yo‘q. Caption: "Taqdimoti bor kursdoshingizga yuboring 🙌".
+
+**O‘qish tezligi.** Ochilish (6 so‘z) 0–3,7 s; Tarix (5 so‘z) 4,3–7,6 s (3,3 s); Tibbiyot (4 so‘z) 8,2–11,1 s (2,9 s); Informatika (5 so‘z)
+11,7–15,1 s (3,3 s); bot va "Telegramda qidiring" 15,7–19,8 s (4,1 s); "Kursdoshingizga yuboring" 17,2–19,8 s (2,6 s). Ekranda ≤ 6 so‘z, bir
+soniyada ikki yangi blok yo‘q. Matn x 50–870, y 880–1450; slaydlar y 236–822 (o‘ng tugmalar zonasidan yuqorida), bezaklar faqat chetlarda.
+
+**Nimani kuzatish kerak.** Ulashish 128b dagidek (yoki ko‘proq) bo‘ladimi — oxiridagi "Kursdoshingizga yuboring" va caption; o‘tkazib yuborish 88%
+dan pasayadimi (fan nomi bilan aniqroq savol + 0-kadrda to‘rt slayd + sakrovchi ramka). To‘rt post — hali ham zaif dalil.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: savol → tanlov ramkasi → papka yorlig‘i bilan fan bo‘limlari, karta kabi tarqatiladigan slaydlar
+(yangi). Ko‘rinish: xantal-sariq (#f9cf55 → #f2b631) daftar chiziqlari, oq hoshiyali slayd kartalari, chetlarda to‘q ko‘k chizma belgilar (×, +,
+halqa, to‘lqin chiziq). Palitra: fon — xantal-sariq; neytral — to‘q ko‘k siyoh #10203f va oq; urg‘u — sariq matn to‘q ko‘k ustida; qo‘shimcha rang
+yo‘q. Shrift: Fraunces 900 (taqdimot videolarida birinchi marta) + Manrope 800. Musiqa: `calm`, 72 bpm, G-major (root 55, birinchi marta), seed 947,
+`bed_V20261129b`, ovoz 0,27. Tovush: feltdrop.wav 5 marta juda past (slayd tushganda), silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: jahon 01/04,
+pvid 01/12, gemini 01/06, islom 01, quyosh 01 (faqat to‘rda). Keyingi taqdimot videosi uchun: xantal-sariq daftar foni, 2×2 muqova to‘ri, tanlov
+ramkasi, papka yorlig‘i, Fraunces ni takrorlamang.

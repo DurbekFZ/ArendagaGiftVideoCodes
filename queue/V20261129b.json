@@ -1,0 +1,15 @@
+{
+  "id": "V20261129b",
+  "slugs": [],
+  "caption": "Qaysi fandan taqdimot kerak? 📚\n\nTayyor taqdimotni buyurtma qiling: slaydlar matni bilan tayyor bo‘ladi. Videodagi tarix, tibbiyot va informatika taqdimotlari — haqiqiy namunalar.\n\nBotga kiring, narxlarni ko‘ring va buyurtma bering: Telegramda @TaqdimotKerakBot ni qidiring.\n\nTaqdimoti bor kursdoshingizga yuboring 🙌\n\n#taqdimot #prezentatsiya #slayd #talaba #kursdosh #uzbekistan",
+  "hero_ms": 1000,
+  "music": {"name": "bed_V20261129b", "style": "calm", "bpm": 72, "root": 55, "scale": "major", "seconds": 20, "seed": 947},
+  "concept": {
+    "product": "taqdimot",
+    "title": "Qaysi fandan?",
+    "hook": "Birinchi kadr — xantal-sariq daftar varag‘i fonida juda katta to‘q ko‘k serif \"Qaysi fandan?\" (Fraunces 900, 182 px), ostida to‘q ko‘k plashka \"Tayyor taqdimot buyurtma qiling\"; tepada 2×2 to‘rda to‘rtta haqiqiy namuna muqovasi (jahon, pvid, islom, quyosh) allaqachon turibdi; to‘q ko‘k tanlov ramkasi muqovalar bo‘ylab sakraydi — qaysi biri ochilishini kutish",
+    "format": "Savol → tanlov → fan bo‘limlari (yangi): ramka tanlagan muqova to‘liq kenglikka kattalashadi; keyin uchta fan papka ajratgich yorlig‘i bo‘lib keladi (Tarix, Tibbiyot, Informatika), har birida dekaning muqovasi tepada katta tushadi, ustiga ichki slayd tarqatiladi (karta kabi), pastda bitta qisqa satr. Oxirida to‘rt muqova to‘ri qaytadi, to‘q ko‘k kartada @TaqdimotKerakBot, \"Telegramda qidiring\" va oq plashkada \"Kursdoshingizga yuboring\"",
+    "why": "Uchta taqdimot posti 88–93% o‘tkazib yuborilgan, lekin 128b (katta savol bilan ochilgan) birinchi 2 ta ulashishni oldi. Shuning uchun katta savol + darhol ko‘rinadigan slaydlar saqlandi, savol esa talabaga yanada aniq bo‘ldi (fan nomi), va ulashishga sabab berildi: oxirida \"Kursdoshingizga yuboring\". Uch post — xulosa emas, faqat yo‘nalish.",
+    "differs": "Ko‘rinish (xantal-sariq daftar chiziqlari + to‘q ko‘k siyoh — oldingi och muz-ko‘k, firuza va siyoh fonlardan farqli), format (tanlov ramkasi + papka yorliqlari + karta tarqatish), shrift (Fraunces serif — taqdimot videolarida birinchi marta), dekalar (jahon, pvid, gemini, islom — gemini birinchi marta), musiqa (calm G-major 72 bpm, root 55 birinchi marta), tovush (feltdrop va silk, swipe/pageturn emas), CTA ga ulashish satri qo‘shildi"
+  }
+}
