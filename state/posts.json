@@ -1325,5 +1325,29 @@
    "differs": "Format (har blok tishlam bilan keladi, gift tiklanadi — yangi), tartib (matn tepada markazda x = 470 bo‘yicha tekislangan, avvalgilar chapga tekis edi), ko‘rinish (och lilac + aylanuvchi qaymoq-spiral + uch rangli yumshoq dog‘lar + shar o‘lchagich — yangi), palitra (lilac + malina + shokolad siyoh), shrift (Lilita One — 18f dan beri birinchi marta), matn harakati (\"qaymoq tomchisi\" — yuqoridan cho‘zilib tushib tebranadi), tovush (yangi nibble.wav, calm D♭-major 74 bpm)"
   },
   "measured_at": "2026-11-29T05:30:25+00:00"
+ },
+ {
+  "name": "20261129-1031-V20261129a",
+  "published_at": "2026-11-29T05:34:24+00:00",
+  "style": "custom",
+  "hook": "V20261129a",
+  "gifts": [
+   "surgeboard-19409"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.01,
+  "media_id": "18068152511521094",
+  "permalink": "https://www.instagram.com/reel/DgUFrmvhU0g/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261129a",
+  "concept": {
+   "title": "To‘lqin",
+   "hook": "Birinchi kadr — shaftoli rang quyosh botishi fonida chiziqli retro quyosh va ko‘k dengiz qatlamlari ustida ulkan akula yuzli Surge Board; tepada chapda to‘q navy pill \"Telegram NFT sovg‘a ijarasi\" va \"Kuniga 850 so‘m\" (Paytone One 184 px); 0,5 s da dengiz ko‘tariladi va giftning o‘z to‘lqini taxtani ko‘taradi, 1,1–2,5 s da baliq akula jag‘lari ustidan sakraydi",
+   "format": "Sörf posteri (yangi): har yangi blok o‘ngdan to‘lqin ustida sirpanib keladi va dengiz yana ko‘tariladi — \"Surge Board / Eagle belgisi — atigi 0,4%\", \"Profilingizda turadi / 3 kundan 30 kungacha\", keyin narx, bot va havola; oxirida taxta eng to‘g‘ri pozalarida sekin tebranadi",
+   "why": "So‘nggi to‘rt gift posti (Qadoq 42%, Vitrina 44%, Muz 42,9%, Uch shar 37,4%) barqaror ushladi: 0-kadrda mahsulot va narx yirik, gift ulkan va yagona yorqin obyekt, birinchi soniyada gift bilan jismoniy voqea, keyin uchta tinch blok, ovozsiz. To‘rttasi ham shirinlik — bu safar shirinlik bo‘lmagan gift (Surge Board) bilan shu tuzilma sinaladi: oila ta’sirini ajratish uchun. Qamrov va harakat (izoh, ulashish) hamon nol — captionda izoh o‘rniga do‘stga yuborish so‘raladi.",
+   "differs": "Gift (shirinlik emas, Surge Board — 18d dan beri birinchi marta), ko‘rinish (yorug‘ retro sörf posteri: shaftoli osmon, chiziqli quyosh, qatlamli ko‘k dengiz, bulut, chaykalar — yangi), palitra (shaftoli + kobalt + navy, komplementar), shrift (Paytone One — 24b dan beri birinchi marta), matn harakati (o‘ngdan qiyshiq sirpanib kirish, chapga chiqish — yangi), tovush (yangi surf.wav, calm A-major 62 bpm), caption harakati (do‘stga yuborish)"
+  }
  }
 ]
