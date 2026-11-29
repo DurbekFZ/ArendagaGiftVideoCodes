@@ -691,6 +691,18 @@ def nibble():
     save("nibble.wav", lowpass(noise * env * 0.5 + body * np.minimum(1, x / 0.006), 2200) * 0.8)
 
 
+def surf():
+    """A small sea wave rolling in and washing out: a soft swell of low filtered surf that rises, breaks gently and
+    hisses away over sand, no tone, ring or click (about 1.4 s)."""
+    x = t(1.4)
+    rise = np.minimum(1, x / 0.45) ** 2
+    env = rise * np.exp(-np.maximum(0, x - 0.45) * 3.2)
+    low = lowpass(rng.standard_normal(len(x)), 520) * env * 0.9
+    hiss = (lowpass(rng.standard_normal(len(x)), 2600) - lowpass(rng.standard_normal(len(x)), 700)) * env * 0.35
+    track = lowpass(low + hiss, 2400) * np.minimum(1, (1.4 - x) / 0.2)
+    save("surf.wav", track * 0.8)
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -822,6 +834,8 @@ def ensure():
         icecrack()
     if not (OUT / "nibble.wav").exists():
         nibble()
+    if not (OUT / "surf.wav").exists():
+        surf()
 
 
 if __name__ == "__main__":

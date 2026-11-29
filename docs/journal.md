@@ -1511,3 +1511,45 @@ Shrift: Lilita One (18f dan beri) + Manrope 800. Matn harakati: "qaymoq tomchisi
 seed 733, `bed_V20261128c`, past ovozda. Yangi tovush `pipeline/audio.py` da: `nibble.wav` (yumshoq muzqaymoqni tishlash, xirillashsiz, 2 marta,
 ikkinchisi pastroq); hover.wav 1 marta juda past. Ovoz: yo‘q. Keyingi video uchun: lilac + malina, konik spiral, shar o‘lchagich, Lilita One,
 "tomchi" kirishni takrorlamang; uch shirinlik postidan keyin shirinlik bo‘lmagan giftni sinash kerak (oila ta’sirini ajratish uchun).
+
+## 2026-11-29 — V20261129a "To‘lqin"
+
+**Tahlil (2026-11-29 05:18 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari 126b, 127b, 128b solishtirilmadi; `metrics_error` yo‘q).**
+28c "Uch shar" (kechqurun, ~14 soat) 140 ko‘rish, qamrov 114, o‘tkazib yuborish 37,4%, o‘rtacha tomosha 5,9 s (19,3 s video) — 18f dan keyingi eng past
+o‘tkazib yuborish; like, izoh, saqlash, ulashish 0 (captiondagi "Izohda yozing" savoliga javob yo‘q). 28a "Muz" 125 / 42,9% / 6,1 s, 27c "Vitrina"
+123 / 44% / 5,0 s, 27a "Qadoq" 132 / 42% / 5,2 s. Ulardan oldingilar 52–91%. Ko‘rishlar hamon 105–145 (qamrov o‘smayapti), gift postlarida saqlash va
+ulashish 0, like 0–1; obunachi 3 (o‘zgarmagan). Yetakchilar o‘zgarmagan: 118f 888 / 27,6% / 9,9 s. Xulosa (to‘rt post, ishonch o‘rtacha-past): 0-kadrda
+yirik "Telegram NFT sovg‘a ijarasi / Kuniga ... so‘m", ulkan gift — yagona yorqin obyekt, birinchi soniyada gift bilan jismoniy voqea, keyin uchta
+tinch blok, ovozsiz — tomoshani ushlayapti. Lekin to‘rttasi ham shirinlik: oila ta’siri ajratilmagan. Ochiq muammo — qamrov va harakat.
+
+**Gift tanlovi.** Katalogda hech qachon ko‘rsatilmagan yagona gift Holiday Drink (ichimlik — olinmadi). Shirinlik bo‘lmagan, eng kam ko‘rsatilgan:
+Surge Board #19409 (faqat 18d "SURGE jurnali" da, 11 kun oldin): model 4%, Silver Blue fon 1%, Eagle belgisi 0,4% (katalogdagi eng nodir belgilardan);
+kuniga 850 so‘m (katalogdan, available). Model nomi boshqa brend nomi bo‘lgani uchun ekranda ham, captionda ham aytilmadi.
+
+**G‘oya.** To‘lqin — retro sörf posteri. 0-kadr: shaftoli quyosh botishi osmoni, chiziqli kesilgan katta quyosh, sekin suzuvchi bulutlar va chaykalar,
+pastda to‘rt qatlamli ko‘k dengiz (oq ko‘pik chiziqlari); quyosh oldida ulkan akula yuzli Surge Board (quti 1300, markaz 475,1140); tepada chapda navy pill
+"TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 850 so‘m" (Paytone One 184 px, "so‘m" kobaltda), ostida kobalt to‘lqinsimon chiziq. 0,3–0,5 s da dengiz
+ko‘tariladi (surf.wav), giftning o‘z to‘lqini taxtani ko‘taradi, 1,1–2,5 s da baliq akula jag‘lari ustidan sakrab o‘tadi. 4,8 s "Surge Board / Eagle
+belgisi — / atigi 0,4%" (6,3 s da yana to‘lqin), 9,5 s "Profilingizda turadi / 3 kundan 30 kungacha" (12,3 s da to‘lqin va baliq), 14,2 s narx, 15,4 s
+@ArendagaGiftBot va "↑ Havola profilda". Har blok o‘ngdan qiyshiq "sirpanib" kiradi va chapga chiqib ketadi. 19,0 s, ovozsiz.
+**Harakat sinovi:** captionda izoh o‘rniga "Dengizni yaxshi ko‘radigan do‘stingizga yuboring 🦈" — ulashish 0 dan qo‘zg‘aladimi.
+
+**Gift haqida muhim.** Surge Board Lottie videoda 180 kadrlik sikl: 0 eng to‘g‘ri va uzun diagonal; 10–28 taxta o‘z relsida egilib qisqaroq ko‘rinadi
+(faqat harakatda qoldirildi); ~50 tagidan to‘lqin chiqadi; 70–110 baliq jag‘ ustidan sakraydi va o‘ngga uchib ketadi; 140–179 diagonalda tinch. Videoda
+36 dan boshlanadi (to‘lqin 0,5 s da), 474-kadrdan 150↔178 ping-pong (`<Freeze>`, kompozitsiya 570 kadr). Taxta qutining ~22–80% kengligi,
+~20–80% balandligi (baliq bilan); videoda o‘ng chekka x ≈ 850, dum uchi y ≈ 1525, yakunda taxta tepasi y ≈ 780 ("Havola profilda" ~720 da tugaydi).
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,2 s; blok A (6 so‘z) 5,3–8,9 s (3,6 s); blok B (6 so‘z) 10,0–13,6 s (3,6 s); narx 14,7–19,0 s (4,3 s), bot va
+havola 15,9–19,0 s (3,1 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~860, y 236–720; chaykalar faqat tepada (bezak).
+
+**Nimani kuzatish kerak.** Shirinlik bo‘lmagan gift bilan bir xil tuzilma o‘tkazib yuborishni ≈ 37–44% da ushlaydimi (agar 55% dan oshsa, oila
+ta’siri kuchli bo‘lishi mumkin); 850 so‘mlik narx; "do‘stga yuboring" captioni ulashish beradimi. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: sörf posteri — har blok dengiz ko‘tarilishi bilan to‘lqin ustida keladi (yangi). Tartib: matn tepada chapda
+x = 70, gift pastda markazda x ≈ 475. Ko‘rinish: shaftoli osmon (#fff1de → #ffd9b5 → #ffbf94), chiziqli retro quyosh (#ff9f74), qatlamli ko‘k dengiz
+(#7eaef0, #4a83e2, #2459d1, #173f9c) oq ko‘pik bilan, krem bulutlar, navy chaykalar, ko‘pik tomchilari. Palitra: fon — shaftoli (taxtaning ko‘kiga
+komplementar); urg‘u — taxtaning kobalti #2459d1; neytral — navy siyoh #0f2347 va ko‘pik kremi #fffaf2; qo‘shimcha rang yo‘q (qizil faqat giftda).
+Shrift: Paytone One (24b dan beri) + Manrope 800. Matn harakati: o‘ngdan −5° qiyshiq sirpanib kirish, chapga chiqish; sarlavha ostida to‘lqinsimon chiziq
+o‘zi chiziladi. Musiqa: `calm`, 62 bpm, A-major (root 57), seed 857, `bed_V20261129a`, past ovozda. Yangi tovush `pipeline/audio.py` da: `surf.wav`
+(kichik dengiz to‘lqini kelib qaytishi — past filtrlangan shovqin, ohangsiz, jaranglamaydi; 2 marta, ikkinchisi pastroq). Ovoz: yo‘q. Keyingi video
+uchun: shaftoli + kobalt, retro chiziqli quyosh, qatlamli dengiz, Paytone One, "sirpanib kirish" ni takrorlamang.
