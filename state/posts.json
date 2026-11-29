@@ -1361,5 +1361,28 @@
    "differs": "Gift (shirinlik emas, Surge Board — 18d dan beri birinchi marta), ko‘rinish (yorug‘ retro sörf posteri: shaftoli osmon, chiziqli quyosh, qatlamli ko‘k dengiz, bulut, chaykalar — yangi), palitra (shaftoli + kobalt + navy, komplementar), shrift (Paytone One — 24b dan beri birinchi marta), matn harakati (o‘ngdan qiyshiq sirpanib kirish, chapga chiqish — yangi), tovush (yangi surf.wav, calm A-major 62 bpm), caption harakati (do‘stga yuborish)"
   },
   "measured_at": "2026-11-29T07:27:05+00:00"
+ },
+ {
+  "name": "20261129-1228-V20261129b",
+  "published_at": "2026-11-29T07:30:52+00:00",
+  "style": "custom",
+  "hook": "V20261129b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.82,
+  "media_id": "18136067935687156",
+  "permalink": "https://www.instagram.com/reel/DgUTAtYxWWQ/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261129b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Qaysi fandan?",
+   "hook": "Birinchi kadr — xantal-sariq daftar varag‘i fonida juda katta to‘q ko‘k serif \"Qaysi fandan?\" (Fraunces 900, 182 px), ostida to‘q ko‘k plashka \"Tayyor taqdimot buyurtma qiling\"; tepada 2×2 to‘rda to‘rtta haqiqiy namuna muqovasi (jahon, pvid, islom, quyosh) allaqachon turibdi; to‘q ko‘k tanlov ramkasi muqovalar bo‘ylab sakraydi — qaysi biri ochilishini kutish",
+   "format": "Savol → tanlov → fan bo‘limlari (yangi): ramka tanlagan muqova to‘liq kenglikka kattalashadi; keyin uchta fan papka ajratgich yorlig‘i bo‘lib keladi (Tarix, Tibbiyot, Informatika), har birida dekaning muqovasi tepada katta tushadi, ustiga ichki slayd tarqatiladi (karta kabi), pastda bitta qisqa satr. Oxirida to‘rt muqova to‘ri qaytadi, to‘q ko‘k kartada @TaqdimotKerakBot, \"Telegramda qidiring\" va oq plashkada \"Kursdoshingizga yuboring\"",
+   "why": "Uchta taqdimot posti 88–93% o‘tkazib yuborilgan, lekin 128b (katta savol bilan ochilgan) birinchi 2 ta ulashishni oldi. Shuning uchun katta savol + darhol ko‘rinadigan slaydlar saqlandi, savol esa talabaga yanada aniq bo‘ldi (fan nomi), va ulashishga sabab berildi: oxirida \"Kursdoshingizga yuboring\". Uch post — xulosa emas, faqat yo‘nalish.",
+   "differs": "Ko‘rinish (xantal-sariq daftar chiziqlari + to‘q ko‘k siyoh — oldingi och muz-ko‘k, firuza va siyoh fonlardan farqli), format (tanlov ramkasi + papka yorliqlari + karta tarqatish), shrift (Fraunces serif — taqdimot videolarida birinchi marta), dekalar (jahon, pvid, gemini, islom — gemini birinchi marta), musiqa (calm G-major 72 bpm, root 55 birinchi marta), tovush (feltdrop va silk, swipe/pageturn emas), CTA ga ulashish satri qo‘shildi"
+  }
  }
 ]
