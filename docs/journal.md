@@ -1587,3 +1587,47 @@ yo‘q. Shrift: Fraunces 900 (taqdimot videolarida birinchi marta) + Manrope 800
 `bed_V20261129b`, ovoz 0,27. Tovush: feltdrop.wav 5 marta juda past (slayd tushganda), silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: jahon 01/04,
 pvid 01/12, gemini 01/06, islom 01, quyosh 01 (faqat to‘rda). Keyingi taqdimot videosi uchun: xantal-sariq daftar foni, 2×2 muqova to‘ri, tanlov
 ramkasi, papka yorlig‘i, Fraunces ni takrorlamang.
+
+## 2026-11-29 — V20261129c "Oy kalendari"
+
+**Tahlil (2026-11-29 14:19 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari 126b, 127b, 128b, 129b solishtirilmadi; `metrics_error` yo‘q).**
+29a "To‘lqin" (Surge Board, ~8,5 soat) 454 ko‘rish, qamrov 411, o‘tkazib yuborish 37,7%, o‘rtacha tomosha 5,5 s (19,0 s video), 1 like, 1 saqlash —
+18-noyabrdan beri odatiy 105–145 chegarasidan birinchi marta chiqqan post. Besh gift posti ketma-ket 37–44%: 27a 42,5% / 5,2 s, 27c 44,5% / 5,0 s,
+28a 43,5% / 6,1 s, 28c 37,9% / 5,9 s, 29a 37,7% / 5,5 s. Ulardan oldingilar 52–91%. Ulashish gift postlarida hamon 0 (29a captionidagi "do‘stingizga
+yuboring" ham hozircha 0), izoh 0; obunachi 3 (o‘zgarmagan). Taqdimot posti 129b: 85% / 2,3 s, 1 ulashish (alohida solishtiriladi).
+**Xulosa (ishonch past).** "To‘lqin" shirinlik emas va bir xil tuzilma bilan 37,7% ushladi — tuzilma gift oilasiga bog‘liq emasga o‘xshaydi. 454 ko‘rish
+bitta nuqta: eng ehtimolli izoh — bir necha kunlik barqaror ushlab turish kengroq tarqatishga olib keldi, dizaynning o‘zi sehrli emas. Shuning uchun
+tuzilma (0-kadrda yirik "Telegram NFT sovg‘a ijarasi / Kuniga ... so‘m", ulkan gift, 1-soniyada gift bilan voqea, uchta tinch blok, ovozsiz) saqlandi;
+gift, olam, palitra, shrift, matn harakati va musiqa almashtirildi; 29a nusxalanmadi. Yangi tomoshabinlar ko‘paygani uchun caption birinchi
+satrlardayoq botning nima ekanini va havola profilda ekanini aytadi.
+
+**Gift tanlovi.** Katalogdagi hamma giftlar avval ko‘rsatilgan (Holiday Drink — ichimlik, olinmadi; Pool Float "Disco" modeli ham shisha ko‘rinishida,
+olinmadi). Shirinlik bo‘lmagan, eng uzoq ko‘rsatilmagan: Moon Pendant #95850 (21a dan beri, 8 kun): Ruby Core modeli 3%, Sapphire fon 1,2%, Phoenix
+belgisi 0,5%; kuniga 750 so‘m (katalogdan, available).
+
+**G‘oya.** Oy kalendari. 0-kadr: fil suyagi rang almanax varag‘i (nozik orbita chiziqlari, sekin suzuvchi oltin yulduzchalar), katta safir oy siferblati
+(r 430, markaz 470,1190, xira kraterlar), atrofida sekin aylanuvchi 12 ta oy fazasi halqasi; siferblat oldida ulkan Moon Pendant (quti 1240, disk ~610 px);
+tepada chapda navy pill "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 750 so‘m" (Bodoni Moda 900, 178 px, "so‘m" safirda), ostida oltin chiziq. 0,2–1,0 s
+kulon tashlangan tanga kabi aylanadi (o‘z animatsiyasining burilishi 4× tezlikda), 1,0 s da yuzi bilan qo‘nadi, siferblatda oltin halqa chaqnaydi
+(twirl.wav). 4,8 s "Moon Pendant / Phoenix belgisi — atigi 0,5%"; 9,5 s "Profilingizda turadi / 3 kundan 30 kungacha" — kulon yana aylanadi, 10,3 s dan
+fazalar birin-ketin oltin yonadi (30 kun — bitta oy sikli); 14,2 s narx, 15,4 s @ArendagaGiftBot va "↑ Havola profilda". Har blok kalendar varag‘idek
+yuqori qirrasidan ag‘darilib tushadi, yuqoriga ag‘darilib ketadi. 19,0 s, ovozsiz.
+
+**Gift haqida muhim.** Moon Pendant 180 kadrlik sikl: 0–24 va 140–179 to‘g‘ri qaraydi; 36–132 vertikal o‘q atrofida aylanadi (o‘rtada ingichka qirra va
+silliq oltin orqa). Videoda `<Freeze>` bilan: 0–5 poza 0, aylanish 36→132 24 kadrda (4×), keyin 132→179 va 150↔179 ping-pong; ikkinchi aylanish 290-kadrda.
+Siferblat tepasidagi fazalar y < 880 da so‘nadi — matn ustuniga tegmaydi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,2 s; blok A (6 so‘z) 5,2–8,9 s (3,7 s); blok B (6 so‘z) 9,9–13,6 s (3,7 s); narx 14,6–19,0 s (4,4 s), bot va
+havola 15,8–19,0 s (3,2 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. "750 so‘m" o‘ng cheti x ≈ 840. Matn x 70–~870, y 246–735.
+
+**Nimani kuzatish kerak.** Zargarlik gifti va yorug‘ fil suyagi foni bilan o‘tkazib yuborish 37–44% da qoladimi; ko‘rishlar 29a dan keyin 145 dan yuqori
+bo‘ladimi (tarqatish ochilganmi); yangi caption (bot nima ekani birinchi qatorda) izoh/obuna beradimi. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: oy kalendari — tanga kabi aylanish + kalendar varag‘idek ag‘darilgan bloklar + yonib boruvchi oy fazalari
+(yangi). Tartib: matn tepada chapda x = 70, gift va siferblat markazda x = 470. Ko‘rinish: fil suyagi qog‘oz (#fbf6ea → #f3e9d3 → #e7d8b8), safir siferblat
+(#1f4fae, #3f6fc8, #173d8c), 12 faza halqasi, orbita chiziqlari, oltin yulduzchalar. Palitra: fon — fil suyagi (oltinning och neytral tusi); urg‘u — giftning
+Sapphire foni #1f4fae (oltinga komplementar); neytral — tungi navy #131a35 va krem #fffaf0; qo‘shimcha — giftning oltini #e0a93b (faqat chaqnash, chiziq,
+yulduzcha, yongan fazalar). Shrift: Bodoni Moda 900 (25b dan beri) + Manrope 800. Matn harakati: kalendar varag‘i (rotateX) ag‘darilishi. Musiqa: `calm`,
+66 bpm, C-minor (root 60), seed 977, `bed_V20261129c`, past ovozda. Yangi tovush `pipeline/audio.py` da: `twirl.wav` (aylanayotgan kulon — sekinlashayotgan
+yumshoq havo shitirlashi, ohangsiz, metall jarangi yo‘q; 2 marta, ikkinchisi pastroq). Ovoz: yo‘q. Keyingi video uchun: fil suyagi + safir, oy siferblati va
+fazalar halqasi, Bodoni Moda, kalendar ag‘darilishi, tanga aylanishini takrorlamang.

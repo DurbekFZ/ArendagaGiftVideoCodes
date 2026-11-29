@@ -703,6 +703,18 @@ def surf():
     save("surf.wav", track * 0.8)
 
 
+def twirl():
+    """A pendant spun like a tossed coin: a soft flutter of air that slows down and settles, no tone, ring or
+    metal clink (about 1.1 s)."""
+    x = t(1.1)
+    rate = 16 * np.exp(-x * 1.4) + 3
+    flutter = 0.55 + 0.45 * np.sin(2 * np.pi * np.cumsum(rate) / SR) ** 2
+    env = np.minimum(1, x / 0.08) * np.exp(-x * 2.6)
+    air = lowpass(rng.standard_normal(len(x)), 1900) - lowpass(rng.standard_normal(len(x)), 300)
+    track = lowpass(air * flutter * env, 2600) * np.minimum(1, (1.1 - x) / 0.15)
+    save("twirl.wav", track * 0.8)
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -836,6 +848,8 @@ def ensure():
         nibble()
     if not (OUT / "surf.wav").exists():
         surf()
+    if not (OUT / "twirl.wav").exists():
+        twirl()
 
 
 if __name__ == "__main__":
