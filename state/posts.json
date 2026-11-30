@@ -1468,5 +1468,28 @@
    "differs": "Gift oilasi (qo‘ng‘iroq; taxta ham, kulon ham emas, 24a dan beri birinchi marta), olam (olxo‘ri qishki kecha, qor, gingerbread naqsh), matn harakati (ipga osilgan mayatnik), effekt (ko‘rinadigan tovush halqalari), shrift (Rubik 900), musiqa (E♭-major 76 bpm), yangi sway.wav tovushi"
   },
   "measured_at": "2026-11-30T07:28:52+00:00"
+ },
+ {
+  "name": "20261130-1230-V20261130b",
+  "published_at": "2026-11-30T07:32:32+00:00",
+  "style": "custom",
+  "hook": "V20261130b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 18.52,
+  "media_id": "18149671651606622",
+  "permalink": "https://www.instagram.com/reel/DgW4AHYCe5b/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261130b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Slayd oqimi",
+   "hook": "Birinchi kadrdan to‘yingan qizil-to‘q sariq (vermilion) fonda ikkita qiya lenta bo‘lib haqiqiy namuna slaydlari qarama-qarshi tomonlarga to‘xtovsiz oqadi (4,3 s davomida); pastda toza fonda katta krem Anton \"Taqdimotingiz tayyormi?\" va limon plashkada \"Tayyor taqdimot buyurtma qiling\" — matn qimirlamaydi, ortida slaydlar harakatda",
+   "format": "Oqim → tutib olish (yangi): lentalar shiddat bilan chiqib ketadi, keyin to‘rtta slayd birin-ketin o‘ngdan katta qilib (1000 px) kiradi va oldingisini chapga itarib yuboradi (jahon/04, suv/03, marketing/02, pvid/06) — ostida ikki qisqa blok; oxirida lentalar qaytib oqadi, siyoh kartada @TaqdimotKerakBot, \"Telegramda qidiring\" va \"Guruhdoshingizga ulashing\"",
+   "why": "To‘rt taqdimot posti 85–93% o‘tkazib yuborilgan; ularning ochilish kadrlari (0, 15, 30, 60, 90) tekshirildi — to‘rttasi ham deyarli qotib turgan kartalar (126b och fonda butunlay qotgan, 127b bitta ag‘darilishdan keyin qotgan, 128b to‘q siyoh fonda kichik yelpig‘ich, 129b qotgan to‘r, faqat ramka sakraydi). Gift videolaridagi gipoteza sinaladi: birinchi 3 soniyada qahramon (slaydlar) to‘xtovsiz katta harakatda va to‘yingan fondan keskin ajralgan, matn esa katta va qimirlamaydi. Savol + oddiy taklif saqlandi (oxirgi ikki savolli ochilish o‘tkazib yuborishni biroz kamaytirdi va ulashish oldi).",
+   "differs": "Ochilish harakati (to‘xtovsiz slayd lentalari — avval qotgan kartalar), ko‘rinish (to‘yingan vermilion + limon + krem + siyoh — avval och muz-ko‘k, firuza, siyoh, xantal), shrift (Anton — taqdimot videolarida birinchi marta), format (oqim va o‘ngdan tutib olinadigan slaydlar), ulashish so‘zi (\"Guruhdoshingizga ulashing\"), musiqa (calm D-major 80 bpm, root 50 birinchi marta), tovush (draft va lift, swipe/feltdrop emas)"
+  }
  }
 ]
