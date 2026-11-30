@@ -218,7 +218,7 @@ owner, the person tells the owner (not the bot) the topic, and the finished pres
 (slides with the text already written) is made for them.
 One video a day is about this bot; the gift videos continue as before.
 
-- **What to show.** Real work: eight sample presentations are in `public/taqdimot/`
+- **What to show.** Real work: eleven sample presentations are in `public/taqdimot/`
   (`slides.json` lists every slide image, its deck, subject and title). Show the slides
   themselves, large and sharp, with `<Img src={staticFile('taqdimot/jahon/01.jpg')} />`:
   flipping through a deck, a fan or stack of slides, a slide building up, before
@@ -252,6 +252,13 @@ One video a day is about this bot; the gift videos continue as before.
   added on 27 Nov at the owner's request, made for this page: `quyosh` (astronomy,
   dark blue and gold), `suv` (geography, light blue) and `marketing` (economics, cream
   and coral). They are neutral, name no one and may be used freely, cover included.
+  Added 30 Nov: `healthy` (the owner's deck, in English, "Being Healthy", green with
+  round colour icons; do not use slide 06, which mentions alcohol), `biznes` (the
+  owner's deck, "9 blokli biznes-model sxemasi"; use ONLY slides 03 and 05, because
+  the others show example prices, profit figures, payment brands, "bepul" or how the
+  work is produced, none of which a video may show), and `atom` (chemistry, dark
+  violet with lime, pink and sky accents, four slides, made for this page like
+  quyosh/suv/marketing: no "haqiqiy" beside it).
   Do not invent further slides inside a video and present them as samples.
 - **Audience and tone.** Students and teachers in Uzbekistan who need a presentation
   for a class or a defence. Formal "siz", short spoken Uzbek, no promises about marks.

@@ -264,5 +264,96 @@
    "Raqamlar / misol",
    "Xulosa"
   ]
+ },
+ {
+  "deck": "healthy",
+  "subject": "Ingliz tili / Salomatlik",
+  "title": "Being Healthy",
+  "look": "to‘q yashil muqova, och yashil kartalar, rangli doira belgilar; ingliz tilida",
+  "slides": 11,
+  "width": 1600,
+  "height": 901,
+  "files": [
+   "taqdimot/healthy/01.jpg",
+   "taqdimot/healthy/02.jpg",
+   "taqdimot/healthy/03.jpg",
+   "taqdimot/healthy/04.jpg",
+   "taqdimot/healthy/05.jpg",
+   "taqdimot/healthy/06.jpg",
+   "taqdimot/healthy/07.jpg",
+   "taqdimot/healthy/08.jpg",
+   "taqdimot/healthy/09.jpg",
+   "taqdimot/healthy/10.jpg",
+   "taqdimot/healthy/11.jpg"
+  ],
+  "slide_titles": [
+   "Being Healthy",
+   "The World Health Organization says: health is a state of complete physical, mental and social well-being — not only having no disease.",
+   "Move",
+   "31%",
+   "400 g",
+   "Go to bed and wake up at the same time every day",
+   "1 in 7",
+   "Morning",
+   "MON",
+   "150+",
+   "Any questions?"
+  ]
+ },
+ {
+  "deck": "biznes",
+  "subject": "Tadbirkorlik asoslari",
+  "title": "9 blokli biznes-model sxemasi",
+  "look": "to‘q ko‘k va feruza, sariq urg‘u, oq kartalar",
+  "slides": 11,
+  "width": 1600,
+  "height": 901,
+  "files": [
+   "taqdimot/biznes/01.jpg",
+   "taqdimot/biznes/02.jpg",
+   "taqdimot/biznes/03.jpg",
+   "taqdimot/biznes/04.jpg",
+   "taqdimot/biznes/05.jpg",
+   "taqdimot/biznes/06.jpg",
+   "taqdimot/biznes/07.jpg",
+   "taqdimot/biznes/08.jpg",
+   "taqdimot/biznes/09.jpg",
+   "taqdimot/biznes/10.jpg",
+   "taqdimot/biznes/11.jpg"
+  ],
+  "slide_titles": [
+   "9 blokli biznes-model sxemasi",
+   "Muammodan daromadgacha",
+   "Biznes-model nima?",
+   "9 blokli biznes-model",
+   "Uch mijoz, uch taklif",
+   "Buyurtma yo‘li",
+   "Paketlar va narxlar",
+   "Oylik xarajatlar",
+   "Oylik shartli hisob",
+   "Nima xavf tug‘dirishi mumkin?",
+   "Xulosa va manbalar"
+  ]
+ },
+ {
+  "deck": "atom",
+  "subject": "Kimyo",
+  "title": "Atom tuzilishi",
+  "look": "to‘q binafsha, laym-yashil, pushti va havorang urg‘u",
+  "slides": 4,
+  "width": 1600,
+  "height": 900,
+  "files": [
+   "taqdimot/atom/01.jpg",
+   "taqdimot/atom/02.jpg",
+   "taqdimot/atom/03.jpg",
+   "taqdimot/atom/04.jpg"
+  ],
+  "slide_titles": [
+   "Muqova",
+   "Uch xil zarracha",
+   "Uglerod atomi",
+   "Xulosa"
+  ]
  }
 ]

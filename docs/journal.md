@@ -1767,3 +1767,7 @@ vafli asal #ffc54d; neytral — vanil krem #fff4e3 va rezavor siyoh #3a0d1a; qo�
 Grotesque 800 + Caveat 700 + Manrope 800. Musiqa: `calm`, 64 bpm, C-major (root 48), seed 1259, `bed_V20261130c`, ovoz 0,3. Tovush: foil.wav
 2 marta (ikkinchisi past), yangi `magnet.wav` (`pipeline/audio.py`: yumshoq bo‘g‘iq "tok", jaranglamaydi) 1 marta. Ovoz: yo‘q. Keyingi
 video uchun: qulupnay + asal, muzlatgich eshigi, magnitli kartalar, Bricolage + Caveat ni takrorlamang.
+
+## 2026-11-30 — uchta yangi namuna (1-dekabr videosi uchun)
+
+Egasi ikkita taqdimot berdi: `healthy` ("Being Healthy", ingliz tilida, 11 slayd; 06-slayd ishlatilmaydi) va `biznes` ("9 blokli biznes-model sxemasi", 11 slayd; faqat 03 va 05-slaydlar ishlatiladi — qolganlarida shartli narxlar, foyda, to‘lov brendlari va ish usuli bor). Dispetcher uchinchisini yasadi: `atom` (Kimyo, "Atom tuzilishi", 4 slayd). 1-dekabr videosida shu uchtasi ko‘rsatilsin.
