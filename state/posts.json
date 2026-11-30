@@ -1432,5 +1432,29 @@
    "differs": "Gift (Moon Pendant — 21a dan beri birinchi marta, zargarlik), ko‘rinish (fil suyagi almanax varag‘i, safir oy siferblati, 12 oy fazasi halqasi — yangi), palitra (fil suyagi + safir + navy, oltin faqat yaltirashda), shrift (Bodoni Moda 900), matn harakati (kalendar varag‘idek ag‘darilish — yangi), voqea (tanga kabi aylanish — yangi), tovush (yangi twirl.wav, calm C-minor 66 bpm)"
   },
   "measured_at": "2026-11-30T05:31:11+00:00"
+ },
+ {
+  "name": "20261130-1033-V20261130a",
+  "published_at": "2026-11-30T05:37:55+00:00",
+  "style": "custom",
+  "hook": "V20261130a",
+  "gifts": [
+   "jinglebells-64028"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.01,
+  "media_id": "17966518650218702",
+  "permalink": "https://www.instagram.com/reel/DgWq4METFz5/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261130a",
+  "concept": {
+   "title": "Qo‘ng‘iroq",
+   "hook": "Birinchi kadr — olxo‘ri-binafsha qishki kechada iliq orxideya nuri oldida ulkan Jingle Bells (o‘z animatsiyasida to‘xtovsiz tebranadi); tepada chapda, ramka tepasidan ip bilan osilgan blokda o‘rik pill \"Telegram NFT sovg‘a ijarasi\" va \"Kuniga 1 000 so‘m\" (Rubik 900, 168 px); 0,3 s dan har tebranishda qo‘ng‘iroqlardan o‘rik rang \"tovush halqalari\" taraladi — jiringlash ko‘rinadi, eshitilmaydi",
+   "format": "Bayram mayatnigi (yangi): har matn bloki ramka tepasidan ipga osilgan va mayatnikdek tebranib kirib, to‘xtab, o‘qiladi, keyin tebranib ketadi — \"Jingle Bells / Blue Sapphire modeli — atigi 0,3%\", \"Profilingizda turadi / 3 kundan 30 kungacha\", keyin narx, bot va havola; oxirida qo‘ng‘iroqlar eng to‘g‘ri pozalarida sekin chayqaladi",
+   "why": "29a \"To‘lqin\" (1 204 ko‘rish, 39,6%) va 29c \"Oy kalendari\" (112, 61,3%) solishtirildi: ikkalasida bir xil matn va tartib, lekin To‘lqinda giftning o‘z harakati birinchi 3 soniya davomida to‘xtamaydi (to‘lqin, sakrayotgan baliq), gift fondan rang bilan keskin ajralgan va bezak kam; Oy kalendarida 0,8 s lik bitta aylanishdan keyin gift qotib qoladi, safir kulon safir siferblat ustida yo‘qoladi, fon och va mayda bezakli. Bugungi video To‘lqin va 37–44% lik to‘rt postning umumiy jihatlarini oladi: 0-kadrda yirik mahsulot + narx, ulkan gift, birinchi soniyalarda giftning o‘zida to‘xtovsiz harakat, kontrast palitra, uchta tinch blok, ovozsiz",
+   "differs": "Gift oilasi (qo‘ng‘iroq; taxta ham, kulon ham emas, 24a dan beri birinchi marta), olam (olxo‘ri qishki kecha, qor, gingerbread naqsh), matn harakati (ipga osilgan mayatnik), effekt (ko‘rinadigan tovush halqalari), shrift (Rubik 900), musiqa (E♭-major 76 bpm), yangi sway.wav tovushi"
+  }
  }
 ]
