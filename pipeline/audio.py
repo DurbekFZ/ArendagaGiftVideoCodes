@@ -715,6 +715,17 @@ def twirl():
     save("twirl.wav", track * 0.8)
 
 
+def sway():
+    """A ribbon of festive bells swung once on its bow: a soft velvet swish of air that swells, dips and swells
+    again more gently (the swing out and back), no tone, ring or jingle (about 1.0 s)."""
+    x = t(1.0)
+    env = (np.sin(np.pi * np.clip(x / 0.42, 0, 1)) ** 2 + 0.55 * np.sin(np.pi * np.clip((x - 0.42) / 0.5, 0, 1)) ** 2)
+    air = lowpass(rng.standard_normal(len(x)), 1500) - lowpass(rng.standard_normal(len(x)), 260)
+    body = lowpass(rng.standard_normal(len(x)), 240) * 0.5
+    track = lowpass((air + body) * env, 2100) * np.minimum(1, x / 0.03) * np.minimum(1, (1.0 - x) / 0.12)
+    save("sway.wav", track * 0.8)
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -850,6 +861,8 @@ def ensure():
         surf()
     if not (OUT / "twirl.wav").exists():
         twirl()
+    if not (OUT / "sway.wav").exists():
+        sway()
 
 
 if __name__ == "__main__":

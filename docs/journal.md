@@ -1631,3 +1631,49 @@ yulduzcha, yongan fazalar). Shrift: Bodoni Moda 900 (25b dan beri) + Manrope 800
 66 bpm, C-minor (root 60), seed 977, `bed_V20261129c`, past ovozda. Yangi tovush `pipeline/audio.py` da: `twirl.wav` (aylanayotgan kulon — sekinlashayotgan
 yumshoq havo shitirlashi, ohangsiz, metall jarangi yo‘q; 2 marta, ikkinchisi pastroq). Ovoz: yo‘q. Keyingi video uchun: fil suyagi + safir, oy siferblati va
 fazalar halqasi, Bodoni Moda, kalendar ag‘darilishi, tanga aylanishini takrorlamang.
+
+## 2026-11-30 — V20261130a "Qo‘ng‘iroq"
+
+**Tahlil (2026-11-30 ~05:20 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari 126b, 127b, 128b, 129b solishtirilmadi; `metrics_error` yo‘q).**
+29a "To‘lqin" (Surge Board, ertalab) endi sahifaning eng ko‘p ko‘rilgan posti: 1 204 ko‘rish, qamrov 1 056, o‘tkazib yuborish 39,6%, o‘rtacha tomosha
+6,1 s (19,0 s video), 4 like, 3 saqlash; shu kechada obunachi 3 → 4. 29c "Oy kalendari" (Moon Pendant, kechqurun, ~14 soat) 112 / 105 / 61,3% / 3,1 s,
+1 like. Oldingi to‘rt post: 27a 134 / 42,1% / 5,2 s, 27c 124 / 44,5% / 5,0 s, 28a 130 / 43,6% / 6,1 s, 28c 141 / 37,9% / 5,9 s — saqlash 0, ulashish 0.
+**Solishtirish (ishonch past: ikki post, qamrov qisman tasodif).** Ushlab turish bo‘yicha To‘lqin to‘rt postdan farq qilmaydi (39,6% ≈ 37–44%, 6,1 s ≈ 5–6 s);
+uni ajratgan narsa — tarqatish (qamrov ×8) va saqlash. Ya’ni tuzilma tomoshani ushlaydi, qamrov esa bitta videoga tushgan. Oy kalendari esa tuzilma bir xil
+bo‘lsa ham (7 so‘z, tepada chapda "Telegram NFT sovg‘a ijarasi / Kuniga ... so‘m", ovozsiz) 61% ga tushdi. Birinchi soniyalardagi aniq farqlar:
+(1) harakat — To‘lqinda giftning o‘z animatsiyasi 0,3–2,5 s davomida to‘xtamaydi (dengiz ko‘tariladi, to‘lqin, baliq jag‘ ustidan sakraydi); Oy kalendarida
+0,2–1,0 s bitta tanga aylanishi, keyin kulon qotib turadi; (2) gift va fon — To‘lqinda kobalt taxta shaftoli fonda keskin ajralgan; Oy kalendarida safir kulon
+safir siferblat ustida turadi va yo‘qolib ketadi, ko‘rinadigan disk ~610 px (taxta ~750 px + baliq); (3) palitra — to‘yingan iliq kontrast vs och fil suyagi +
+mayda bezak (12 faza, orbita chiziqlari, yulduzchalar); (4) slot — ertalab vs kechqurun (lekin 28c kechqurun 37,9% oldi, shuning uchun bu asosiy sabab emas);
+(5) caption — To‘lqin "ijaraga oling" taklifi va "do‘stingizga yuboring" bilan boshlanadi, Oy kalendari bot ta’rifi bilan; ulashish ikkalasida 0, ta’siri noma’lum.
+So‘z soni, matn joylashuvi, uzunlik bir xil. Xulosa: birinchi 3 soniya davomida giftning o‘zida to‘xtovsiz katta harakat + gift fondan keskin ajralgan +
+bezak kam — saqlanadi; To‘lqin nusxalanmaydi.
+
+**Gift tanlovi.** Taxta ham, kulon ham bo‘lmagan oila, o‘z animatsiyasida eng ko‘p harakatlanadigani: pozalar to‘rida Candy Cane deyarli qimirlamaydi,
+Jingle Bells esa 180 kadr davomida kuchli tebranadi. Jingle Bells #64028 (24a dan beri, 6 kun): Blue Sapphire modeli 0,3%, Purple fon 2,1%, Gingerbread
+belgisi 2%; kuniga 1 000 so‘m (katalogdan, available). Ertaga dekabr — mavzuga mos.
+
+**G‘oya.** Qo‘ng‘iroq — bayram mayatnigi. 0-kadr: olxo‘ri-binafsha qishki kecha, qo‘ng‘iroqlar ortida iliq orxideya nuri, sekin qor, chetlarda xira gingerbread
+naqsh va yumshoq bokeh; ulkan Jingle Bells (quti 1320, markaz 470,1195; ko‘rinadigan qism ~x 60–860, y ~820–1550). Tepada chapda ramka tepasidan ip bilan
+osilgan blok: o‘rik pill "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 1 000 so‘m" (Rubik 900, 168 px, "so‘m" o‘rikda). Qo‘ng‘iroqlar 0-kadrdan tebranadi, 0,3 s dan
+har tebranishda o‘rik va krem "tovush halqalari" taraladi (jiringlash ko‘rinadi, eshitilmaydi; halqalar y > 880). 4,9 s "Jingle Bells / Blue Sapphire
+modeli — / atigi 0,3%"; 9,7 s "Profilingizda turadi / 3 kundan 30 kungacha"; 14,3 s narx (qo‘ng‘iroqlar sakraydi), 15,5 s @ArendagaGiftBot va "↑ Havola
+profilda". Har blok ipda mayatnikdek tebranib kirib to‘xtaydi (~0,8 s), tebranib ketadi. 17,2 s dan qo‘ng‘iroqlar 156↔179 pozalarda sekin chayqaladi. 19,0 s, ovozsiz.
+
+**Gift haqida muhim.** Jingle Bells 180 kadrlik sikl: 0 va 150–179 to‘g‘ri qaraydi; orada chapga-o‘ngga kuchli tebranadi (≈ 40 va 72 da biroz kichik va
+burilgan — faqat harakatda). Videoda `<Freeze frame={f % 180}>`, 516-kadrdan 156↔179 ping-pong; muqovada 0-poza. Pozalar to‘ri (har 8 kadr) tekshirildi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; blok A (6 so‘z) ~5,4–9,1 s (3,7 s); blok B (6 so‘z) ~10,2–13,7 s (3,5 s); narx ~14,8–19,0 s (4,2 s),
+bot va havola 15,8–19,0 s (3,2 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. "1 000 so‘m" o‘ng cheti x ≈ 960, y < 600 (o‘ng tugmalar zonasidan yuqori).
+Qor matn ustunida (x < 940, y 200–880) ko‘rinmaydi.
+
+**Nimani kuzatish kerak.** To‘xtovsiz tebranayotgan gift + to‘q-to‘yingan olxo‘ri fon bilan o‘tkazib yuborish 37–44% da qoladimi (55% dan oshsa — to‘q fon
+yoki gift sababchi bo‘lishi mumkin); ko‘rishlar 145 dan oshadimi (To‘lqin tarqatishi takrorlanadimi); 1 000 so‘mlik narx; saqlash/ulashish. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: bayram mayatnigi — ipga osilgan bloklar tebranib keladi, giftning tebranishidan "tovush halqalari" (yangi).
+Tartib: matn tepada chapda x = 70, gift markazda x = 470. Ko‘rinish: olxo‘ri gradient (#4a1a52 → #6e2f74), orxideya nuri #b56cb2, qor, xira gingerbread
+naqsh, bokeh. Palitra: fon — olxo‘ri (giftning Purple foni, misga split-komplementar); urg‘u — o‘rik #ffb27a (qo‘ng‘iroq yaltirog‘idan); neytral — qor kremi
+#fff4e8 va olxo‘ri siyoh #26082c; qo‘shimcha rang yo‘q. Shrift: Rubik 900 (22a dan beri gift videolarida birinchi) + Manrope 800. Matn harakati: tepadan
+osilgan mayatnik (spring). Musiqa: `calm`, 76 bpm, E♭-major (root 51, birinchi marta), seed 1031, `bed_V20261130a`, ovoz 0,3. Yangi tovush `pipeline/audio.py`
+da: `sway.wav` (tebranayotgan lenta — yumshoq baxmal havo shitirlashi, ohangsiz, jiringlamaydi; 2 marta, ikkinchisi pastroq). Ovoz: yo‘q. Keyingi video
+uchun: olxo‘ri + o‘rik, ipga osilgan mayatnik bloklar, tovush halqalari, Rubik, qishki qor olamini takrorlamang.
