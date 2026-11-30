@@ -1677,3 +1677,42 @@ naqsh, bokeh. Palitra: fon — olxo‘ri (giftning Purple foni, misga split-komp
 osilgan mayatnik (spring). Musiqa: `calm`, 76 bpm, E♭-major (root 51, birinchi marta), seed 1031, `bed_V20261130a`, ovoz 0,3. Yangi tovush `pipeline/audio.py`
 da: `sway.wav` (tebranayotgan lenta — yumshoq baxmal havo shitirlashi, ohangsiz, jiringlamaydi; 2 marta, ikkinchisi pastroq). Ovoz: yo‘q. Keyingi video
 uchun: olxo‘ri + o‘rik, ipga osilgan mayatnik bloklar, tovush halqalari, Rubik, qishki qor olamini takrorlamang.
+
+## 2026-11-30 — V20261130b "Slayd oqimi" (@TaqdimotKerakBot, beshinchi video)
+
+**Tahlil (2026-11-30 05:31 UTC o‘lchovi; faqat taqdimot postlari o‘zaro).** 126b "Uch qadam" 112 ko‘rish / qamrov 82 / o‘tkazib yuborish 90,2% /
+o‘rtacha 6,7 s, 1 like; 127b "Varaqlash" 107 / 83 / 93,1% / 2,2 s, 1 like; 128b "Uch olam" 113 / 91 / 88,3% / 2,3 s, 2 ulashish; 129b "Qaysi fandan?"
+107 / 91 / 85,4% / 2,3 s, 1 ulashish. Izoh va saqlash yo‘q; obunachi 4. To‘rttasi ham 107–113 ko‘rishda. O‘tkazib yuborish savol bilan ochilgan
+ikki postda biroz pasaygan (88,3 → 85,4%) va ulashishlar shu ikkisida — to‘rt post, bu tavsif, xulosa emas. Gift videolari shu sahifada 37–44%.
+Navbat bo‘sh edi.
+
+**Eski ochilishlarni tekshirish.** To‘rt videoning 0, 15, 30, 60, 90-kadrlari render qilindi. Hammasi deyarli qotgan kartalar: 126b — och muz-ko‘k
+fonda bitta slayd, 0–90 kadr bir xil; 127b — firuza fonda 0,6–1,0 s bitta ag‘darilish, keyin qotadi; 128b — to‘q siyoh fonda kichik yelpig‘ich, ikki
+marta almashadi; 129b — xantal fonda qotgan 2×2 to‘r, faqat ramka sakraydi. Ya’ni qahramon (slayd) birinchi 3 soniyada hech birida to‘xtovsiz
+harakat qilmagan. Gift tomonidagi gipoteza (qahramon to‘xtovsiz harakatda + to‘yingan fon) bugun shu jihatda sinaldi.
+
+**G‘oya.** Slayd oqimi. 0-kadrdan to‘yingan vermilion fon (#ff5c38 → #ec3f24 → #cf2c18, diagonal och yo‘llar doim suriladi); yuqori yarmida ikkita
+qiya (−6°) lenta: 9 tadan haqiqiy slayd (560 px) qarama-qarshi tomonga 14 px/kadr tezlikda to‘xtovsiz oqadi (0–4,3 s, oxirida shiddat bilan chiqib
+ketadi). Pastda qimirlamaydigan katta krem Anton "Taqdimotingiz / tayyormi?" (140 px) va limon plashkada "Tayyor taqdimot / buyurtma qiling"
+(Manrope 800). 4,3 s dan slaydlar birin-ketin o‘ngdan katta (1000 px) kirib, oldingisini chapga itaradi: jahon/04 → suv/03 → marketing/02 → pvid/06;
+ostida "Slaydlar / matni bilan tayyor" va "Botga kiring, / narxlarni ko‘ring" (birinchi so‘z Anton krem, ikkinchi qator siyoh plashkada limon).
+12,8 s lentalar qaytib sekinroq oqadi; siyoh kartada "@TaqdimotKerakBot" (limon @, Anton 88 px), "Telegramda / qidiring" (Anton 124 px), 15,4 s krem
+plashkada ulashish belgisi bilan "Guruhdoshingizga ulashing". 18,5 s, ovozsiz. Lentalarda gemini va chatgpt yo‘q; ism bor slaydlar (jahon/05, 06,
+islom/03, 08) va pvid/02, 03 yo‘q; islom faqat titul slaydi, o‘zgartirilmagan, ustida hech narsa yo‘q. "haqiqiy" so‘zi ishlatilmadi. Narx, muddat,
+tezlik, kafolat, "bepul", "Mavzuni botga yozing" yo‘q.
+
+**O‘qish tezligi.** Ochilish (6 so‘z) 0–4,3 s; blok A (4 so‘z) ~5,0–8,4 s (3,4 s); blok B (4 so‘z) ~9,1–12,7 s (3,6 s); bot 13,3–18,5 s (5,2 s),
+"Telegramda qidiring" 14,3–18,5 s (4,2 s), ulashish 15,4–18,5 s (3,1 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 6 so‘z. Matn x 60–880,
+y 935–1490; slaydlar y ~230–940 (lentalar) va 238–803 (katta slayd), o‘ng tugmalar zonasiga matn tushmaydi.
+
+**Nimani kuzatish kerak.** O‘tkazib yuborish 85% dan sezilarli pasayadimi (to‘xtovsiz harakatlanuvchi slaydlar + to‘yingan fon); o‘rtacha tomosha
+2,3 s dan oshadimi; ulashish ("Guruhdoshingizga ulashing"). Agar yana 85–90% bo‘lsa, ochilish harakati emas, auditoriya (gift uchun kelgan) sababchi
+bo‘lishi ehtimoli kuchayadi. Besh post — hali ham zaif dalil.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: oqim → o‘ngdan tutib olinadigan katta slaydlar → lentalar qaytadi (yangi). Ko‘rinish: to‘yingan
+vermilion, harakatlanuvchi diagonal yo‘llar, qiya slayd lentalari, krem hoshiyali kartalar. Palitra: fon — vermilion (marketing marjonidan, dekalar
+navy/firuzasiga komplementar); urg‘u — limon #ffd84a; neytral — krem #fff4e6 va siyoh #2a0d0a; qo‘shimcha rang yo‘q. Shrift: Anton (taqdimot
+videolarida birinchi marta) + Manrope 800. Musiqa: `calm`, 80 bpm, D-major (root 50, birinchi marta), seed 1153, `bed_V20261130b`, ovoz 0,28.
+Tovush: draft.wav 4 marta juda past (har slayd kirganda), lift.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: jahon 01/04/07/09/10, quyosh 01/02/03,
+suv 01/02/03, marketing 01/02/03, pvid 01/06/11/14, islom 01. Keyingi taqdimot videosi uchun: vermilion fon, qiya lentalar, Anton, "o‘ngdan kirib
+itarish" harakatini takrorlamang; harakatli ochilishni (agar natija bersa) boshqa shaklda saqlang.
