@@ -726,6 +726,17 @@ def sway():
     save("sway.wav", track * 0.8)
 
 
+def magnet():
+    """A fridge magnet card pressed onto a door: a soft, padded low tock with a tiny papery settle, no click or ring (about 0.3 s)."""
+    x = t(0.3)
+    noise = rng.standard_normal(len(x))
+    freq = 118 + 60 * np.exp(-x * 40)
+    body = np.sin(2 * np.pi * np.cumsum(freq) / SR) * np.exp(-x * 30) * 0.7
+    tap = lowpass(noise, 1100) * np.exp(-x * 70) * 0.35
+    settle = lowpass(noise, 2200) * np.exp(-np.maximum(0, x - 0.06) * 45) * (x > 0.06) * 0.08
+    save("magnet.wav", lowpass((body + tap + settle) * np.minimum(1, x / 0.004), 1600))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -863,6 +874,8 @@ def ensure():
         twirl()
     if not (OUT / "sway.wav").exists():
         sway()
+    if not (OUT / "magnet.wav").exists():
+        magnet()
 
 
 if __name__ == "__main__":

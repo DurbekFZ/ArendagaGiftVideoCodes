@@ -1716,3 +1716,54 @@ videolarida birinchi marta) + Manrope 800. Musiqa: `calm`, 80 bpm, D-major (root
 Tovush: draft.wav 4 marta juda past (har slayd kirganda), lift.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: jahon 01/04/07/09/10, quyosh 01/02/03,
 suv 01/02/03, marketing 01/02/03, pvid 01/06/11/14, islom 01. Keyingi taqdimot videosi uchun: vermilion fon, qiya lentalar, Anton, "o‘ngdan kirib
 itarish" harakatini takrorlamang; harakatli ochilishni (agar natija bersa) boshqa shaklda saqlang.
+
+## 2026-11-30 — V20261130c "Muzlatgich eshigi"
+
+**Tahlil (2026-11-30 ~14:20 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+Bugungi 30a "Qo‘ng‘iroq" (Jingle Bells, ertalab, ~8,5 soat) 144 ko‘rish / qamrov 113 / o‘tkazib yuborish 56,6% / o‘rtacha 4,1 s, faollik 0.
+29c "Oy kalendari" (Moon Pendant) 113 / 60,7% / 3,1 s. 29a "To‘lqin" (Surge Board) 1 214 ko‘rish / 39,6% / 6,1 s / 3 saqlash / 1 ulashish.
+Undan oldingi to‘rttasi: 27a "Qadoq" (Ice Cream) 42,1% / 5,2 s, 27c "Vitrina" (Whip Cupcake) 44,5% / 5,0 s, 28a "Muz" (Vice Cream) 43,6% /
+6,1 s, 28c "Uch shar" (Ice Cream) 37,9% / 5,9 s — hammasi 124–141 ko‘rish. Obunachi 4. Izoh yo‘q.
+**Kechagi gipoteza takrorlanmadi.** 30a giftning to‘xtovsiz harakati + kuchli kontrast bilan qurildi, lekin 56,6% — Oy kalendaridan (60,7%)
+biroz yaxshi, yaxshi beshlikdan (37–44%) ancha yomon. Ya’ni "to‘xtovsiz harakat + kontrast" yolg‘iz o‘zi sabab emas.
+**Beshlik nimasi bilan umumiy, oxirgi ikkitasida nima yo‘q.** Fon yorug‘ligi bo‘yicha emas: beshlikda krem, lilac, shaftoli, lekin to‘q
+shifer (Vitrina) va to‘q qarag‘ay (Muz) ham bor. Tuzilma bir xil (0-kadrda taklif + narx, 3 blok, ovozsiz, 19 s) — oxirgi ikkitasida ham
+xuddi shunday. Aniq farq — giftning o‘zi: beshlikdan to‘rttasi shirinlik/muzqaymoq, beshinchisi o‘yinchoqsimon akula-taxta; yomon ikkitasi —
+zargarlik kuloni va qo‘ng‘iroqlar. Shirinliklarda giftning o‘z animatsiyasida "yeyiladigan" voqea bor (tishlash, yorilish, sinish), kulon va
+qo‘ng‘iroq esa faqat aylanadi/tebranadi. Lekin 26c "Fokus" (Vice Cream) 63,7% olgan — oila ham kafolat emas. Ochiq xulosa: qisman gift
+oilasi (ovqat/o‘yinchoq tanish va "yegim keladi" hissi), qisman shovqin (har post ~110–145 ko‘rish, bitta post foizi ±10 punkt sakrashi
+mumkin). Dalil zaif — yetti nuqta.
+
+**Gift tanlovi.** Katalogdagi har nusxa avval ko‘rsatilgan; beshlikdagi nusxalarni takrorlamay, oziq oilasidan eng uzoq ko‘rsatilmaganlardan:
+Vice Cream #405492 (19a dan beri, 11 kun): Vanilla modeli 2%, Strawberry fon 1,5%, Bamboo belgisi 0,4%; kuniga 750 so‘m (katalogdan,
+available). Animatsiyasi kuchli: ko‘k folga paket qimirlaydi, ~62–70-kadrda yorilib, nur sochuvchi vafli muzqaymoqqa aylanadi, ~140–156 da
+yana o‘raladi. Ice Cream #211816 ham ko‘rildi (tishlanadi), lekin Ice Cream 27a va 28c da tishlash bilan bo‘ldi.
+
+**G‘oya.** Muzlatgich eshigi. Butun kadr — qulupnay-qizil emal retro muzlatgich eshigi (muzlatgich choki, qirov, o‘ngda krem tutqich,
+sekin nur yalqini, pastda bo‘sh magnitlar). Har matn — asal rang magnit bilan eshikka yopishtirilgan krem kartochka. 0-kadr: "TELEGRAM NFT
+SOVG‘A IJARASI / Kuniga / 750 so‘m" (Bricolage Grotesque 800, 176 px, "so‘m" qulupnayda, asal marker chizig‘i) va ulkan ko‘k paket; 0,7 s da
+paket yoriladi (foil.wav), krem halqa va asal/krem uchqunlar. 4,8 s "Vice Cream / Bamboo belgisi — / atigi 0,4%"; 9,5 s "Profilingizda
+turadi / 3 kundan 30 kungacha" (Caveat qo‘lyozma); 14,2 s narx, 15,4 s @ArendagaGiftBot va "↑ Havola profilda" (magnet.wav). Har karta
+yuqori chapdan urib yopishtiriladi (overshoot + mayda ezilish), yuqori o‘ngga yulib olinadi; har karta kirishidan oldin paket ikki
+baravar tezlikda qayta o‘ralib, karta qo‘nayotganda yana yoriladi — gift har almashinuvda harakatda. Yakunda muzqaymoq 40 px pastga
+tushadi. 19,0 s, ovozsiz.
+
+**Gift haqida muhim.** Vice Cream #405492: 180 kadrlik sikl (videoda 1:1): 0–60 paket, ~62–70 yorilish, 72–138 muzqaymoq (to‘g‘ri qaraydi),
+140–156 qayta o‘ralish. 124 dan keyingi pozalarda pastda folga qaytib ko‘rina boshlaydi — tebranish 98↔124 da. **Texnik:** 1 kadrli
+muqova kompozitsiyasida `<Freeze frame={N}>` Lottie’ni N pozaga o‘tkazmaydi (doim 0-poza chiqadi). Muqovada `animationData={{...gift, ip: N}}`
+ishlatildi — shunda 0-kadr N pozani ko‘rsatadi. Keyingi videolarda muqova uchun shu usuldan foydalaning.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,2 s; A (6 so‘z) ~5,2–8,9 s (3,7 s); B (6 so‘z) ~9,9–13,6 s (3,7 s); narx ~14,6–19,0 s (4,4 s),
+bot va havola 15,8–19,0 s (3,2 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Kartalar x 60–~890, y 240–720; bot va havola
+y 712–890; gift y ~860–1530, x ~230–760.
+
+**Nimani kuzatish kerak.** Oziq gift + har blokda giftning o‘z voqeasi bilan o‘tkazib yuborish 37–44% ga qaytadimi. Qaytsa — gift oilasi
+gipotezasi kuchayadi (shirinlik/o‘yinchoq tanlash); 55% dan oshsa — gift ham emas, asosan shovqin yoki tarqatish. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: muzlatgich magnitlari — karta urib yopishtiriladi/yulib olinadi, har karta bilan paket
+yoriladi (yangi). Tartib: matn tepada chapda x = 60, gift x = 470. Ko‘rinish: qulupnay emal eshik (#f26a7c → #e4505f → #c93a4c), chok va
+qirov, krem tutqich, nur yalqini, magnitlar. Palitra: fon — qulupnay (giftning Strawberry foni, ko‘k paketga deyarli komplementar); urg‘u —
+vafli asal #ffc54d; neytral — vanil krem #fff4e3 va rezavor siyoh #3a0d1a; qo‘shimcha rang yo‘q (ko‘k faqat giftda). Shrift: Bricolage
+Grotesque 800 + Caveat 700 + Manrope 800. Musiqa: `calm`, 64 bpm, C-major (root 48), seed 1259, `bed_V20261130c`, ovoz 0,3. Tovush: foil.wav
+2 marta (ikkinchisi past), yangi `magnet.wav` (`pipeline/audio.py`: yumshoq bo‘g‘iq "tok", jaranglamaydi) 1 marta. Ovoz: yo‘q. Keyingi
+video uchun: qulupnay + asal, muzlatgich eshigi, magnitli kartalar, Bricolage + Caveat ni takrorlamang.
