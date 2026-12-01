@@ -1814,3 +1814,39 @@ qo‘shimcha — konfet gilosi #d8313b (pill va dasturxon); firuza faqat giftda.
 Manrope 800. Matn harakati: bug‘dek ko‘tarilish (blur → aniq). Musiqa: `calm`, 74 bpm, B♭-major (root 58), seed 1367, `bed_V20261201a`, ovoz 0,3.
 Tovush: yangi `steam.wav` (`pipeline/audio.py`: sekin, yumshoq nafasdek bug‘ ko‘tarilishi, ohangsiz) 2 marta (ikkinchisi past), feltdrop.wav 1 marta.
 Ovoz: yo‘q. Keyingi video uchun: kakao + karamel, katak dasturxon, latte-art spiral, Alfa Slab, bug‘dek ko‘tarilishni takrorlamang.
+
+## 2026-12-01 — V20261201b "Lupa" (@TaqdimotKerakBot, oltinchi video)
+
+**Tahlil (2026-12-01 05:32 UTC o‘lchovi; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** 126b "Uch qadam" 112 ko‘rish / qamrov 82 /
+o‘tkazib yuborish 90,2% / o‘rtacha 6,7 s, 1 like; 127b "Varaqlash" 108 / 84 / 93,1% / 2,1 s, 1 like; 128b "Uch olam" 114 / 92 / 88,5% / 2,3 s,
+2 ulashish; 129b "Qaysi fandan?" 107 / 92 / 85,4% / 2,3 s, 1 ulashish; 130b "Slayd oqimi" 105 / 91 / 84,5% / 1,8 s, ulashish 0. Izoh va saqlash
+yo‘q; obunachi 4. Beshta ochilish sinaldi (qotgan karta va uch qadam; bitta ag‘darilish; uch deka bilan savol; muqova to‘ri bilan savol; to‘yingan
+fonda to‘xtovsiz slayd lentalari) — hech biri o‘tkazib yuborishni 84–93% oralig‘idan chiqarmadi, shu sahifadagi gift videolari esa 37–60%.
+Ochiq aytaman: bu dalillarga ko‘ra ochilish dizayni hal qiluvchi emas; ehtimoliyroq sabab — auditoriya (sahifa Telegram sovg‘alari
+qiziqishi bo‘yicha ko‘rsatiladi). Bu taxmin, isbot emas, va yechim topilmadi. Ulashish beshtadan uchtasida bor (jami 3) — oxiridagi ulashish
+taklifi saqlandi. Navbat bo‘sh edi.
+
+**G‘oya.** Yangi hiyla emas — qoidaga ko‘ra toza, chiroyli, halol video. Egasining yangi dekalari: `healthy` (ingliz tilida), `atom`, `biznes`
+(faqat 03 va 05). 0-kadr: to‘q o‘rmon-yashil fon (sekin suzuvchi nur, nuqta maydoni, burchaklarda aylanuvchi orbita chiziqlari), tepada
+healthy/01 "Being Healthy" muqovasi 1000 px, aniq; ustida laym lupa yurak belgisini kattalashtiradi va slayd bo‘ylab suzadi (olma, yuguruvchi).
+Pastda "Tayyor / taqdimot" (Paytone One 132 px, oq) va laym plashkada "buyurtma qiling". 4,5 s healthy/08 (lupa kun tartibi belgilari
+bo‘ylab), keyin healthy/03 — "Ingliz / tilida ham". 8,1 s atom/01 (lupa atom chizmasida), atom/03 (lupa uglerod yadrosida) — "Slaydlar / matni
+bilan tayyor". 11,7 s biznes/05, keyin biznes/03 (lupasiz) — "Botga kiring, / narxlarni ko‘ring". 15,3 s uch muqova yelpig‘ichi (healthy/01,
+atom/01, biznes/05), laym kartada "@TaqdimotKerakBot", "Telegramda / qidiring", 17,5 s "Do‘stingizga yuboring". 19,8 s, ovozsiz.
+Lupa faqat rasm va belgilar ustida turadi, so‘z ustida emas — kattalashgan oynada yarim so‘z ko‘rinmaydi (birinchi renderda sarlavha
+bo‘laklari ko‘ringan edi, tuzatildi). healthy/06 va biznesning boshqa slaydlari ishlatilmadi; "haqiqiy" so‘zi yo‘q. Narx, muddat, tezlik,
+kafolat, "bepul", "Mavzuni botga yozing" yo‘q. Caption: "Taqdimot kerak bo‘lgan do‘stingizga yuboring 🙌".
+
+**O‘qish tezligi.** Ochilish (4 so‘z) 0–4,2 s; A (3 so‘z) ~4,8–7,7 s; B (4 so‘z) ~8,6–11,5 s; C (4 so‘z) ~12,1–15,0 s; bot 15,4–19,8 s (4,4 s),
+"Telegramda qidiring" 16,4–19,8 s (3,4 s), ulashish 17,5–19,8 s (2,3 s). Bir soniyada ikki yangi matn bloki yo‘q, ekranda ≤ 4 so‘z (slayd
+matnidan tashqari). Matn x 60–880, y 920–1400; slaydlar y ~236–800; yangi slayd pastdan faqat 160 px ko‘tariladi va matn zonasini kesib o‘tmaydi.
+
+**Nimani kuzatish kerak.** Ingliz tilidagi deka va "Ingliz tilida ham" ulashish yoki izoh keltiradimi. O‘tkazib yuborish yana 84–93% bo‘lsa —
+auditoriya taxmini kuchayadi; buni dizayn bilan hal qilishga urinmaslik kerak.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: lupa bilan yaqindan ko‘rish (yangi). Ko‘rinish: to‘q o‘rmon-yashil gradient (#1d4a37 → #143628 →
+#0b2018), yumshoq nurlar, nuqta maydoni, orbita ellipslari; oq hoshiyali slayd kartalari. Palitra: fon — healthy muqovasining yashili; urg‘u —
+laym #c9ef4a (atom elektroni, yashilga analog); neytral — oq #f6f8ef va yashil siyoh #0b1f16; qo‘shimcha rang yo‘q. Shrift: Paytone One
+(birinchi marta) + Manrope 800. Musiqa: `calm`, 70 bpm, F-major (root 53, birinchi marta), seed 1789, `bed_V20261201b`, ovoz 0,28. Tovush:
+hover.wav 2 marta juda past (lupa chiqishi va yakun), magnet.wav 3 marta juda past (blok boshlarida). Ovoz: yo‘q. Dekalar: healthy 01/03/08,
+atom 01/03, biznes 03/05. Keyingi taqdimot videosi uchun: yashil + laym, lupa, Paytone One, pastdan ko‘tariladigan bitta katta slaydni takrorlamang.

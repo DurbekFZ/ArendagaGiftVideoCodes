@@ -1,0 +1,15 @@
+{
+  "id": "V20261201b",
+  "slugs": [],
+  "caption": "Tayyor taqdimot buyurtma qiling 📊\n\nSlaydlar matni bilan tayyor bo‘ladi. Ingliz tilida ham. Videoda — sog‘lom turmush (ingliz tilida), kimyo va tadbirkorlik bo‘yicha namunalar.\n\nBotga kiring, narxlarni ko‘ring va buyurtma bering: Telegramda @TaqdimotKerakBot ni qidiring.\n\nTaqdimot kerak bo‘lgan do‘stingizga yuboring 🙌\n\n#taqdimot #prezentatsiya #slayd #talaba #oqituvchi #uzbekistan",
+  "hero_ms": 1300,
+  "music": {"name": "bed_V20261201b", "style": "calm", "bpm": 70, "root": 53, "scale": "major", "seconds": 20, "seed": 1789},
+  "concept": {
+    "product": "taqdimot",
+    "title": "Lupa",
+    "hook": "Birinchi kadrdan to‘q o‘rmon-yashil fonda tepada katta (1000 px) aniq \"Being Healthy\" muqova slaydi, ustida laym rangli lupa sarlavhani kattalashtirib ko‘rsatadi va slayd bo‘ylab suzadi; pastda oddiy so‘zlarda \"Tayyor taqdimot\" (Paytone One) va laym plashkada \"buyurtma qiling\"",
+    "format": "Lupa bilan yaqindan ko‘rish (yangi): har slayd pastdan ko‘tarilib keladi, lupa uning tafsilotlari (raqamlar, atom chizmasi, kartalar) ustidan sekin yuradi; uch qisqa blok — \"Ingliz tilida ham\" (healthy 10, 03), \"Slaydlar matni bilan tayyor\" (atom 01, 03), \"Botga kiring, narxlarni ko‘ring\" (biznes 05, 03); oxirida uch muqova yelpig‘ichi, laym kartada @TaqdimotKerakBot, \"Telegramda qidiring\", \"Do‘stingizga yuboring\"",
+    "why": "Besh taqdimot posti besh xil ochilish bilan 84,5–93,1% o‘tkazib yuborilgan, gift videolari shu sahifada 37–60%: ochilish dizayni hal qiluvchi emas ko‘rinadi, ehtimoliy sabab — auditoriya (sahifa gift qiziqishi bo‘yicha ko‘rsatiladi). Shuning uchun yangi hiyla emas: qoidaga ko‘ra toza, chiroyli, halol video — 0-kadrda taklif va slayd, slaydlar katta, kam so‘z, qulay sur’at, oxirida ulashish taklifi (beshdan uchtasi ulashilgan).",
+    "differs": "Format (lupa bilan yaqindan ko‘rish — avval qadamlar, ag‘darish, rang olamlari, tanlov ramkasi, lentalar), ko‘rinish (to‘q o‘rmon-yashil + laym, nuqta maydoni, orbita chiziqlari — avval muz-ko‘k, firuza, siyoh, xantal, vermilion), shrift (Paytone One — birinchi marta), dekalar (healthy, atom, biznes — birinchi marta), ingliz tilidagi deka, ulashish so‘zi (\"Do‘stingizga yuboring\"), musiqa (calm F-major 70 bpm, root 53 birinchi marta), tovush (hover va magnet)"
+  }
+}
