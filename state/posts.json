@@ -1610,5 +1610,29 @@
    "differs": "Format (lupa bilan yaqindan ko‘rish — avval qadamlar, ag‘darish, rang olamlari, tanlov ramkasi, lentalar), ko‘rinish (to‘q o‘rmon-yashil + laym, nuqta maydoni, orbita chiziqlari — avval muz-ko‘k, firuza, siyoh, xantal, vermilion), shrift (Paytone One — birinchi marta), dekalar (healthy, atom, biznes — birinchi marta), ingliz tilidagi deka, ulashish so‘zi (\"Do‘stingizga yuboring\"), musiqa (calm F-major 70 bpm, root 53 birinchi marta), tovush (hover va magnet)"
   },
   "measured_at": "2026-12-01T14:31:19+00:00"
+ },
+ {
+  "name": "20261201-1933-V20261201c",
+  "published_at": "2026-12-01T14:36:33+00:00",
+  "style": "custom",
+  "hook": "V20261201c",
+  "gifts": [
+   "icecream-211816"
+  ],
+  "slot_hour": 19,
+  "seconds": 19.2,
+  "media_id": "18162797251520307",
+  "permalink": "https://www.instagram.com/reel/DgaNT5isXVy/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261201c",
+  "concept": {
+   "title": "Qor shari",
+   "hook": "Birinchi kadr — tungi ko‘k osmon, qor yog‘adi; tepada chapda oq yorliq \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga / 750 so‘m\" (Fredoka 700, 180 px, 750 oltin, so‘m oq); ostida ichidan oltin nur bilan yonayotgan katta shisha qor shari, ichida ko‘k Ice Cream; 0,2 s da shar silkinadi va ichidagi qor aylanib ko‘tariladi",
+   "format": "Qor shari (yangi): har almashinuv — silkitish: shar tagida tebranadi, ichidagi qor gift atrofida girdob bo‘lib aylanadi va sekin cho‘kadi, yangi matn qor parchasidek tushib joyiga qo‘nadi. \"Ice Cream / Breeze belgisi — atigi 0,4%\", \"Profilingizni bezaydi / 3 kundan 30 kungacha\", keyin narx, bot va havola",
+   "why": "Gift postlarida shirinlik/o‘yinchoq giftlar 38–50% o‘tkazib yuborish, kulon/qo‘ng‘iroq/olov 57–91% (kichik namuna, gift va dizayn chalkash). Ishlatilmagan slug qolmadi — oziq oilasidan eng uzoq ko‘rsatilmagan va so‘nggi beshlikda bo‘lmagan gift: Ice Cream #211816 (18-noyabr). Tuzilma ishlagani kabi (0-kadrda taklif va narx, 3 blok, ovozsiz); olam, palitra, shrift, harakat va musiqa yangi. 1-dekabr — qishning birinchi kuni, qor shari mavsumga mos.",
+   "differs": "Ko‘rinish (tungi ko‘k osmon, ichidan oltin yonuvchi shisha qor shari, qor uyumi — yangi), format/harakat (silkitish, girdob, qor parchasidek qo‘nuvchi matn — yangi), palitra (tungi ko‘k + eski oltin + qor oqi; oxirgi beshlikda ko‘k fon yo‘q), shrift (Fredoka — 26-noyabrdan beri birinchi), tovush (yangi globe.wav, calm B-minor 58 bpm)"
+  }
  }
 ]
