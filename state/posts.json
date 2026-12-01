@@ -1539,5 +1539,29 @@
    "differs": "Ko‘rinish (qulupnay-qizil emal muzlatgich eshigi, krem tutqich, qirov chok, magnitlar — yangi), palitra (qulupnay + asal + krem/rezavor siyoh; ko‘k faqat giftda), shrift (Bricolage Grotesque 800 gift videolarida 23b dan beri, Caveat 17c dan beri), matn harakati (magnitli karta urib yopishtiriladi va yulib olinadi — yangi), tovush (yangi magnet.wav, calm C-major 64 bpm), gift (Vice Cream #405492, 19a dan beri birinchi marta)"
   },
   "measured_at": "2026-12-01T05:32:52+00:00"
+ },
+ {
+  "name": "20261201-1034-V20261201a",
+  "published_at": "2026-12-01T05:38:25+00:00",
+  "style": "custom",
+  "hook": "V20261201a",
+  "gifts": [
+   "holidaydrink-3492"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.2,
+  "media_id": "18138702166763522",
+  "permalink": "https://www.instagram.com/reel/DgZPu6jSvlK/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261201a",
+  "concept": {
+   "title": "Qish menyusi",
+   "hook": "Birinchi kadr — to‘q kakao rang qishki kafe, krujka ortida giftning karamel nuri; tepada chapda gilos rang pill \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga / 750 so‘m\" (Alfa Slab One 168 px, karamel va krem); ostida ulkan Holiday Drink krujkasi (firuza, shokolad oqimi, muz kristallari yaltiraydi), bug‘ ko‘tariladi",
+   "format": "Bug‘dek ko‘tariladigan menyu (yangi): har matn krujkadan bug‘dek ko‘tarilib kiradi (bir necha kadr xira, keyin aniq) va yuqoriga uchib ketadi; har almashinuvda krujka \"aralashtiriladi\" — orqadagi latte-art spirali tezlashadi, likopcha atrofida sut to‘lqini taraladi, krujka sakraydi. \"Holiday Drink / Caramel foni — atigi 1,2%\", \"Profilingizda turadi / 3 kundan 30 kungacha\", keyin narx, bot va havola",
+   "why": "27-noyabrdan beri gift postlari: shirinlik/o‘yinchoq giftlar (Ice Cream, Vice Cream, Whip Cupcake, Surge Board) 37–45% o‘tkazib yuborish, Moon Pendant, Jingle Bells 57–61%. Gift va dizayn chalkash, namunalar oz, lekin ajralish izchil. Shuning uchun oziq oilasidan hali hech qachon ko‘rsatilmagan gift (Holiday Drink — kakao krujkasi), tuzilma o‘sha (0-kadrda taklif va narx, 3 blok, ovozsiz); olam, palitra, shrift va harakat yangi.",
+   "differs": "Gift (Holiday Drink — birinchi marta), ko‘rinish (to‘q kakao kafe, karamel nur, latte-art spiral, gilos-krem katak dasturxon, likopcha — yangi), palitra (kakao + karamel + krem, gilos faqat pill va dasturxonda), shrift (Alfa Slab One — birinchi marta), matn harakati (bug‘dek ko‘tarilish — yangi), tovush (yangi steam.wav, calm B♭-major 74 bpm)"
+  }
  }
 ]
