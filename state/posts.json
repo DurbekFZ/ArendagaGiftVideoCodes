@@ -1575,5 +1575,28 @@
    "differs": "Gift (Holiday Drink — birinchi marta), ko‘rinish (to‘q kakao kafe, karamel nur, latte-art spiral, gilos-krem katak dasturxon, likopcha — yangi), palitra (kakao + karamel + krem, gilos faqat pill va dasturxonda), shrift (Alfa Slab One — birinchi marta), matn harakati (bug‘dek ko‘tarilish — yangi), tovush (yangi steam.wav, calm B♭-major 74 bpm)"
   },
   "measured_at": "2026-12-01T07:35:34+00:00"
+ },
+ {
+  "name": "20261201-1237-V20261201b",
+  "published_at": "2026-12-01T07:40:08+00:00",
+  "style": "custom",
+  "hook": "V20261201b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.82,
+  "media_id": "17961706239018112",
+  "permalink": "https://www.instagram.com/reel/DgZdrrdBeOJ/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261201b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Lupa",
+   "hook": "Birinchi kadrdan to‘q o‘rmon-yashil fonda tepada katta (1000 px) aniq \"Being Healthy\" muqova slaydi, ustida laym rangli lupa sarlavhani kattalashtirib ko‘rsatadi va slayd bo‘ylab suzadi; pastda oddiy so‘zlarda \"Tayyor taqdimot\" (Paytone One) va laym plashkada \"buyurtma qiling\"",
+   "format": "Lupa bilan yaqindan ko‘rish (yangi): har slayd pastdan ko‘tarilib keladi, lupa uning tafsilotlari (raqamlar, atom chizmasi, kartalar) ustidan sekin yuradi; uch qisqa blok — \"Ingliz tilida ham\" (healthy 10, 03), \"Slaydlar matni bilan tayyor\" (atom 01, 03), \"Botga kiring, narxlarni ko‘ring\" (biznes 05, 03); oxirida uch muqova yelpig‘ichi, laym kartada @TaqdimotKerakBot, \"Telegramda qidiring\", \"Do‘stingizga yuboring\"",
+   "why": "Besh taqdimot posti besh xil ochilish bilan 84,5–93,1% o‘tkazib yuborilgan, gift videolari shu sahifada 37–60%: ochilish dizayni hal qiluvchi emas ko‘rinadi, ehtimoliy sabab — auditoriya (sahifa gift qiziqishi bo‘yicha ko‘rsatiladi). Shuning uchun yangi hiyla emas: qoidaga ko‘ra toza, chiroyli, halol video — 0-kadrda taklif va slayd, slaydlar katta, kam so‘z, qulay sur’at, oxirida ulashish taklifi (beshdan uchtasi ulashilgan).",
+   "differs": "Format (lupa bilan yaqindan ko‘rish — avval qadamlar, ag‘darish, rang olamlari, tanlov ramkasi, lentalar), ko‘rinish (to‘q o‘rmon-yashil + laym, nuqta maydoni, orbita chiziqlari — avval muz-ko‘k, firuza, siyoh, xantal, vermilion), shrift (Paytone One — birinchi marta), dekalar (healthy, atom, biznes — birinchi marta), ingliz tilidagi deka, ulashish so‘zi (\"Do‘stingizga yuboring\"), musiqa (calm F-major 70 bpm, root 53 birinchi marta), tovush (hover va magnet)"
+  }
  }
 ]
