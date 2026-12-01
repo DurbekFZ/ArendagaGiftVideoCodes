@@ -1771,3 +1771,46 @@ video uchun: qulupnay + asal, muzlatgich eshigi, magnitli kartalar, Bricolage + 
 ## 2026-11-30 — uchta yangi namuna (1-dekabr videosi uchun)
 
 Egasi ikkita taqdimot berdi: `healthy` ("Being Healthy", ingliz tilida, 11 slayd; 06-slayd ishlatilmaydi) va `biznes` ("9 blokli biznes-model sxemasi", 11 slayd; faqat 03 va 05-slaydlar ishlatiladi — qolganlarida shartli narxlar, foyda, to‘lov brendlari va ish usuli bor). Dispetcher uchinchisini yasadi: `atom` (Kimyo, "Atom tuzilishi", 4 slayd). 1-dekabr videosida shu uchtasi ko‘rsatilsin.
+
+## 2026-12-01 — V20261201a "Qish menyusi"
+
+**Tahlil (2026-12-01 ~05:20 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+Kechagi 30c "Muzlatgich eshigi" (Vice Cream, kechqurun, ~14 soat) 127 ko‘rish / qamrov 113 / o‘tkazib yuborish 43,2% / o‘rtacha 5,2 s, 1 like —
+yana yaxshi guruhda. 30a "Qo‘ng‘iroq" (Jingle Bells) 159 / 57,1% / 4,3 s, 1 saqlash. 27-noyabrdan beri gift postlari oila bo‘yicha:
+shirinlik/o‘yinchoq — 27a Ice Cream 42,6%, 27c Whip Cupcake 45,0%, 28a Vice Cream 43,6%, 28c Ice Cream 37,9%, 29a Surge Board 39,7% (1 219 ko‘rish,
+3 saqlash), 30c Vice Cream 43,2% → 38–45%, o‘rtacha tomosha 4,9–6,1 s; kulon/qo‘ng‘iroq — 29c Moon Pendant 61,1% / 3,1 s, 30a Jingle Bells 57,1% / 4,3 s
+(undan oldin 25b Chill Flame 90,8%, 21b Chill Flame 83,7%, 21a Moon Pendant 72,3%). Taxminan o‘nta postda ajralish izchil, lekin gift va dizayn
+chalkash (har gift o‘z dizayni bilan chiqqan), har post ~110–160 ko‘rish — kichik namuna, xulosa ehtiyotkor. Izoh yo‘q, ulashish 0, obunachi 4.
+Ko‘rishlar 29a dan tashqari 110–160 oralig‘ida qolmoqda; tarqatish hali tasodifiy ko‘rinadi.
+
+**Gift tanlovi.** Ilgari ko‘rsatilgan nusxalar: moonpendant-95850, jackinthebox-71197, hexpot-42707, jinglebells-64028, vicecream-405488,
+vicecream-405489, vicecream-405492, vicecream-48461, icecream-192500, icecream-211816, icecream-62286, candycane-194062, chillflame-164026,
+chillflame-55224, poolfloat-125175, surgeboard-19409, surgeboard-25384, surgeboard-3194, whipcupcake-40503, libertyfigure-188694, libertyfigure-45183.
+Katalogda yangi paydo bo‘lgan **Holiday Drink #3492** hech qachon ko‘rsatilmagan va oziq oilasidan (kakao krujkasi: firuza krujka, shokolad oqimi,
+konfet tayoqcha, vafli naychalar, xolli, yaltiraydigan muz kristallari) — shuni tanladim. Crystal Shot modeli 1,4%, Caramel foni 1,2%, Santa Hat
+belgisi 1,2%; kuniga 750 so‘m (katalogdan, available; chegirmalar 0/3/5/7%). Model nomi ekranda ishlatilmadi ("shot" so‘zi spirtli ichimlikka ishora
+qilib qolmasin); faqat Caramel foni ko‘rsatildi.
+
+**Gift haqida muhim.** 180 kadrlik sikl: kristallar yaltiraydi va aylanadi, krujka 48–84 kadrda biroz buriladi (siqilmaydi), 0–24 va 90–126 to‘g‘ri
+qaraydi. Videoda 1:1 ijro, 462-kadrdan (yakun) 90↔126 ping-pong; muqovada `ip: 108`. Ko‘rinadigan qism quti eni ~54%, bo‘yi ~60%.
+
+**G‘oya.** Qish menyusi. To‘q kakao qishki kafe: krujka ortida giftning karamel foni iliq nur bo‘lib yonadi, orqada latte-art spirali sekin aylanadi,
+krujkadan uch tasma bug‘ ko‘tariladi (y 600 dan oldin so‘nadi), krujka krem likopchada, pastda gilos-krem katak dasturxon (y ≥ 1530, faqat bezak).
+0-kadr: gilos pill "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 750 so‘m" (Alfa Slab One 168 px; 750 karamel, so‘m krem, karamel chiziq). Har matn krujkadan
+bug‘dek ko‘tarilib kiradi (12 kadr xira→aniq) va yuqoriga uchib ketadi; har almashinuvda "aralashtirish": spiral tezlashadi, likopcha atrofida sut
+to‘lqini taraladi, krujka sakraydi. 4,9 s "Holiday Drink / Caramel foni — / atigi 1,2%"; 9,7 s "Profilingizda turadi / 3 kundan 30 kungacha";
+14,5 s narx, 15,6 s @ArendagaGiftBot va "↑ Havola profilda". 19,2 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; A (6 so‘z) ~5,3–9,1 s (3,8 s); B (6 so‘z) ~10,2–13,9 s (3,7 s); narx ~15,0–19,2 s (4,2 s), bot va havola
+~16,0–19,2 s (3,1 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~860, y 232–~770; gift x ~150–800, y ~790–1510.
+
+**Nimani kuzatish kerak.** Yangi oziq gift (ichimlik) bilan o‘tkazib yuborish 38–45% da qoladimi — qolsa, oila gipotezasi kuchayadi; 55% dan oshsa,
+"oziq" emas, aniq giftlar (muzqaymoq, taxta) ishlagan bo‘lishi mumkin. To‘q fon bilan ham yaxshi ushlaydimi. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: bug‘dek ko‘tariladigan menyu + "aralashtirish" almashinuvi (yangi). Tartib: matn tepada chapda x = 70,
+gift x = 470. Ko‘rinish: kakao gradient (#2a120b → #4a2414 → #6b3519), karamel nur, latte-art spiral, bug‘ tasmalari, krem likopcha, gilos-krem katak
+dasturxon. Palitra: fon — kakao (giftning Caramel foniga analog), urg‘u — karamel #f0b052, neytral — sut ko‘pigi kremi #fff3e2 va kakao siyoh #24100a;
+qo‘shimcha — konfet gilosi #d8313b (pill va dasturxon); firuza faqat giftda. Shrift: Alfa Slab One (yangi, `@fontsource/alfa-slab-one` qo‘shildi) +
+Manrope 800. Matn harakati: bug‘dek ko‘tarilish (blur → aniq). Musiqa: `calm`, 74 bpm, B♭-major (root 58), seed 1367, `bed_V20261201a`, ovoz 0,3.
+Tovush: yangi `steam.wav` (`pipeline/audio.py`: sekin, yumshoq nafasdek bug‘ ko‘tarilishi, ohangsiz) 2 marta (ikkinchisi past), feltdrop.wav 1 marta.
+Ovoz: yo‘q. Keyingi video uchun: kakao + karamel, katak dasturxon, latte-art spiral, Alfa Slab, bug‘dek ko‘tarilishni takrorlamang.

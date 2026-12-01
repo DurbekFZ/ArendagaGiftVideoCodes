@@ -737,6 +737,16 @@ def magnet():
     save("magnet.wav", lowpass((body + tap + settle) * np.minimum(1, x / 0.004), 1600))
 
 
+def steam():
+    """Warm steam curling up from a mug: a slow, soft, breathy rise of air that thins out, no hiss peak and no tone (about 1.3 s)."""
+    x = t(1.3)
+    noise = rng.standard_normal(len(x))
+    shape = np.minimum(1, x / 0.35) ** 2 * np.exp(-np.maximum(0, x - 0.45) * 3.2)
+    air = lowpass(noise, 700 + 900 * np.minimum(1, x / 0.8)) - lowpass(noise, 220)
+    drift = 1 + 0.18 * np.sin(2 * np.pi * 3.5 * x)
+    save("steam.wav", lowpass(air * shape * drift * 0.8, 2200))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -876,6 +886,8 @@ def ensure():
         sway()
     if not (OUT / "magnet.wav").exists():
         magnet()
+    if not (OUT / "steam.wav").exists():
+        steam()
 
 
 if __name__ == "__main__":
