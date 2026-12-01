@@ -747,6 +747,20 @@ def steam():
     save("steam.wav", lowpass(air * shape * drift * 0.8, 2200))
 
 
+def globe():
+    """A snow globe being shaken: two soft, muffled sloshes of water back and forth, then a faint settling hush; no tone,
+    no click and no ring (about 1.4 s)."""
+    x = t(1.4)
+    noise = rng.standard_normal(len(x))
+    body = lowpass(noise, 520) - lowpass(noise, 90)
+    env = np.zeros(len(x))
+    for at, gain, width in ((0.05, 1.0, 0.22), (0.38, 0.75, 0.24), (0.72, 0.35, 0.5)):
+        k = np.clip((x - at) / width, 0, None)
+        env += gain * (k ** 1.5) * np.exp(-k * 2.6)
+    wobble = 1 + 0.12 * np.sin(2 * np.pi * 7 * x)
+    save("globe.wav", lowpass(body * env * wobble, 1400))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -888,6 +902,8 @@ def ensure():
         magnet()
     if not (OUT / "steam.wav").exists():
         steam()
+    if not (OUT / "globe.wav").exists():
+        globe()
 
 
 if __name__ == "__main__":

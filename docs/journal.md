@@ -1850,3 +1850,45 @@ laym #c9ef4a (atom elektroni, yashilga analog); neytral — oq #f6f8ef va yashil
 (birinchi marta) + Manrope 800. Musiqa: `calm`, 70 bpm, F-major (root 53, birinchi marta), seed 1789, `bed_V20261201b`, ovoz 0,28. Tovush:
 hover.wav 2 marta juda past (lupa chiqishi va yakun), magnet.wav 3 marta juda past (blok boshlarida). Ovoz: yo‘q. Dekalar: healthy 01/03/08,
 atom 01/03, biznes 03/05. Keyingi taqdimot videosi uchun: yashil + laym, lupa, Paytone One, pastdan ko‘tariladigan bitta katta slaydni takrorlamang.
+
+## 2026-12-01 — V20261201c "Qor shari"
+
+**Tahlil (2026-12-01 ~14:20 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+Bugungi ertalabki 01a "Qish menyusi" (Holiday Drink, birinchi marta ko‘rsatilgan oziq gift) ~8,5 soatda 129 ko‘rish / qamrov 114 / o‘tkazib
+yuborish 49,6% / o‘rtacha 4,3 s, 1 ulashish (gift postlarida 29a dan beri birinchi ulashish). 30c "Muzlatgich eshigi" 43,3% / 5,1 s da qaror topdi.
+Obunachi 4 → 5. Izoh yo‘q. **Gift oilasi bo‘yicha hisob:** shirinlik/o‘yinchoq — 27a 42,6%, 27c 45,0%, 28a 43,6%, 28c 37,9%, 29a 39,7%, 30c 43,3%,
+01a 49,6% → 38–50%, o‘rtacha tomosha 4,3–6,1 s; kulon/qo‘ng‘iroq/olov — 29c 61,1%, 30a 57,5% (avval 25b 90,8%, 21b 83,7%, 21a 72,3%) → 57–91%.
+01a ikki guruh orasida: oila gipotezasi biroz qo‘llab-quvvatlanadi, lekin keskin emas — ichimlik muzqaymoq/taxtadan zaifroq bo‘lishi, yoki
+to‘q fon, yoki shunchaki shovqin (post ~110–160 ko‘rish, ±10 punkt sakrash odatiy). To‘qqizta-o‘nta nuqta, gift va dizayn chalkash — xulosa zaif.
+Ko‘rishlar 29a (1 219) dan tashqari 105–160 oralig‘ida; tarqatish hali tasodifiy.
+
+**Gift tanlovi.** Katalogdagi barcha 19 nusxa allaqachon ko‘rsatilgan (ro‘yxat yuqorida, 01a yozuvida; bugun holidaydrink-3492 ham qo‘shildi) —
+ishlatilmagan slug qolmadi. Oziq/o‘yinchoq oilasidan eng uzoq ko‘rsatilmagani — vicecream-405488 (17-noyabr), lekin Vice Cream kecha (30c) chiqdi;
+shuning uchun keyingisi — **Ice Cream #211816** (oxirgi marta 18-noyabr, 18f, o‘shanda 27,6%). Cold Steel modeli 3%, Old Gold foni 1,5%,
+Breeze belgisi 0,4%; kuniga 750 so‘m (katalogdan, available; chegirmalar 0/3/5/7%).
+
+**Gift haqida muhim.** 180 kadrlik sikl: tishlamlar ~16, 46, 78, 96–112 faqat tayoqcha, 113–145 aylanib to‘ladi (o‘rtasida tor — faqat harakatda
+ko‘rinadi), ~150 dan to‘la. Videoda 1:1, 520-kadrdan 170-poza ushlanadi; muqovada `ip: 170`. Quti 900 px ichida muzqaymoq diagonal ~550 px.
+
+**G‘oya.** Qor shari. Tungi ko‘k osmon, yulduzlar, sekin qor, pastda qor uyumi. Markazda katta shisha qor shari (markaz x 470, y 1160, radius 360),
+ichidan giftning Old Gold foni bilan oltin yonadi, tagida qor qatlami; shisha hoshiya va oq yaltirashlar; navy-oltin taglik. Har almashinuv —
+silkitish: shar taglikda so‘nib boruvchi tebranish bilan tebranadi, ichidagi qor gift atrofida girdob bo‘lib aylanadi va ~3 s da cho‘kadi, yangi
+matn qor parchasidek tushib qo‘nadi (14 kadrda aniq). 0-kadr: oq yorliq "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 750 so‘m" (Fredoka 700, 180 px,
+750 oltin, so‘m oq, oltin chiziq); birinchi silkitish 0,2 s da, birinchi tishlam 0,5 s da. 4,9 s "Ice Cream / Breeze belgisi — / atigi 0,4%";
+9,7 s "Profilingizni bezaydi / 3 kundan 30 kungacha"; 14,5 s narx, 15,6 s @ArendagaGiftBot va "↑ Havola profilda". 19,2 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; A (6 so‘z) ~5,3–9,1 s (3,8 s); B (6 so‘z) ~10,2–13,9 s (3,7 s); narx ~15,0–19,2 s (4,2 s), bot va
+havola ~16,1–19,2 s (3,1 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~760, y 226–~760; shar x 110–830, y 800–1520; gift
+y ~860–1420; taglik va qor uyumi (bezak) y 1445 dan pastda.
+
+**Nimani kuzatish kerak.** Muzqaymoq bilan o‘tkazib yuborish yana 38–45% ga qaytadimi (01a dagi 49,6% ichimlik/fon sababli bo‘lganmi). Ko‘k tungi
+fon (oxirgi beshlikda yo‘q edi) ushlaydimi. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: qor shari — silkitish, girdob, qor parchasidek qo‘nuvchi matn (yangi). Tartib: matn tepada chapda x = 70,
+gift va shar x = 470. Ko‘rinish: tungi ko‘k gradient (#0a1430 → #142a5a → #21427c), yulduzlar, qor, qor uyumi, ichidan oltin yonuvchi shisha shar,
+navy-oltin taglik. Palitra: fon — tungi ko‘k (giftning po‘lat-ko‘kiga analog); urg‘u — eski oltin #efc160 / #b58d38 (giftning Old Gold foni,
+ko‘kka komplementar); neytral — qor oqi #f3f7ff va tungi siyoh #081127; qo‘shimcha rang yo‘q. Shrift: Fredoka 700/600 (26-noyabrdan beri
+birinchi) + Manrope 800. Matn harakati: qor parchasidek tushib qo‘nish, cho‘kib chiqish. Musiqa: `calm`, 58 bpm, B-minor (root 59, birinchi marta),
+seed 2113, `bed_V20261201c`, ovoz 0,3. Yangi tovush `pipeline/audio.py` da: `globe.wav` (silkitilgan qor shari — ikki yumshoq bo‘g‘iq suv
+chayqalishi va sokin cho‘kish, ohangsiz, jaranglamaydi) 2 marta (ikkinchisi past), feltdrop.wav 1 marta past. Ovoz: yo‘q. Keyingi video uchun:
+tungi ko‘k + oltin, qor shari, qor parchasidek qo‘nish, Fredoka ni takrorlamang.
