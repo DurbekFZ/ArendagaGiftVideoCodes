@@ -1892,3 +1892,46 @@ birinchi) + Manrope 800. Matn harakati: qor parchasidek tushib qo‘nish, cho‘
 seed 2113, `bed_V20261201c`, ovoz 0,3. Yangi tovush `pipeline/audio.py` da: `globe.wav` (silkitilgan qor shari — ikki yumshoq bo‘g‘iq suv
 chayqalishi va sokin cho‘kish, ohangsiz, jaranglamaydi) 2 marta (ikkinchisi past), feltdrop.wav 1 marta past. Ovoz: yo‘q. Keyingi video uchun:
 tungi ko‘k + oltin, qor shari, qor parchasidek qo‘nish, Fredoka ni takrorlamang.
+
+## 2026-12-02 — V20261202a "Konfet chiziqlari"
+
+**Tahlil (2026-12-02 05:19 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+01c "Qor shari" (Ice Cream #211816, ikkinchi marta, yangi g‘oya bilan) ~14 soatda 131 ko‘rish / qamrov 112 / o‘tkazib yuborish 39,3% /
+o‘rtacha 5,5 s, 1 like, 1 saqlash. 01a "Qish menyusi" (Holiday Drink) 49,6% / 4,3 s, 1 ulashish. 30c 43,0%. Obunachi 5 (o‘zgarmagan), izoh yo‘q.
+Shirinlik/o‘yinchoq oilasi: 27a 42,6, 27c 45,0, 28a 43,6, 28c 37,9, 29a 39,8, 30c 43,0, 01a 49,6, 01c 39,3 → 38–50%, o‘rtacha tomosha 4,3–6,1 s;
+kulon/qo‘ng‘iroq/olov 57–91%. Ice Cream ikkinchi marta ham 39% — giftni yangi g‘oya bilan qayta ishlatish zarar qilmaydi ko‘rinadi.
+Ko‘rishlar 29a (1 220) dan tashqari 105–160; namuna kichik, gift va dizayn chalkash — xulosa zaif.
+
+**Gift tanlovi.** Katalog qayta o‘qildi: o‘sha 19 nusxa, yangi slug yo‘q. So‘nggi uch gift posti oziq oilasidan edi. Oziq/o‘yinchoq slug'laridan
+eng uzoq ko‘rsatilmagani vicecream-405488 (17-noyabr), lekin Vice Cream turi 30-noyabrda chiqdi; shuning uchun eng uzoq ko‘rsatilmagan gift
+*turi* — **Candy Cane #194062** (oxirgi 20-noyabr, 20a "Sinmaydigan konfet", 69,4%; 16g "Ijara cheki" 68,8% — ikkalasi ham hamma postlar
+60–85% bo‘lgan davrda). Qayta ishlatish. Bu ham sinov: ishlaydigan tuzilma bilan konfet ham 38–50% ga tushsa, avvalgi 69% gift emas,
+erta davr sababli bo‘lgan. Amber Glitter modeli 2,6%, Gunship Green foni 1,5%, Candle belgisi 1,6%; kuniga 750 so‘m (katalogdan, available;
+chegirmalar 0/3/5/7%).
+
+**Gift haqida.** 180 kadr: 0–83 va 150–179 to‘la diagonal poza (bant hilpiraydi), 84–150 aylanadi (o‘rtasida tor). Videoda aylanish faqat
+harakatda va ikki baravar tez (33 kadr): 1,0 s da bir marta va har parda o‘tganda; oralig‘ida hilpirash biroz sekin o‘ynaydi, shunda keyingi
+aylanish o‘z vaqtida boshlanadi (uzluksiz). Muqovada `ip: 20`. Quti 1060 px, markaz (470, 1210); ko‘rinadigan konfet y ~800–1470.
+
+**G‘oya.** Savol-javob. To‘q archa-yashil fon, sekin siljiydigan tonal diagonal chiziqlar, amber yaltirash, orqada sekin aylanadigan tonal
+yashil yalpiz-konfet doirasi (krem hoshiya, amber nuqtali halqa), pastda konfet-chiziqli lenta (bezak, y ≥ 1650). 0-kadr: qizil yorliq
+"TELEGRAM NFT SOVG‘A IJARASI", "KUNIGA / 750 SO‘M" (Bungee, 750 amber, so‘m krem, amber chiziq). Har almashinuv — qizil-krem konfet
+chiziqlaridan iborat yaxlit panel butun kadrni diagonal kesib o‘tadi (~0,9 s), konfet uning oldida aylanadi, yangi matn panel ketgach
+pastdan sakrab kiradi. 4,7 s "NIMASI NOYOB?" → "CANDLE / belgisi — atigi / 1,6%"; 9,3 s "QAYERDA TURADI?" → "PROFILINGIZDA /
+3 kundan 30 kungacha"; 14,3 s "NARXI?" → "KUNIGA / 750 SO‘M", 15,9 s @ArendagaGiftBot va "↑ Havola profilda". 19,8 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,5 s; A (6 so‘z) ~5,4–9,1 s (3,7 s); B (7 so‘z) ~10,0–14,1 s (4,1 s); narx ~15,0–19,8 s (4,8 s),
+bot va havola ~16,3–19,8 s (3,5 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~880, y 240–~760; konfet va doira x 78–862.
+Birinchi renderda yakunda bant "Havola profilda" qatoriga tegardi — gift 35 px pastga, bot bloki 34 px yuqoriga olindi.
+
+**Nimani kuzatish kerak.** Candy Cane bu safar 38–50% oralig‘iga tushadimi (tushsa — dizayn/davr, tushmasa — gift o‘zi zaifroq).
+Savol-javob formati o‘rtacha tomoshani 6 s dan oshiradimi. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: savol-javob (FAQ) + konfet-chiziqli diagonal parda, gift parda oldida aylanadi (yangi).
+Tartib: matn tepada chapda x = 70, gift x = 470. Ko‘rinish: to‘q archa-yashil (#082419 → #0f3a2b → #1b5541), tonal yalpiz-konfet doirasi,
+tonal diagonal chiziqlar, amber yaltirash, chiziqli lenta. Palitra: fon — giftning Gunship Green foni to‘qlashtirilgan; urg‘u — konfet qizili
+#d8343f / #a3202b (yashilga komplementar; parda va savol yorliqlari); neytral — krem #fff5e8 va qarag‘ay siyohi #06201a; qo‘shimcha — amber
+#f5b94c (Amber Glitter modelidan; katta raqamlar, chiziq, yaltirash). Shrift: Bungee (27a dan beri) + Manrope 800. Matn harakati: pastdan
+sakrab kirish. Musiqa: `calm`, 68 bpm, E-major (root 52, birinchi marta), seed 2412, `bed_V20261202a`, ovoz 0,3. Tovush: silk.wav 3 marta
+past (pardalar), feltdrop.wav 1 marta past. Ovoz: yo‘q. Keyingi video uchun: archa-yashil + qizil, konfet chiziqli parda, savol yorliqlari,
+Bungee ni takrorlamang.
