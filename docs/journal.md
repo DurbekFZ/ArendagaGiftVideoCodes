@@ -1935,3 +1935,41 @@ tonal diagonal chiziqlar, amber yaltirash, chiziqli lenta. Palitra: fon — gift
 sakrab kirish. Musiqa: `calm`, 68 bpm, E-major (root 52, birinchi marta), seed 2412, `bed_V20261202a`, ovoz 0,3. Tovush: silk.wav 3 marta
 past (pardalar), feltdrop.wav 1 marta past. Ovoz: yo‘q. Keyingi video uchun: archa-yashil + qizil, konfet chiziqli parda, savol yorliqlari,
 Bungee ni takrorlamang.
+
+## 2026-12-02 — V20261202b "Ertaga" (@TaqdimotKerakBot, yettinchi video)
+
+**Tahlil (2026-12-02 05:33 UTC o‘lchovi; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** 126b "Uch qadam" 112 ko‘rish / qamrov 82 /
+o‘tkazib yuborish 90,2% / o‘rtacha 6,7 s, 1 like; 127b "Varaqlash" 108 / 84 / 93,1% / 2,1 s, 1 like; 128b "Uch olam" 114 / 92 / 88,5% / 2,3 s,
+2 ulashish; 129b "Qaysi fandan?" 107 / 92 / 85,4% / 2,3 s, 1 ulashish; 130b "Slayd oqimi" 106 / 92 / 84,6% / 1,8 s; 201b "Lupa" 101 / 76 / 93,8% /
+1,6 s, ulashish yo‘q. Izoh va saqlash yo‘q; obunachi 5. Olti xil ochilish — hammasi 101–114 ko‘rish va 84,6–93,8% o‘tkazib yuborish, jami
+3 ulashish; shu sahifadagi gift videolari 39–57%. Jurnaldagi o‘qish o‘zgarmaydi: bu sahifada ochilish dizayni emas, ehtimol auditoriya hal qiladi.
+Bugun tuzatish da’vo qilinmaydi — faqat bir halol sinov. Navbat bo‘sh edi.
+
+**Sinov.** Hamma oldingi taqdimot videolari slayd yoki taqdimot haqidagi matn bilan ochilgan edi — gift uchun kelgan tomoshabin uni yarim
+soniyada "men uchun emas" deb o‘tkazadi. Bugun 0-kadr talabaning o‘z vaziyati: kalendar eslatmasi "Ertaga: taqdimot" (DEK 3, 09:00) va
+kursori miltillayotgan bo‘sh slayd (o‘zim chizdim, so‘zsiz), ostida taklif oddiy so‘zlarda. "Ertaga" faqat tomoshabinning vaziyati; xizmat
+muddati haqida hech narsa aytilmagan yoki nazarda tutilmagan.
+
+**G‘oya.** Ertaga. Kobalt fon (#3360e0 → #2447bd → #18318e), sekin yuqoriga suzuvchi katta tonal kalendar to‘ri, ikki yumshoq nur. 0-kadr: tepada oq
+eslatma kartasi (0,1–0,8 s da titraydi), uning ostida bo‘sh slayd (860 px), pastda "Tayyor / taqdimot" (Unbounded 700, 112 px, oq) va marjon plashkada
+"buyurtma qiling". 1,3 s da bo‘sh slayd ustiga haqiqiy suv/01 tushadi, 2,8 s da suv/03 — dasta yig‘iladi. 4,9 s "Slaydlar / matni bilan tayyor"
+(suv/02, marketing/01 tushadi); 9,3 s "Botga kiring, / narxlarni ko‘ring" (marketing/02, marketing/03). 13,2 s dasta kichrayib uch slaydli
+yelpig‘ichga ochiladi (suv/01, marketing/03, marketing/01), to‘q ko‘k kartada "@TaqdimotKerakBot" (marjon @), 14,3 s "Telegramda / qidiring"
+(96 px), 15,5 s oq kartada ulashish belgisi bilan "Bu videoni / sinfdoshingizga yuboring". 19,2 s, ovozsiz. "haqiqiy" so‘zi yo‘q. Narx, muddat,
+tezlik, kafolat, "bepul", "Mavzuni botga yozing" yo‘q. Caption: "Ertaga taqdimotmi? Tayyor taqdimot buyurtma qiling" ... "Bu videoni
+sinfdoshingizga yuboring 🙌".
+
+**O‘qish tezligi.** Ochilish (eslatma 2 so‘z + taklif 4 so‘z) 0–4,4 s; A (4 so‘z) ~5,3–8,7 s (3,4 s); B (4 so‘z) ~9,7–12,9 s (3,2 s); bot 13,5–19,2 s,
+"Telegramda qidiring" ~14,7–19,2 s (4,5 s), ulashish ~15,9–19,2 s (3,3 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 6 so‘z (slayd matnidan
+tashqari). Matn x 70–870, y 952–~1340; eslatma y 232–350; slaydlar y 372–856; yakunda karta y 700–838 (o‘ng tugmalar zonasidan yuqorida).
+
+**Nimani kuzatish kerak.** O‘tkazib yuborish 84–94% oralig‘idan chiqadimi va o‘rtacha tomosha 2 s dan oshadimi. Chiqmasa — vaziyatli ochilish ham
+yordam bermadi, auditoriya taxmini yana kuchayadi; dizayn bilan hal qilishga urinish to‘xtatilishi kerak. Yetti post — baribir zaif dalil.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: vaziyat (eslatma + bo‘sh slayd) → bo‘sh slayd ustiga tushib to‘planadigan haqiqiy slaydlar dastasi →
+yelpig‘ich (yangi). Ko‘rinish: kobalt, tonal kalendar to‘ri, oq eslatma kartasi, oq hoshiyali slaydlar. Palitra: fon — kobalt (suv dekasi ko‘klariga
+analog); urg‘u — marjon #ff7d5e (marketing dekasidan, ko‘kka komplementar); neytral — sovuq oq #f6f8ff va to‘q ko‘k siyoh #0d1a4b; qo‘shimcha rang
+yo‘q. Shrift: Unbounded 700 (taqdimot videolarida birinchi marta) + Manrope 800/500. Matn harakati: pastdan ko‘tarilish (5 kadr stagger), pastga
+cho‘kib chiqish; slaydlar 1,2 baravar kattadan tepadan tushib qo‘nadi. Musiqa: `calm`, 66 bpm, A♭-major (root 56, birinchi marta), seed 2531,
+`bed_V20261202b`, ovoz 0,28. Tovush: feltdrop.wav 6 marta juda past (slayd qo‘nganda), swipe.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: suv 01/02/03,
+marketing 01/02/03. Keyingi taqdimot videosi uchun: kobalt + marjon, kalendar eslatmasi, bo‘sh slayd ustiga dasta, Unbounded ni takrorlamang.
