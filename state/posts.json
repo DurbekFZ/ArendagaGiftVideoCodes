@@ -1646,5 +1646,29 @@
    "differs": "Ko‘rinish (tungi ko‘k osmon, ichidan oltin yonuvchi shisha qor shari, qor uyumi — yangi), format/harakat (silkitish, girdob, qor parchasidek qo‘nuvchi matn — yangi), palitra (tungi ko‘k + eski oltin + qor oqi; oxirgi beshlikda ko‘k fon yo‘q), shrift (Fredoka — 26-noyabrdan beri birinchi), tovush (yangi globe.wav, calm B-minor 58 bpm)"
   },
   "measured_at": "2026-12-02T05:33:21+00:00"
+ },
+ {
+  "name": "20261202-1043-V20261202a",
+  "published_at": "2026-12-02T05:46:20+00:00",
+  "style": "custom",
+  "hook": "V20261202a",
+  "gifts": [
+   "candycane-194062"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.82,
+  "media_id": "17946589653095400",
+  "permalink": "https://www.instagram.com/reel/Dgb1bkZQdC3/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261202a",
+  "concept": {
+   "title": "Konfet chiziqlari",
+   "hook": "Birinchi kadr — to‘q archa-yashil fon, orqada sekin aylanayotgan yashil yalpiz-konfet doirasi; tepada chapda qizil yorliq \"TELEGRAM NFT SOVG‘A IJARASI\", \"KUNIGA / 750 SO‘M\" (Bungee, 750 amber); pastda katta Candy Cane; 1,0 s da konfet o‘z o‘qida bir aylanadi",
+   "format": "Savol-javob (FAQ, yangi): \"Nimasi noyob?\" → \"Candle belgisi — atigi 1,6%\", \"Qayerda turadi?\" → \"Profilingizda / 3 kundan 30 kungacha\", \"Narxi?\" → \"Kuniga 750 so‘m\", bot va havola. Har almashinuv — qizil-krem konfet chiziqlaridan iborat yaxlit panel butun kadrni diagonal kesib o‘tadi, gift esa uning oldida ikki baravar tez aylanadi",
+   "why": "So‘nggi uch gift posti ham oziq oilasidan (30c, 01a, 01c) va 37–50% da; katalogda yangi slug yo‘q. Oziq/o‘yinchoq oilasidan Vice Cream 30-noyabrda ko‘rsatilgani uchun eng uzoq ko‘rsatilmagan boshqa gift turi — Candy Cane (20-noyabr, o‘shanda 69%, lekin u paytda barcha postlar 60–85% edi). Bu sinov: ishlaydigan tuzilma (0-kadrda taklif va narx, 3 blok, ovozsiz, ~19,8 s) bilan konfet ham 38–50% ga tushadimi — gift oilasi yoki dizayn hal qiladimi. Dekabr — konfet tayoqcha mavsumi.",
+   "differs": "Format (savol-javob FAQ — yangi), harakat (konfet-chiziqli diagonal parda + gift aylanishi — yangi), ko‘rinish (to‘q archa-yashil, tonal yalpiz-konfet doirasi, amber yaltirash, pastda chiziqli lenta; 20a dagi och yalpiz qog‘oz-kesmadan farqli), shrift (Bungee — 27a dan beri), musiqa (calm, 68 bpm, E-major — birinchi marta), tovush (silk.wav pardalar uchun)"
+  }
  }
 ]
