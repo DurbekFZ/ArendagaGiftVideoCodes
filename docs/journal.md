@@ -1973,3 +1973,63 @@ yo‘q. Shrift: Unbounded 700 (taqdimot videolarida birinchi marta) + Manrope 80
 cho‘kib chiqish; slaydlar 1,2 baravar kattadan tepadan tushib qo‘nadi. Musiqa: `calm`, 66 bpm, A♭-major (root 56, birinchi marta), seed 2531,
 `bed_V20261202b`, ovoz 0,28. Tovush: feltdrop.wav 6 marta juda past (slayd qo‘nganda), swipe.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: suv 01/02/03,
 marketing 01/02/03. Keyingi taqdimot videosi uchun: kobalt + marjon, kalendar eslatmasi, bo‘sh slayd ustiga dasta, Unbounded ni takrorlamang.
+
+## 2026-12-02 — V20261202c "Kunlar chizg‘ichi"
+
+**Tahlil (2026-12-02 14:19 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+Bugungi 02a "Konfet chiziqlari" (Candy Cane #194062, ikkinchi g‘oya) ~9 soatda 147 ko‘rish / qamrov 130 / o‘tkazib yuborish 69,6% / o‘rtacha 3,4 s,
+like va izoh yo‘q. 01c "Qor shari" 39,0% / 5,5 s, 1 saqlash. Obunachi 5 (o‘zgarmagan). Izoh yo‘q. Navbat bo‘sh edi.
+**Gift turi bo‘yicha hisob (har bir post, o‘tkazib yuborish %):**
+- Ice Cream: 18f 27,6 · 20b 59,6 · 27a 42,6 · 28c 37,9 · 01c 39,0 (16f aralash 82,7)
+- Vice Cream: 17c 46,4 · 19a 49,7 · 26c 63,7 · 28a 43,6 · 30c 43,0
+- Whip Cupcake: 18e 61,4 · 27c 45,0
+- Surge Board: 18d 56,7 · 22a 58,1 · 26a 52,3 · 29a 39,9
+- Holiday Drink: 01a 49,6
+- Pool Float: 17b 71,2 · 22b 46,2 — Liberty Figure: 23b 56,4 · 25a 53,3 (katalogda endi yo‘q) — Hex Pot: 16d 100 (11 ko‘rish) · 19b 58,2 · 24b 65,0
+- Candy Cane: 16g 68,8 · 20a 69,4 · 02a 69,6
+- Moon Pendant: 16b 87,7 · 21a 72,3 · 29c 61,1 (katalogda endi yo‘q)
+- Jingle Bells: 16e 63,3 · 24a 73,5 · 30a 57,5
+- Chill Flame: 17a 51,6 · 21b 83,7 · 25b 90,8
+- Jack-in-the-Box: 16c 84,3 · 23a 76,9
+27-noyabrdan keyin (davr ta’siri chiqarilganda): ushlab turuvchilar 38–50%, Moon Pendant 61, Jingle Bells 57,5, Candy Cane 69,6. Candy Cane uch xil
+dizaynda uch marta 69–70% — bu "gift dizayndan muhimroq" degan eng aniq dalil; "oziq" yorlig‘i noto‘g‘ri edi (konfet ham oziq). O‘rta guruh:
+Pool Float, Liberty Figure, Hex Pot (46–65%). Ko‘rishlar 29a (1 221) va 18f (890) dan tashqari 105–260 — tarqatish tasodifiy, namuna kichik.
+
+**Giftlarni yonma-yon ko‘rish (faqat gift, 512 px quti, 30 poza; o‘lchovlar — gipoteza).** Hajm va yorqinlik farqni tushuntirmaydi: eng yaxshi
+gift Ice Cream qutining atigi 8,7% ini egallaydi va och po‘lat-ko‘k (eng kichik), Jingle Bells esa eng katta (18,8%); yorqinlik ikki guruhda
+aralash. Ko‘rinadigan farq boshqa: (1) ushlab turuvchilar bitta oddiy, yarim soniyada taniladigan narsa (muzqaymoq, kekscha, krujka, sörf
+taxtasi), siluet bir bo‘lak; yo‘qotuvchilar — bezak buyumlari, ingichka ko‘p qismli siluet (bant, lenta, sham, filigran), kichik ekranda
+"nima ekan?" bo‘lib qoladi; (2) ushlab turuvchilarning o‘z animatsiyasi holat o‘zgarishi — tishlanadi/yeyiladi, portlab qayta quriladi, chayqaladi,
+ya’ni ekranda bir narsa *sodir bo‘ladi*; yo‘qotuvchilarniki faqat aylanish (Candy Cane va Moon Pendant yon tomoni bilan torayadi) yoki sham
+lipillashi, qo‘ng‘iroq esa deyarli qimirlamaydi. Candy Cane eng to‘q (yorqinlik 0,38) va diagonal ingichka. Gipoteza: tomoshabinni giftning
+tanilishi va o‘zgarish "hikoyasi" ushlaydi. Tekshirish: keyingi videolar ham ushlab turuvchi oiladan bo‘lsa, o‘zgarishni ochilishga qo‘yish.
+
+**Gift tanlovi.** Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan tur — **Whip Cupcake #40503** (oxirgi 27c, 45,0%; avval 18e). Slug uchinchi marta
+qayta ishlatildi. Wasteland modeli 2,5%, Dark Green foni 1,2%, Rook belgisi 0,5%; kuniga 750 so‘m (katalogdan, available; 30 kunga −7%).
+**Gift sikli:** 180 kadr (1:1): ~160–179 va 0–10 to‘la poza (tomoshabinga qaragan), 12–28 bunker qiyshayadi, 30–50 portlaydi, 50–66 kosacha bo‘sh,
+66–100 krem ko‘tariladi, 100–160 bunker qayta quriladi. Videoda sikl 10→160 ikki baravar tez, oraliqda 160→190 sekin (to‘la poza). Muqovada `ip: 4`.
+
+**G‘oya.** Giftning o‘z hikoyasi — sahna almashinuvi. Shifer-moviy fon (kosacha qog‘ozi burmalari kabi tonal vertikal chiziqlar, gift ortida o‘rik nur,
+suzuvchi sepkilar, pastda krem to‘lqinli tasma — bezak, y ≥ 1690). 0-kadr: o‘rik plashka "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 750 so‘m"
+(Chakra Petch 700, 750 o‘rik 186 px), krem to‘lqinli tagchiziq; katta Whip Cupcake to‘la pozada. 1,3 s da bunker portlaydi (orqada krem halqa,
+poof.wav past), kosacha bo‘shaydi, krem ko‘tarilib bunker qayta quriladi. Har matn almashinuvi shu siklda: portlash eski qatorni chapga olib
+ketadi, bo‘sh kosachada yangi qator pastdan ko‘tariladi. 4,6 s "WHIP CUPCAKE / Rook belgisi / atigi 0,5%"; 9,2 s "Profilingizda / turadi" va
+gift ostida kunlar chizg‘ichi "3 kun — 30 kun" (o‘rik oraliq 3 dan 30 gacha to‘ladi); 14,0 s "NARXI / Kuniga 750 so‘m"; 15,5 s @ArendagaGiftBot
+va "↑ Havola profilda". 19,6 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,2 s; A (6 so‘z) ~4,9–8,8 s (3,9 s); B (6 so‘z, chizg‘ich bilan) ~9,5–13,6 s (4,1 s); narx ~14,3–19,6 s (5,3 s),
+bot va havola ~15,8–19,6 s (3,8 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~800, y 240–~690; gift x ~200–740, y ~740–1380;
+chizg‘ich x 70–860, y 1404–1535; bot kartasi y 1372–1535 (gift ustida chiziladi). Birinchi renderda 0-kadrda matn shaffof edi va havola qatori
+y 1544 gacha tushardi — tuzatildi; ikkinchisida yakunda gift qiyshaygan pozada turardi — dam olish oralig‘i 160→190 ga ko‘chirildi; B blokida
+plashka olib tashlandi (so‘z ko‘p edi).
+
+**Nimani kuzatish kerak.** Whip Cupcake 38–50% da qoladimi; o‘rtacha tomosha 6 s dan oshadimi (gift o‘zgarishi har 4,5 s da qaytadi). Bitta
+postdan xulosa chiqarmang; gipotezani yo‘qotuvchi oiladagi giftni ham "o‘zgarish" bilan ko‘rsatib tekshirish mumkin (masalan, keyinroq).
+
+**Tanlovlar (takrorlamaslik uchun).** Format: gift sikli sahna almashinuvi (portlash eski matnni olib ketadi, ko‘tarilgan krem yangisini olib keladi)
++ kunlar chizg‘ichi (yangi). Tartib: matn tepada chapda x = 70, gift x = 470, chizg‘ich/bot pastda. Ko‘rinish: shifer-moviy gradient (#14262a →
+#1f3a3f → #2c5155), tonal vertikal burmalar, o‘rik nur, sepkilar, krem to‘lqinli tasma. Palitra: fon — shifer-moviy (kosachaning po‘lati, giftning
+Dark Green foniga yaqin); urg‘u — o‘rik #f6a45c (krem; moviyga komplementar); neytral — iliq krem #fbf1e2 va moviy siyoh #0f201f; qo‘shimcha rang
+yo‘q. Shrift: Chakra Petch 700 (25a dan beri) + Manrope 800. Matn harakati: pastdan ko‘tarilish, chapga chiqib ketish, to‘lqinli krem tagchiziq.
+Musiqa: `calm`, 60 bpm, F#-major (root 54, birinchi marta), seed 2687, `bed_V20261202c`, ovoz 0,3. Tovush: poof.wav 4 marta past (portlashlar),
+feltdrop.wav 1 marta past. Ovoz: yo‘q. Keyingi video uchun: shifer-moviy + o‘rik, kunlar chizg‘ichi, Chakra Petch, krem to‘lqinli tasmani takrorlamang.
