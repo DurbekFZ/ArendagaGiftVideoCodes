@@ -1753,5 +1753,30 @@
    "differs": "Format (gift sikli sahna almashinuvi + kunlar chizg‘ichi — yangi), ko‘rinish (shifer-moviy + o‘rik, kosacha qog‘ozi burmalari, krem to‘lqinli tasma — yangi), shrift (Chakra Petch — 25a dan beri), matn harakati (krem kabi ko‘tarilib kirish, chapga chiqib ketish), musiqa (calm, 60 bpm, F#-major — root 54 birinchi marta), tovush (poof.wav)"
   },
   "measured_at": "2026-12-03T05:29:49+00:00"
+ },
+ {
+  "name": "20261203-1031-V20261203a",
+  "published_at": "2026-12-03T05:33:51+00:00",
+  "style": "custom",
+  "hook": "V20261203a",
+  "gifts": [
+   "jackinthebox-71197"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.9,
+  "media_id": "18205106443375864",
+  "permalink": "https://www.instagram.com/reel/DgeYzlaK5Nc/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261203a",
+  "concept": {
+   "title": "Karnay",
+   "hook": "Birinchi kadr — to‘q olxo‘ri sahna, tepada chapda xurmo rang plashka \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga / 750 so‘m\" (Big Shoulders Stencil, 750 xurmo rang 250 px); pastda katta yopiq karnay-quti; 0,3 s da qopqoq otilib ochiladi, rok qo‘l chiqadi va karnaydan tovush halqalari taraladi",
+   "format": "Giftning o‘z holat o‘zgarishi ritm sifatida: har matn almashinuvida qo‘l qutiga tushadi, qopqoq yopiladi (eski matn qutiga bosib kiritiladi), qopqoq ochilib qo‘l chiqqanda yangi matn prujinadek otilib chiqadi va karnaydan halqalar taraladi. Bloklar: \"Jack-in-the-Box / Let’s Rock modeli atigi 1,5%\", \"Profilingizda / 3–30 kun\", \"30 kunga olsangiz −7% chegirma\" (yangi: harakatga sabab ekranda), \"Narxi / Kuniga 750 so‘m\", bot va havola",
+   "why": "Gipoteza sinovi: ushlab turuvchi giftlar — bir qarashda taniladigan bitta narsa, animatsiyasi holatini o‘zgartiradi. Jack-in-the-Box ham shunday (qopqoq yopiladi va otilib ochiladi), lekin faqat bir marta (23a, 76,9%, erta davr) ko‘rsatilgan. Bashorat yozildi: gipoteza to‘g‘ri bo‘lsa, 38–50% oralig‘iga tushadi. Ko‘rishlar ~110–150 da qotib qolgani, like/saqlash va obuna yo‘qligi sababli ekranda birinchi marta harakatga sabab — 30 kunlik chegirma.",
+   "differs": "Ko‘rinish (to‘q olxo‘ri sahna + xurmo rang, spot nur, karnay halqalari, ekvalayzer — yangi), shrift (Big Shoulders Stencil — 23b dan beri birinchi), matn harakati (prujinadek otilib chiqish, qutiga bosib kiritish), format (giftning yopilish-ochilish sikli ritm + chegirma bloki), musiqa (calm, 66 bpm, A♭-minor, seed 3109), tovush (springbox.wav — 23a dan beri birinchi)",
+   "prediction": "o‘tkazib yuborish 38–50% (ushlab turuvchi oraliq), agar gipoteza to‘g‘ri bo‘lsa"
+  }
  }
 ]
