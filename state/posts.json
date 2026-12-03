@@ -1790,5 +1790,28 @@
    "prediction": "o‘tkazib yuborish 38–50% (ushlab turuvchi oraliq), agar gipoteza to‘g‘ri bo‘lsa"
   },
   "measured_at": "2026-12-03T07:26:33+00:00"
+ },
+ {
+  "name": "20261203-1228-V20261203b",
+  "published_at": "2026-12-03T07:30:19+00:00",
+  "style": "custom",
+  "hook": "V20261203b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.2,
+  "media_id": "18438805117181817",
+  "permalink": "https://www.instagram.com/reel/DgemH9uh1o5/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261203b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Guruh chati",
+   "hook": "Birinchi kadrdan sinf guruh chati: domla yozgan \"Taqdimot tayyorlang!\" va unga javob — rasm sifatida yuborilgan haqiqiy slayd (atom/01), ostida katta \"Tayyor taqdimot\" (Fredoka) va siyoh plashkada \"buyurtma qiling\"; 1,9 s da yangi slayd keladi va chat yuqoriga suriladi",
+   "format": "Chat oqimi: haqiqiy slaydlar guruh chatiga rasm bo‘lib birin-ketin yuboriladi (atom 01, 03; jahon 01, 04; quyosh 03, 01), chat suriladi, ba’zilariga yurak qo‘yiladi; ikki blok — \"Slaydlar matni bilan tayyor\", \"Botga kiring, narxlarni ko‘ring\"; oxirida siyoh kartada @TaqdimotKerakBot, \"Telegramda qidiring\", \"Bu videoni guruhingizga yuboring\"",
+   "why": "Yetti taqdimot postidan oltitasi slayd yoki xizmat bilan ochilib 85–94% o‘tkazib yuborildi; tomoshabin vaziyati bilan ochilgan 202b \"Ertaga\" 72,4% va 3,4 s oldi. Bitta post — yo‘nalish, xulosa emas. Bugun shu yo‘nalishning ikkinchi, boshqacha sinovi: talaba taniydigan boshqa aniq payt (domla guruh chatida taqdimot so‘raydi), muddat so‘zisiz.",
+   "differs": "Ochilish (guruh chatidagi domla xabari — avval kalendar eslatmasi, savollar yoki slaydlar), format (chat oqimi, slaydlar rasm-xabar bo‘lib keladi), ko‘rinish (lavanda fon, maktab doodle naqshi, chat pufakchalari — avval muz-ko‘k, firuza, siyoh, xantal, vermilion, o‘rmon-yashil, kobalt), shrift (Fredoka — taqdimot videolarida birinchi marta), urg‘u (firuza + pushti yurak), musiqa (calm C#-major 74 bpm, root 61 birinchi marta), yangi tovush send.wav"
+  }
  }
 ]
