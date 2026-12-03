@@ -2033,3 +2033,53 @@ Dark Green foniga yaqin); urg‘u — o‘rik #f6a45c (krem; moviyga komplementa
 yo‘q. Shrift: Chakra Petch 700 (25a dan beri) + Manrope 800. Matn harakati: pastdan ko‘tarilish, chapga chiqib ketish, to‘lqinli krem tagchiziq.
 Musiqa: `calm`, 60 bpm, F#-major (root 54, birinchi marta), seed 2687, `bed_V20261202c`, ovoz 0,3. Tovush: poof.wav 4 marta past (portlashlar),
 feltdrop.wav 1 marta past. Ovoz: yo‘q. Keyingi video uchun: shifer-moviy + o‘rik, kunlar chizg‘ichi, Chakra Petch, krem to‘lqinli tasmani takrorlamang.
+
+## 2026-12-03 — V20261203a "Karnay"
+
+**Tahlil (2026-12-03 ~05:20 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+Kechagi 02c "Kunlar chizg‘ichi" (Whip Cupcake, kechqurun, ~14 soat) 124 ko‘rish / qamrov 104 / o‘tkazib yuborish 41,6% / o‘rtacha 4,9 s, faollik 0 —
+ushlab turuvchi guruhda (Ice Cream, Vice Cream, Whip Cupcake, Surge Board, Holiday Drink: ~38–50%). 02a "Konfet chiziqlari" (Candy Cane) 69,3% / 3,4 s
+da qoldi. Gift turi bo‘yicha bo‘linish yana bir postda saqlandi. **Lekin ochiq aytish kerak:** qamrov o‘tkazib yuborish qanday bo‘lmasin ~110–150 ko‘rishda
+qotib turibdi (29a dan tashqari), ko‘p postlarda like ham, saqlash ham yo‘q, izoh umuman yo‘q, obunachi 5 (bir haftadan beri o‘zgarmaydi). Yaxshi ushlab
+turish ko‘rish va obunaga aylanmayapti — tarqatishni ushlab turish emas, boshqa narsa (hisob yangiligi, harakatga sabab yo‘qligi) cheklayapti. Namuna
+kichik, xulosalar zaif.
+
+**Gipotezani sinash.** Kechagi gipoteza: ushlab turuvchilar — bir qarashda taniladigan bitta narsa, animatsiyasi holatini o‘zgartiradi; yo‘qotuvchilar —
+faqat aylanadigan/yaltiraydigan ingichka bezaklar. Katalog o‘qildi (19 nusxa, yangi tur yo‘q). Ko‘rsatilmagan yoki bir marta ko‘rsatilgan turlarni
+sinadim (har biridan 24 poza): **Holiday Drink** (bir marta) — faqat kristallar yaltiraydi, krujka biroz buriladi, holat o‘zgarmaydi; **Pool Float** —
+shisha va ko‘pik (spirtli ichimlik) — olinmadi; **Hex Pot** — modeli "Sangria" — olinmadi. **Jack-in-the-Box #71197** — 16c da faqat nomi bor edi, gift
+faqat bir marta ko‘rsatilgan (23a, 76,9%, komiks); animatsiyasi aniq holat o‘zgarishi: qo‘l tushadi, qopqoq yopiladi, yopiq quti, qopqoq otilib ochiladi
+va qo‘l chiqadi; karnay-quti bir qarashda taniladi. Gipotezaga to‘liq mos, lekin yo‘qotuvchi ro‘yxatida — eng toza sinov. Let’s Rock modeli 1,5%,
+Persimmon foni 1%, Spider Web belgisi 0,3%; kuniga 750 so‘m (katalogdan, available; 30 kunga −7%).
+**Bashorat (natija ma’lum bo‘lishidan oldin):** gipoteza to‘g‘ri bo‘lsa, o‘tkazib yuborish 38–50% (ushlab turuvchi oraliq). 55% dan oshsa — gipoteza
+(holat o‘zgarishi + taniqlik) yetarli emas, gift turi boshqa sabab bilan ishlaydi (masalan, shirinlik/"yoqimli" narsa). 23a ning 76,9% i bunga qarshi
+dalil, lekin u boshqa dizayn va erta davr edi.
+
+**Harakatga yangi sabab.** Ilgari 30 kunlik chegirma faqat captionda edi. Bu safar ekranda alohida blok: "30 kunga olsangiz / −7% chegirma" (katalogdagi
+`discounts[3]` = 7, rost). Like/saqlash/obuna o‘zgaradimi — kuzatish kerak.
+
+**Gift haqida muhim.** 180 kadr: 0–24 qo‘l tashqarida (quti burilgan, tor — ushlanmaydi), 26–35 qo‘l tushadi va qopqoq yopiladi, 36–84 yopiq, notalar,
+86 qopqoq ochiladi, 92 qo‘l chiqadi, 96–179 tebranadi (104–176 tomoshabinga qaragan). Videoda har pop: 176 → 35 (10 kadr) → 84 (8) → 92 (6) → 104 (8),
+oraliqda 104 → 176 dam; yakunda 104↔176 ping-pong. 0-kadr — yopiq quti (70-poza), 0,33 s da otilib ochiladi. Muqovada `ip: 112`. Quti 1100 px,
+markaz (470, 1175); ko‘rinadigan qism x ~145–750, y ~865–1515. Karnay konusi qutining (0,63; 0,65) nuqtasida.
+
+**G‘oya.** Karnay. To‘q olxo‘ri sahna, tepadan yumshoq spot nur, quti ortida xurmo rang nur, sekin chang, pastda ekvalayzer ustunlari (bezak, y ≥ 1580).
+Giftning yopilish-ochilish sikli — videoning ritmi: qopqoq yopilganda eski matn qutiga bosib kiritiladi (pastga siqiladi), qopqoq otilib ochilib qo‘l
+chiqqanda yangi matn prujinadek otilib chiqadi (8 kadrda aniq), quti siltanadi, karnaydan uchta tovush halqasi taraladi, ekvalayzer sakraydi; oraliqda
+karnaydan xira halqalar urib turadi. 0-kadr: xurmo plashka "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 750 so‘m" (Big Shoulders Stencil 900, 750 xurmo
+250 px, so‘m krem). 4,4 s "JACK-IN-THE-BOX / Let’s Rock modeli / atigi 1,5%"; 8,6 s "Profilingizda / 3–30 kun"; 12,0 s "30 kunga olsangiz / −7%
+chegirma"; 15,4 s "NARXI / Kuniga 750 so‘m"; 16,5 s @ArendagaGiftBot va "↑ Havola profilda". 19,9 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,1 s; A (6 so‘z) ~4,7–8,3 s (3,6 s); B (4 so‘z) ~8,9–11,7 s (2,8 s); C (4 so‘z) ~12,3–15,1 s (2,8 s);
+narx ~15,7–19,9 s (4,2 s), bot va havola ~16,7–19,9 s (3,2 s). Bloklar orasida ~0,3 s matnsiz (qopqoq yopiq). Bir soniyada ikki yangi blok yo‘q, ekranda
+≤ 7 so‘z. Matn x 70–~980, y 240–~800 (o‘ng 200 px faqat y < 850 da); gift x 145–750. Birinchi renderda gift kichik edi — quti 1000 → 1100 px.
+
+**Nimani kuzatish kerak.** O‘tkazib yuborish (bashorat 38–50%); like/saqlash/obuna chegirma bloki bilan paydo bo‘ladimi. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: giftning yopilish-ochilish sikli ritm sifatida + chegirma bloki (yangi). Tartib: matn tepada chapda x = 70,
+gift x = 470. Ko‘rinish: to‘q olxo‘ri gradient (#1a0a1c → #2e1030 → #45173f), spot nur, xurmo nur, karnay halqalari, ekvalayzer. Palitra: fon — olxo‘ri
+(magenta qopqoqqa analog); urg‘u — xurmo #ff9150 / #ffc396 (giftning Persimmon foni); neytral — krem #fff1e4 va olxo‘ri siyoh #160716; qo‘shimcha rang
+yo‘q. Shrift: Big Shoulders Stencil Display 900 (23b dan beri) + Manrope 800. Matn harakati: prujinadek otilib chiqish, qutiga bosib kiritish.
+Musiqa: `calm`, 66 bpm, A♭-minor (root 56, minor birinchi marta), seed 3109, `bed_V20261203a`, ovoz 0,3. Tovush: springbox.wav 5 marta past (23a dan
+beri birinchi), feltdrop.wav 1 marta. Ovoz: yo‘q. Keyingi video uchun: olxo‘ri + xurmo, ekvalayzer, karnay halqalari, stencil shrift, prujina harakatini
+takrorlamang.
