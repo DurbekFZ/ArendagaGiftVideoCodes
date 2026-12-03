@@ -761,6 +761,18 @@ def globe():
     save("globe.wav", lowpass(body * env * wobble, 1400))
 
 
+def send():
+    """A chat message sent: a short, soft breath of air gliding upward, no tone, click or ring (about 0.35 s)."""
+    x = t(0.35)
+    noise = rng.standard_normal(len(x))
+    env = np.minimum(1, x / 0.06) ** 1.6 * np.exp(-np.maximum(0, x - 0.06) * 11)
+    cutoff = 600 + 1600 * np.minimum(1, x / 0.25)
+    air = lowpass(noise, float(np.mean(cutoff))) - lowpass(noise, 250)
+    sweep = lowpass(noise, 2400) - lowpass(noise, 1200)
+    track = (air * 0.7 + sweep * 0.3 * np.minimum(1, x / 0.2)) * env
+    save("send.wav", lowpass(track, 2600) * 0.8)
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -904,6 +916,8 @@ def ensure():
         steam()
     if not (OUT / "globe.wav").exists():
         globe()
+    if not (OUT / "send.wav").exists():
+        send()
 
 
 if __name__ == "__main__":

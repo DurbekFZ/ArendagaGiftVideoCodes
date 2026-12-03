@@ -2083,3 +2083,38 @@ yo‘q. Shrift: Big Shoulders Stencil Display 900 (23b dan beri) + Manrope 800. 
 Musiqa: `calm`, 66 bpm, A♭-minor (root 56, minor birinchi marta), seed 3109, `bed_V20261203a`, ovoz 0,3. Tovush: springbox.wav 5 marta past (23a dan
 beri birinchi), feltdrop.wav 1 marta. Ovoz: yo‘q. Keyingi video uchun: olxo‘ri + xurmo, ekvalayzer, karnay halqalari, stencil shrift, prujina harakatini
 takrorlamang.
+
+## 2026-12-03 — V20261203b "Guruh chati" (@TaqdimotKerakBot, sakkizinchi video)
+
+**Tahlil (2026-12-03 05:29 UTC o‘lchovi; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** 126b "Uch qadam" 112 / qamrov 82 / o‘tkazib yuborish
+90,2% / o‘rtacha 6,7 s, 1 like; 127b "Varaqlash" 108 / 84 / 93,1% / 2,1 s, 1 like; 128b "Uch olam" 114 / 92 / 88,5% / 2,3 s, 2 ulashish; 129b "Qaysi
+fandan?" 107 / 92 / 85,4% / 2,3 s, 1 ulashish; 130b "Slayd oqimi" 106 / 92 / 84,6% / 1,8 s; 201b "Lupa" 101 / 76 / 93,8% / 1,6 s; **202b "Ertaga"
+115 / 87 / 72,4% / 3,4 s, 1 like** — yettitadan eng yaxshi o‘tkazib yuborish va (126b dan keyin) eng uzun tomosha. Izoh va saqlash hech birida yo‘q;
+obunachi 5 (o‘zgarmagan). Ko‘rishlar baribir 101–115 da — ushlab turish hali tarqalishga aylanmagan. Oltita post slayd yoki xizmat haqidagi matn
+bilan ochilgan, bittasi (202b) tomoshabinning o‘z vaziyati bilan — bu bitta post, yo‘nalish, xulosa emas. Navbat bo‘sh edi.
+
+**Sinov (ikkinchi).** Xuddi shu yo‘nalish — talaba taniydigan aniq payt — boshqa shaklda va muddat so‘zisiz: sinf guruh chatida domla
+"Taqdimot tayyorlang!" deb yozgan. Javob shu kadrning o‘zida: rasm bo‘lib yuborilgan haqiqiy slayd. Taklif ostida oddiy so‘zlarda.
+**Bashorat (natija ma’lum bo‘lishidan oldin):** vaziyatli ochilish haqiqatan ishlasa, o‘tkazib yuborish yana 70–78% va o‘rtacha tomosha ≥ 3 s bo‘ladi.
+Agar 84–94% ga qaytsa — 202b tasodif bo‘lgan yoki "ertaga" so‘zining o‘zi (shoshilinchlik) ishlagan, chat formati emas. Ko‘rishlar 100–115 da qolsa,
+tarqalish boshqa sababga bog‘liq (ochilish emas).
+
+**G‘oya.** Guruh chati. Lavanda devor qog‘ozi (#ddd5f8 → #c7baf1 → #ac9ae6), unda sekin yuqoriga suzuvchi maktab doodle naqshi (qalam, atom, kitob,
+chizg‘ich, globus, yulduz; matn ustunida xiralashtirilgan), ikki yumshoq nur. 0-kadr: tepada oq pufakcha — firuza "Domla", "Taqdimot tayyorlang!",
+21:46, yonida "D" avatar; ostida chiqish pufakchasida atom/01 rasm-xabar (760 px, yuborilish halqasi 0,5 s da ikki ✓ ga aylanadi); pastda "Tayyor /
+taqdimot" (Fredoka 700, 132 px, siyoh) va siyoh plashkada firuza "buyurtma qiling". 1,9 s atom/03 yuboriladi, chat yuqoriga suriladi; 3,2 s atom/01 ga
+pushti yurak. 4,7 s "Slaydlar / matni bilan tayyor" (jahon/01, jahon/04 keladi, jahon/04 ga yurak); 9,2 s "Botga kiring, / narxlarni ko‘ring"
+(quyosh/03, quyosh/01, yurak). 13,3 s siyoh kartada "@TaqdimotKerakBot" (firuza @, Fredoka 76 px), 14,4 s "Telegramda / qidiring" (104 px), 15,7 s oq
+kartada qog‘oz samolyot belgisi bilan "Bu videoni / guruhingizga yuboring". 19,2 s, ovozsiz. Chat umumiy chizilgan (messenjer logotipi yo‘q),
+"Domla" — ism emas. "haqiqiy" so‘zi yo‘q. Narx, muddat, tezlik, kafolat, "bepul", "Mavzuni botga yozing" yo‘q; "ertaga" yo‘q.
+
+**O‘qish tezligi.** Ochilish (Domla 3 so‘z + taklif 4 so‘z) 0–4,3 s; A (4 so‘z) ~5,1–8,7 s (3,6 s); B (4 so‘z) ~9,6–12,9 s (3,3 s); bot 13,5–19,2 s,
+"Telegramda qidiring" ~14,8–19,2 s (4,4 s), ulashish ~16,1–19,2 s (3,1 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z (slayd matnidan tashqari).
+Chat oynasi y 226–900 (slayd pastki cheti ≤ 850, o‘ng tugmalar zonasiga faqat vaqt va ✓ tushadi); matn x 70–870, y 968–~1480.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: guruh chati oqimi, slaydlar rasm-xabar bo‘lib keladi, yuraklar (yangi). Ko‘rinish: lavanda + doodle naqsh +
+chat pufakchalari. Palitra: fon — lavanda (atom binafshasiga analog); urg‘u — firuza #1fb5a5 / #6ee6d6 (jahon firuzasi); neytral — siyoh-binafsha #1e1546
+va oq; qo‘shimcha — pushti #ff5c8d faqat yuraklarda. Shrift: Fredoka 700 (taqdimot videolarida birinchi marta) + Manrope 800. Musiqa: `calm`, 74 bpm,
+C#-major (root 61, birinchi marta), seed 3407, `bed_V20261203b`, ovoz 0,28. Tovush: yangi `send.wav` (yumshoq havo, ohangsiz) 3 marta juda past,
+silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: atom 01/03, jahon 01/04, quyosh 01/03. Keyingi taqdimot videosi uchun: lavanda, chat pufakchalari,
+doodle naqsh, Fredoka ni takrorlamang; vaziyatli ochilishni (agar natija tasdiqlasa) yana boshqa payt bilan sinang (masalan, himoya, ochiq dars).
