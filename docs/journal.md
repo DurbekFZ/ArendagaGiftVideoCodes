@@ -2118,3 +2118,62 @@ va oq; qo‘shimcha — pushti #ff5c8d faqat yuraklarda. Shrift: Fredoka 700 (ta
 C#-major (root 61, birinchi marta), seed 3407, `bed_V20261203b`, ovoz 0,28. Tovush: yangi `send.wav` (yumshoq havo, ohangsiz) 3 marta juda past,
 silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: atom 01/03, jahon 01/04, quyosh 01/03. Keyingi taqdimot videosi uchun: lavanda, chat pufakchalari,
 doodle naqsh, Fredoka ni takrorlamang; vaziyatli ochilishni (agar natija tasdiqlasa) yana boshqa payt bilan sinang (masalan, himoya, ochiq dars).
+
+## 2026-12-03 — V20261203c "Otkritka"
+
+**Tahlil (2026-12-03 14:19 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+Bugungi 03a "Karnay" (Jack-in-the-Box, ertalab, ~9 soat) 124 ko‘rish / qamrov 102 / o‘tkazib yuborish 57,1% / o‘rtacha 4,4 s, like, saqlash va ulashish 0.
+**Gipoteza tasdiqlanmadi.** 03a da yozilgan bashorat: gipoteza to‘g‘ri bo‘lsa 38–50%, "55% dan oshsa — holat o‘zgarishi + taniqlik yetarli emas". Natija
+57,1% — o‘z qoidamiz bo‘yicha gipoteza qo‘llab-quvvatlanmaydi. Bu 23a dagi 76,9% dan ancha yaxshi, lekin buni gipotezani qutqarish uchun ishlatmayman:
+dizayn ham, davr ham boshqa edi. Qoladigan narsa faqat empirik ro‘yxat: ushlab turgan oilalar — Ice Cream, Vice Cream, Whip Cupcake, Surge Board,
+Holiday Drink (~38–50%); nima uchun ekanini bilmaymiz. 02c "Kunlar chizg‘ichi" (Whip Cupcake) 41,6% / 4,9 s da qoldi.
+**Qamrov:** 29a (1 221) va 18f (890) dan tashqari har gift posti o‘tkazib yuborish qanday bo‘lmasin 105–160 ko‘rishda; obunachi 5 (o‘zgarmagan);
+barcha gift postlarida ulashish jami 2 ta (29a — "do‘stingizga yuboring" captioni bilan — va 01a, har birida 1), saqlash kam, izoh yo‘q. 03a dagi
+"30 kunga −7%" bloki (harakatga sabab) bitta postda like ham, saqlash ham bermadi. Namuna kichik, xulosalar zaif.
+
+**Gift tanlovi.** Ushlab turuvchi ro‘yxatdan eng uzoq ko‘rsatilmagan oila — Surge Board (oxirgi 29a), nusxalardan eng uzoq ko‘rsatilmagani
+**Surge Board #25384** (faqat 22a, 11 kun oldin). Graffiti modeli 4%, Sapphire foni 1,2%, Tulip belgisi 0,4%; kuniga 850 so‘m (katalogdan, available;
+chegirmalar 0/3/5/7%).
+**Gift sikli (30 pozadan tekshirildi, 1:1):** 0–8 va 166–179 — toza uzun diagonal (ushlash mumkin); 10–36 taxta sho‘ng‘iydi va aylanadi, 24–34 da oq
+osti ko‘rinadi (faqat harakatda); 44–70 ostidan bo‘yoq to‘lqini ko‘tariladi; 70–160 taxta to‘lqinda tik turadi, sachratqilar. Videoda har almashinuvda
+sho‘ng‘ish + to‘lqin (24 kadr oldin 0 → 6 kadr oldin 44 → 10 kadr keyin 72), oraliqda 72 → 172 sekin; yakunda 168–186 tinch diagonal. Muqovada 2-poza.
+
+**Reach sinovi (yangi).** Ilgari gift videolari faqat ushlab turish va harakat (narx, chegirma) uchun qilingan; 29a da "do‘stingizga yuboring" faqat captionda
+edi. Bu safar ekranning o‘zida, alohida blokda ulashishga aniq sabab: "Sörfni sevadigan / do‘stingizga / yuboring", qog‘oz samolyot kartadan uchib
+chiqadi — butun video do‘stga yuboriladigan otkritka sifatida qurilgan. Captionda ham: "Sörfni sevadigan do‘stingiz bormi? Bu videoni unga yuboring."
+**Ishladi deyish uchun raqam:** ulashish ≥ 2 (gift postlarida hozirgacha eng ko‘pi 1) yoki ko‘rishlar ≥ 200 (odatdagi 110–160). Ulashish 0–1 va ko‘rishlar
+110–160 da qolsa — ekrandagi ulashish chaqirig‘i bu auditoriyada ishlamaydi. O‘tkazib yuborish 38–50% da qolishi kutiladi (bu sinov maqsadi emas).
+
+**G‘oya.** Otkritka. Safir stol (giftning Sapphire foni to‘qlashtirilgan), ustida sekin suzuvchi xira muhr to‘lqin chiziqlari; stolda havo pochtasi
+hoshiyali (marjon/safir chiziqlar) krem otkritka, −1,6° qiyshiq, sekin tebranadi. Kartaning yuqori o‘ng burchagida tishli marka (ichida kichik
+Surge Board), har almashinuvda unga yumshoq, matnsiz yumaloq muhr bosiladi (inkstamp.wav past). Pastda oq hoshiyali rasm oynasi — giftning haqiqiy
+Sapphire foni va Tulip naqshi; unda katta Surge Board (quti 1180 px, markaz 472,1150), oyna chetidan chiqib turadi. 0-kadr: siyoh plashka
+"TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 850 so‘m" (Fraunces 900; 850 marjon 236 px, so‘m siyoh). 1,2 s da taxta sho‘ng‘iydi va bo‘yoq to‘lqini
+ko‘taradi. 4,3 s "Profilingizda / turadi / 3–30 KUN"; 8,2 s "SURGE BOARD / Graffiti / modeli 4%"; 12,0 s "Sörfni sevadigan / do‘stingizga / yuboring"
++ qog‘oz samolyot va punktir iz (draft.wav past); 15,4 s "NARXI / Kuniga 850 so‘m"; 16,4 s @ArendagaGiftBot va "↑ Havola profilda". 19,9 s, ovozsiz.
+Matn kartaga muhrdek bosiladi (1,16 → 1, −2° → 0°, 7 kadr) va yuqoriga ko‘tarib olinadi (7 kadr).
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,0 s; A (4 so‘z) ~4,5–8,0 s (3,5 s); B (5 so‘z) ~8,4–11,8 s (3,3 s); C (4 so‘z) ~12,2–15,2 s (2,9 s); narx
+~15,6–19,9 s (4,3 s), bot va havola ~16,6–19,9 s (3,3 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 112–~880, y 250–~830 (marka
+x 800–968 faqat y 250–454 da, uning yonidagi qatorlar ≤ 760 gacha); gift x ~150–820, y ~800–1500; o‘ng tugmalar zonasiga faqat karta hoshiyasi tushadi.
+Birinchi renderda: marka to‘r bo‘lib chiqqan (niqob xatosi) — SVG tishlar bilan qayta chizildi; muhr va "Sörfni sevadigan" marka ustiga tushgan —
+muhr markaga surildi, qator 92 → 76 px; "3 KUNDAN 30 KUNGACHA" plashkasi mayda edi — "3–30 KUN" 56 px; ochilish 3,8 s va A bloki 3,3 s edi — almashinuv
+126 → 128 va chiqish animatsiyasi blok vaqtining ichiga olindi.
+
+**Muhim texnik topilma (keyingi sessiyalar va egasi uchun).** Bu sandboxda `pipeline.preview` (standart parallel render, 4 yadro) Lottie giftli kadrlarning
+bir qismini buzadi: gift yo‘qoladi, boshqa poza chiqadi, yoki kadr yarim/plitka bo‘lib chiziladi (har renderda boshqa kadrlarda). Eski 22a ni shu yerda
+render qilganda ham xuddi shunday bo‘ldi — demak bu yangi video xatosi emas, render muhiti (parallel tablar, CPU yuklamasi) bilan bog‘liq. `--concurrency=1`
+bilan 597 kadrning birortasi buzilmadi (qo‘shni kadrlarga nisbatan sakrashni tekshiruvchi skript bilan). Videoda ham himoya qilindi: gift `renderer="canvas"`
+bilan chiziladi (svg da poza xatolari ko‘p edi) va katta canvas ustidagi CSS `drop-shadow` o‘rniga gradient soya. GitHub Actions dagi render bu muammoga
+duch keladimi — bu yerdan bilib bo‘lmaydi; pipeline va workflow ga tegmadim. Tavsiya: egasi e’lon qilingan videolarda miltillash/yo‘qolish ko‘rsa,
+`pipeline/render.py` ga `--concurrency=1` qo‘shishni ko‘rib chiqsin. Keyingi sessiyalar kontakt varag‘idan tashqari har 3-kadrni ham tekshirsin.
+
+**Nimani kuzatish kerak.** Ulashish (≥ 2) va ko‘rishlar (≥ 200) — asosiy; o‘tkazib yuborish 38–50%; 850 so‘mlik narx. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: do‘stga yuboriladigan otkritka, muhrdek bosiladigan qatorlar, ulashish bloki (yangi). Tartib: matn karta
+tepasida chapda x = 112, gift rasm oynasida x ≈ 472. Ko‘rinish: safir stol (#1d3577 → #2a4c9c → #3a63b8), havo pochtasi hoshiyasi, krem karta
+(#fbf5ea → #f4ecdc), tishli marka, matnsiz muhr, giftning Sapphire foni va Tulip naqshi rasm oynasida, qog‘oz samolyot. Palitra: fon — safir (giftning
+o‘z foni); urg‘u — marjon #ef5a32 (safirga komplementar, graffitida bor); neytral — krem va siyoh-navy #15224d; qo‘shimcha rang yo‘q. Shrift: Fraunces 900
+(gift videolarida 27c dan beri) + Manrope 800. Matn harakati: muhrdek bosish, yuqoriga ko‘tarib olish. Musiqa: `calm`, 70 bpm, D-major (root 62),
+seed 3719, `bed_V20261203c`, ovoz 0,28. Tovush: inkstamp.wav 5 marta past (muhr), draft.wav 1 marta (samolyot izi). Ovoz: yo‘q. Keyingi video uchun:
+safir + marjon, otkritka/pochta dunyosi, marka va muhr, Fraunces, muhrdek bosishni takrorlamang.
