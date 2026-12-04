@@ -1933,5 +1933,29 @@
    "differs": "Ochilish (muammo-savol uch so‘zda, vaqt bosimisiz — avval eslatma, chat, savol 'Qaysi fandan?', slaydlar), format (bitta ramkaga slaydlar tarqatish, marker chizig‘i), ko‘rinish (yalpiz fon, konsentrik halqalar — avval muz-ko‘k, firuza, siyoh, xantal, vermilion, o‘rmon-yashil, kobalt, lavanda), shrift (Alfa Slab One — taqdimot videolarida birinchi marta), urg‘u (marjon marker), musiqa (calm E♭-major 60 bpm, taqdimot videolarida root 51 birinchi marta), dekalar (pvid va healthy)"
   },
   "measured_at": "2026-12-04T14:30:49+00:00"
+ },
+ {
+  "name": "20261204-1932-V20261204c",
+  "published_at": "2026-12-04T14:34:40+00:00",
+  "style": "custom",
+  "hook": "V20261204c",
+  "gifts": [
+   "icecream-62286"
+  ],
+  "slot_hour": 19,
+  "seconds": 19.9,
+  "media_id": "18193112569412871",
+  "permalink": "https://www.instagram.com/reel/Dgh7e1YQsZT/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261204c",
+  "concept": {
+   "title": "Tarkibi",
+   "hook": "Birinchi kadr — giftning o‘z Shamrock Green foni, tepada katta Choco Almond muzqaymoq, pastda qadoq orqasidagi tarkib yorlig‘idek oq-qora jadval: qora sarlavha \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga / 750 so‘m\" (Anton, 750 sariq marker ustida 250 px); 0,5 s da muzqaymoq tishlanadi va shokolad ushoqlari sachraydi",
+   "format": "Tarkib yorlig‘i: video qadoq orqasidagi jadvaldek yuqoridan pastga o‘qiladi — narx, ijara muddati, qayerda turadi, noyobligi, narx va bot; har tishlamda yorliq keyingi bo‘limga suriladi, uchinchi tishlamda muzqaymoq aylanib yana butun bo‘ladi",
+   "why": "30-noyabrdan beri har gift posti 117–150 ko‘rishda; uch qamrov sinovi ketma-ket tasdiqlanmadi, shuning uchun bugun mikro-sinov emas — yangi tomoshabin uchun eng yaxshi video. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan nusxa (Ice Cream #62286, oxirgi 27a). So‘nggi gift videolarining bir xil skeleti (plashka, \"Kuniga N so‘m\", noyoblik bloki, \"Profilingizda turadi\", narx, bot kartasi) o‘rniga yangi tuzilma: gift tepada, matn pastda bitta bosma yorliqda, bo‘limlar tishlam bilan almashadi.",
+   "differs": "Tuzilma (gift tepada, matn pastdagi yorliqda, jadvaldek suriladi — yangi), format (tarkib yorlig‘i — yangi), ko‘rinish (yashil fon, halftone bosma nuqtalar, oq qog‘oz yorliq, qalin qora chiziqlar, shtrix-kod — yangi), palitra (shamrock yashil + sariyog‘ sariq + qog‘oz/siyoh), shrift (Anton — gift videolarida 28a dan beri), matn harakati (yorliq yuqoriga suriladi), musiqa (calm A-major 64 bpm, seed 8137), tovush (bite.wav yumshoq)"
+  }
  }
 ]
