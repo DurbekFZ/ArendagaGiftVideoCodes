@@ -2224,3 +2224,38 @@ urg‘u — qarag‘ay-yashil #17714a (rosewoodga komplementar, giftning kremi);
 Shrift: Lilita One (28c dan beri) + Manrope 800. Matn harakati: novdadek o‘sish, cho‘kish. Musiqa: `calm`, 56 bpm, B-major (root 59, major birinchi marta),
 seed 4421, `bed_V20261204a`, ovoz 0,28. Tovush: splat.wav 4 marta past (portlashlar), silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun:
 pushti kunduz + qarag‘ay-yashil, yillik halqalar, Lilita One, "o‘sish" kirishini takrorlamang (yorug‘ 0-kadr esa natijaga qarab).
+
+## 2026-12-04 — V20261204b "Qiyinmi?" (@TaqdimotKerakBot, to‘qqizinchi video)
+
+**Tahlil (dispetcher yangilagan o‘lchov; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** Sakkiz post, hammasi 101–115 ko‘rish. Slayd yoki
+xizmat bilan ochilgan oltitasi: o‘tkazib yuborish 84,6–93,8%, o‘rtacha 1,6–6,7 s. 202b "Ertaga" 115 / 72,4% / 3,4 s, 1 like; 203b "Guruh chati"
+108 / 81,6% / 2,6 s, 1 like, 1 saqlash (taqdimot postlarida birinchi saqlash). Izoh yo‘q, obunachi 5 (o‘zgarmagan). **Kechagi bashorat (70–78%)
+bajarilmadi** — vaziyatli ochilish yo‘nalishi "Ertaga" yolg‘iz ko‘rsatgandan zaifroq. Ikkalasining umumiyligi: 0-kadrda tomoshabinning o‘zi haqida
+gap, slayd haqida emas. Farqi: "Ertaga" tomoshabinga vaqt bosimini qo‘ydi va kadrda kam narsa bor edi (eslatma, bo‘sh slayd, taklif);
+"Guruh chati" birovning xabarini va gavjum chatni ko‘rsatdi (avatar, ism, vaqt, ✓, ikki slayd, yurak, taklif). Ikki post — kuchsiz dalil; ikki farqning
+qaysi biri ishlaganini ajratib bo‘lmaydi. Ko‘rishlar ushlab turishga qaramay 100–115 da qolmoqda. Navbat bo‘sh edi.
+
+**Sinov (bitta o‘zgaruvchi).** 0-kadrda tomoshabinning o‘z muammosi uch juda katta so‘zda — "Slayd tayyorlash qiyinmi?" — tepasida bitta katta haqiqiy
+slayd va bitta taklif plashkasi; boshqa hech narsa yo‘q (chat, kalendar, ikkinchi slayd, avatar yo‘q). Vaqt so‘zi ("ertaga") ham yo‘q — bosim emas,
+qiyinchilik. **Bashorat:** o‘tkazib yuborish 74–82%, o‘rtacha tomosha 2,8–3,4 s. ≤ 76% bo‘lsa — kam elementli, tomoshabin muammosi bilan ochilish
+ishlaydi va keyingi videolarda shu saqlanadi. 84% dan yuqori bo‘lsa — "Ertaga"dagi farq vaqt bosimidan kelgan (keyingi sinov: muddat so‘zini kam
+elementli kadrda qaytarish). Ko‘rishlar 100–115 da qolishi kutiladi.
+
+**G‘oya.** Qiyinmi? Yalpiz fon (#edf8f1 → #d8efe2 → #bfe3cf), chap yuqorida oq nur, o‘ng pastda va chap yuqorida sekin nafas oladigan konsentrik
+halqalar (dekalarning doira motivi; bir qatori nuqtali, sekin aylanadi). 0-kadr: tepada pvid/01 (940 px, oq hoshiya, y 236–765), ostida "Slayd /
+tayyorlash / qiyinmi?" (Alfa Slab One 132 px, "qiyinmi?" marjon), 0,4 s da ostiga marjon marker chiziladi; siyoh plashkada "Tayyor taqdimot /
+buyurtma qiling" (Manrope 800, 54 px). Slaydlar o‘sha ramkaga pastdan qiyshayib tushadi, oldingisi orqaga cho‘kadi: 2,0 s healthy/03, 5,0 s pvid/06,
+7,5 s healthy/08, 10,0 s pvid/12, 12,6 s healthy/10. 4,8 s "Matni yozilgan, / tayyor slaydlar"; 9,2 s "Botga kiring, / narxlarni ko‘ring" (88 px,
+ikkinchi qator marjon + marker). 12,9 s to‘q yashil kartada "@TaqdimotKerakBot" (marjon @, 78 px), 13,7 s "Telegramda / qidiring" (112 px, marker).
+19,2 s, ovozsiz. "haqiqiy" yo‘q; narx, muddat, tezlik, kafolat, "bepul", "Mavzuni botga yozing", "ertaga" yo‘q. pvid 02/03 va healthy 06 ishlatilmadi.
+Birinchi renderda blok qatorlari (104 px) ikkiga bo‘linib ketdi — 88 px va `nowrap` qilindi; marker harflar dumini kesmasligi uchun pastroq.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,4 s; A (4 so‘z) ~5,1–8,7 s (3,6 s); B (4 so‘z) ~9,5–12,5 s (3,0 s); bot ~13,0–19,2 s, "Telegramda qidiring"
+~14,0–19,2 s (5,2 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~830, y 860–~1475. Sandbox renderida buzilgan kadr yo‘q.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: muammo-savol → bitta ramkaga slaydlar tarqatish, marker chizig‘i (yangi). Ko‘rinish: yalpiz,
+konsentrik halqalar, oq hoshiyali bitta katta slayd. Palitra: fon — yalpiz (healthy yashili / pvid firuzasiga analog); urg‘u — marjon #ef5a3f
+(healthy ikonkasi, yashilga komplementar); neytral — to‘q yashil siyoh #0e3527 va oq; qo‘shimcha rang yo‘q. Shrift: Alfa Slab One (taqdimot
+videolarida birinchi marta) + Manrope 800. Musiqa: `calm`, 60 bpm, E♭-major (root 51; taqdimot videolarida birinchi marta), seed 6271,
+`bed_V20261204b`, ovoz 0,28. Tovush: scribble.wav 1 marta (marker), draft.wav 3 marta juda past (slayd tushganda), hover.wav 1 marta (yakun).
+Ovoz: yo‘q. Dekalar: pvid 01/06/12, healthy 03/08/10. Keyingi taqdimot videosi uchun: yalpiz + marjon, Alfa Slab, marker, halqalarni takrorlamang.

@@ -1,0 +1,15 @@
+{
+  "id": "V20261204b",
+  "slugs": [],
+  "caption": "Slayd tayyorlash qiyinmi? Tayyor taqdimot buyurtma qiling 📊\n\nSlaydlar matni yozilgan holda tayyor bo‘ladi. Videoda — tibbiyot va sog‘lom turmush bo‘yicha namunalar.\n\nBotga kiring, narxlarni ko‘ring va buyurtma bering: Telegramda @TaqdimotKerakBot ni qidiring.\n\n#taqdimot #prezentatsiya #slayd #talaba #oqituvchi #uzbekistan",
+  "hero_ms": 1500,
+  "music": {"name": "bed_V20261204b", "style": "calm", "bpm": 60, "root": 51, "scale": "major", "seconds": 20, "seed": 6271},
+  "concept": {
+    "product": "taqdimot",
+    "title": "Qiyinmi?",
+    "hook": "Birinchi kadrda faqat uch narsa: tepada bitta katta haqiqiy slayd (pvid/01), ostida juda katta uch so‘z \"Slayd tayyorlash qiyinmi?\" (Alfa Slab One, 132 px, \"qiyinmi?\" marjon rangda, 0,4 s da marker bilan chiziladi) va bitta siyoh plashka \"Tayyor taqdimot / buyurtma qiling\"; 2,0 s da birinchi yangi slayd kadrga tushadi",
+    "format": "Muammo → javob: bitta kadrga haqiqiy slaydlar birin-ketin tarqatiladi (pvid 01, healthy 03, pvid 06, healthy 08, pvid 12, healthy 10), oldingisi orqaga cho‘kadi; ikki blok — \"Matni yozilgan, tayyor slaydlar\", \"Botga kiring, narxlarni ko‘ring\"; oxirida to‘q yashil kartada @TaqdimotKerakBot va \"Telegramda qidiring\"",
+    "why": "Sakkiz taqdimot postining oltitasi xizmat yoki slayd bilan ochilib 85–94% o‘tkazib yuborildi; tomoshabin vaziyati bilan ochilgan ikkitasi yaxshiroq: 202b \"Ertaga\" 72,4% / 3,4 s, 203b \"Guruh chati\" 81,6% / 2,6 s (bashorat 70–78% bajarilmadi). 203b kadrida ko‘p narsa bor edi (xabar, avatar, vaqt, ikki slayd, taklif). Bugun bitta o‘zgaruvchi: tomoshabinning o‘z muammosi uch-to‘rt juda katta so‘zda, yonida bitta katta slayd, boshqa hech narsa yo‘q.",
+    "differs": "Ochilish (muammo-savol uch so‘zda, vaqt bosimisiz — avval eslatma, chat, savol 'Qaysi fandan?', slaydlar), format (bitta ramkaga slaydlar tarqatish, marker chizig‘i), ko‘rinish (yalpiz fon, konsentrik halqalar — avval muz-ko‘k, firuza, siyoh, xantal, vermilion, o‘rmon-yashil, kobalt, lavanda), shrift (Alfa Slab One — taqdimot videolarida birinchi marta), urg‘u (marjon marker), musiqa (calm E♭-major 60 bpm, taqdimot videolarida root 51 birinchi marta), dekalar (pvid va healthy)"
+  }
+}
