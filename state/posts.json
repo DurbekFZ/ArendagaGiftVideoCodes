@@ -1898,5 +1898,28 @@
    "differs": "Ko‘rinish (yorug‘ och pushti kunduz, yillik halqalar — 28c dan beri birinchi yorug‘ gift foni, halqalar yangi), format (taym-laps o‘sish), palitra (rosewood oqartirilgan + qarag‘ay-yashil), shrift (Lilita One, 28c dan beri), matn harakati (novdadek pastdan o‘sish), musiqa (calm B-major 56 bpm, seed 4421), tovush (splat.wav yumshoq)"
   },
   "measured_at": "2026-12-04T07:25:41+00:00"
+ },
+ {
+  "name": "20261204-1227-V20261204b",
+  "published_at": "2026-12-04T07:29:07+00:00",
+  "style": "custom",
+  "hook": "V20261204b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.2,
+  "media_id": "18097721480677909",
+  "permalink": "https://www.instagram.com/reel/DghKyLIBxws/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261204b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Qiyinmi?",
+   "hook": "Birinchi kadrda faqat uch narsa: tepada bitta katta haqiqiy slayd (pvid/01), ostida juda katta uch so‘z \"Slayd tayyorlash qiyinmi?\" (Alfa Slab One, 132 px, \"qiyinmi?\" marjon rangda, 0,4 s da marker bilan chiziladi) va bitta siyoh plashka \"Tayyor taqdimot / buyurtma qiling\"; 2,0 s da birinchi yangi slayd kadrga tushadi",
+   "format": "Muammo → javob: bitta kadrga haqiqiy slaydlar birin-ketin tarqatiladi (pvid 01, healthy 03, pvid 06, healthy 08, pvid 12, healthy 10), oldingisi orqaga cho‘kadi; ikki blok — \"Matni yozilgan, tayyor slaydlar\", \"Botga kiring, narxlarni ko‘ring\"; oxirida to‘q yashil kartada @TaqdimotKerakBot va \"Telegramda qidiring\"",
+   "why": "Sakkiz taqdimot postining oltitasi xizmat yoki slayd bilan ochilib 85–94% o‘tkazib yuborildi; tomoshabin vaziyati bilan ochilgan ikkitasi yaxshiroq: 202b \"Ertaga\" 72,4% / 3,4 s, 203b \"Guruh chati\" 81,6% / 2,6 s (bashorat 70–78% bajarilmadi). 203b kadrida ko‘p narsa bor edi (xabar, avatar, vaqt, ikki slayd, taklif). Bugun bitta o‘zgaruvchi: tomoshabinning o‘z muammosi uch-to‘rt juda katta so‘zda, yonida bitta katta slayd, boshqa hech narsa yo‘q.",
+   "differs": "Ochilish (muammo-savol uch so‘zda, vaqt bosimisiz — avval eslatma, chat, savol 'Qaysi fandan?', slaydlar), format (bitta ramkaga slaydlar tarqatish, marker chizig‘i), ko‘rinish (yalpiz fon, konsentrik halqalar — avval muz-ko‘k, firuza, siyoh, xantal, vermilion, o‘rmon-yashil, kobalt, lavanda), shrift (Alfa Slab One — taqdimot videolarida birinchi marta), urg‘u (marjon marker), musiqa (calm E♭-major 60 bpm, taqdimot videolarida root 51 birinchi marta), dekalar (pvid va healthy)"
+  }
  }
 ]
