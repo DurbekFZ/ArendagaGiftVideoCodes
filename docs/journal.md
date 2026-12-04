@@ -2177,3 +2177,50 @@ o‘z foni); urg‘u — marjon #ef5a32 (safirga komplementar, graffitida bor); 
 (gift videolarida 27c dan beri) + Manrope 800. Matn harakati: muhrdek bosish, yuqoriga ko‘tarib olish. Musiqa: `calm`, 70 bpm, D-major (root 62),
 seed 3719, `bed_V20261203c`, ovoz 0,28. Tovush: inkstamp.wav 5 marta past (muhr), draft.wav 1 marta (samolyot izi). Ovoz: yo‘q. Keyingi video uchun:
 safir + marjon, otkritka/pochta dunyosi, marka va muhr, Fraunces, muhrdek bosishni takrorlamang.
+
+## 2026-12-04 — V20261204a "Yillik halqalar"
+
+**Tahlil (2026-12-04 05:18 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+03c "Otkritka" (Surge Board, kechqurun, ~14 soat) 124 ko‘rish / qamrov 106 / o‘tkazib yuborish 45,7% / o‘rtacha 5,3 s, 1 like, 1 saqlash, 0 ulashish.
+Ushlab turish shu oilaning odatiy oralig‘ida (38–50%). **Ekrandagi ulashish chaqirig‘i qo‘llab-quvvatlanmadi (hozircha):** o‘z qoidasi — ulashish ≥ 2
+yoki ko‘rishlar ≥ 200 — bajarilmadi (0 ulashish, 124 ko‘rish). 03a "Karnay" 57,1% da qoldi. Qamrov hamon har postda ~110–160 ko‘rish, obunachi 5
+(o‘zgarmagan), izoh yo‘q. Namuna kichik, xulosalar zaif.
+
+**Yagona istisno — 29a "To‘lqin" (1 221 ko‘rish, 39,9%, 6,0 s, 3 saqlash, 1 ulashish) — gift turidan tashqari nimasi bilan farq qilgan (hammasi taxmin):**
+(1) slot — ertalab 10:34 (Toshkent); *taxmin: farq emas*, 10:xx da yana ~12 ta gift posti bo‘lgan va hech biri ko‘tarilmagan. (2) uzunlik 19,0 s — boshqalarida
+ham 18,5–19,9 s; *farq emas*. (3) caption va heshteglar — o‘sha to‘plam (#telegram #nft #telegramgifts #nftsovga #ijara #uzbekistan), "do‘stingizga yuboring"
+— keyin 30c, 01c, 03c da takrorlandi; *farq emas*. (4) musiqa — calm, A-major 62 bpm, yangi surf.wav; *ehtimol farq emas* (hamma calm). (5) **0-kadr va
+muqova fonining yorug‘ligi**: 29a och shaftoli kunduzgi osmon (#fff1de → #ffbf94), keng yorug‘ sahna (quyosh, dengiz). 29a dan keyingi gift videolari:
+29c fil suyagi (yorug‘, lekin zargarlik kuloni — yo‘qotuvchi oila), keyin 30a olxo‘ri, 30c qulupnay, 01a kakao, 01c tungi ko‘k, 02a archa-yashil,
+02c shifer, 03a to‘q olxo‘ri, 03c safir — **ushlab turuvchi oilada yorug‘ 0-kadr 29a dan beri bo‘lmagan**. *Taxmin: Instagram tasmasida to‘q kadrlar
+orasida och, havo rangli kadr ajralib turishi mumkin.* (6) to‘liq sahna-illyustratsiya (osmon, dengiz) — *taxmin*, keyin ham sahnalar bo‘lgan (muzlatgich, otkritka).
+Bugun **(5)** sinaladi: ushlab turuvchi oiladan gift, 0-kadr va muqova och, kunduzgi. **Muvaffaqiyat raqami:** ko‘rishlar ≥ 200 (24 soatda). 110–160 da qolsa —
+yorug‘ fon 29a ni tushuntirmaydi (u tasodif yoki algoritm sinovi bo‘lishi mumkin). O‘tkazib yuborish 38–50% kutiladi (sinov maqsadi emas).
+
+**Gift tanlovi.** Ushlab turuvchi ro‘yxatdan eng uzoq ko‘rsatilmagan oila — Vice Cream (oxirgi 30c); nusxalardan eng uzoq ko‘rsatilmagani **Vice Cream #405488**
+(faqat 17c, 17 kun oldin). Pine Cone modeli 3%, Rosewood foni 1,5%, Kudu Totem belgisi 0,4%; kuniga 750 so‘m (katalogdan, available; chegirmalar 0/3/5/7%).
+**Gift sikli (30 pozadan tekshirildi, 1:1):** 144–179 va 0–6 to‘la archa, tomoshabinga qaragan (faqat shular ushlanadi); 12–30 qiyshayadi; 36 krem portlaydi;
+42–66 bo‘sh konus ustida sachratqi; 72–114 yashil novda o‘sadi; 120–138 bezaklar va yulduz qaytadi. Videoda har portlash: 16 kadr oldin 4 → portlash 36 →
+72 kadrda 144; oraliqda 144 → 184 sekin. Muqovada 160-poza (`still`).
+
+**G‘oya.** Yillik halqalar — taym-laps o‘sish. Och pushti-krem kunduz (rosewood oqartirilgan: #fff7f3 → #fbe8e2 → #f2d2ca), yuqori chapdan yumshoq deraza
+nuri, gift ortida oq nur va daraxt kesimidagi to‘lqinsimon yillik halqalar (rosewood, sekin aylanadi); har portlashda yangi halqa o‘sib chiqadi (5 → 9).
+Pastda sekin suzuvchi xira rosewood/yashil zarrachalar. 0-kadr: siyoh plashka "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga / 750 so‘m" (Lilita One; 750
+qarag‘ay-yashil 250 px), katta Vice Cream (quti 1250, markaz 470,1160). 1,0 s da krem portlaydi, novda o‘sadi, ~3,4 s da archa qayta tiklanadi.
+4,6 s "VICE CREAM / Kudu Totem / belgisi 0,4%"; 8,7 s "Profilingizda / turadi / 3 kundan 30 kungacha"; 12,7 s "NARXI / Kuniga 750 so‘m"; 13,8 s
+@ArendagaGiftBot va "↑ Havola profilda". Har blok novdadek pastki chap burchakdan o‘sib chiqadi (7 kadr) va pastga cho‘kib ketadi. 19,5 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,4 s; A (6 so‘z) ~4,8–8,5 s (3,7 s); B (6 so‘z) ~9,0–12,4 s (3,5–3,7 s); narx ~12,9–19,5 s (6,6 s), bot va havola
+~14,0–19,5 s (5,5 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~800, y 250–~770; gift x ~280–700, y ~800–1535. Birinchi renderda gift
+kichikroq va halqalar juda xira edi — quti 1200 → 1250, halqalar to‘qroq; bot bloki 668 → 650 (yulduzdan uzoqroq). Sandboxda parallel render buzilgan
+kadr ko‘rsatmadi.
+
+**Nimani kuzatish kerak.** Ko‘rishlar (≥ 200 — asosiy); o‘tkazib yuborish 38–50%. Bitta postdan xulosa chiqarmang: muvaffaqiyat bo‘lsa, keyingi gift videoda
+ham yorug‘ 0-kadrni boshqa oilada takrorlab tekshiring.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: taym-laps o‘sish, har o‘sishda yillik halqa (yangi). Tartib: matn tepada chapda x = 70, gift x = 470.
+Ko‘rinish: och pushti kunduz, deraza nuri, yillik halqalar, suzuvchi zarrachalar. Palitra: fon — rosewood oilasi, yorug‘ (giftning Rosewood foni);
+urg‘u — qarag‘ay-yashil #17714a (rosewoodga komplementar, giftning kremi); neytral — iliq oq #fffdfb va rosewood siyoh #3b1519; qo‘shimcha rang yo‘q.
+Shrift: Lilita One (28c dan beri) + Manrope 800. Matn harakati: novdadek o‘sish, cho‘kish. Musiqa: `calm`, 56 bpm, B-major (root 59, major birinchi marta),
+seed 4421, `bed_V20261204a`, ovoz 0,28. Tovush: splat.wav 4 marta past (portlashlar), silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun:
+pushti kunduz + qarag‘ay-yashil, yillik halqalar, Lilita One, "o‘sish" kirishini takrorlamang (yorug‘ 0-kadr esa natijaga qarab).
