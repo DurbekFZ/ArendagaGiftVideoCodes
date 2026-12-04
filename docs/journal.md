@@ -2259,3 +2259,45 @@ konsentrik halqalar, oq hoshiyali bitta katta slayd. Palitra: fon — yalpiz (he
 videolarida birinchi marta) + Manrope 800. Musiqa: `calm`, 60 bpm, E♭-major (root 51; taqdimot videolarida birinchi marta), seed 6271,
 `bed_V20261204b`, ovoz 0,28. Tovush: scribble.wav 1 marta (marker), draft.wav 3 marta juda past (slayd tushganda), hover.wav 1 marta (yakun).
 Ovoz: yo‘q. Dekalar: pvid 01/06/12, healthy 03/08/10. Keyingi taqdimot videosi uchun: yalpiz + marjon, Alfa Slab, marker, halqalarni takrorlamang.
+
+## 2026-12-04 — V20261204c "Tarkibi"
+
+**Tahlil (2026-12-04 14:18 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+04a "Yillik halqalar" (Vice Cream, yorug‘ 0-kadr, ~9 soat) 117 ko‘rish / o‘tkazib yuborish 50,5% / o‘rtacha 4,1 s, like 0, saqlash 0, ulashish 0.
+**Yorug‘ 0-kadr sinovi qo‘llab-quvvatlanmadi:** o‘z qoidasi (≥ 200 ko‘rish) bajarilmadi. Bu ketma-ket uchinchi muvaffaqiyatsiz qamrov sinovi
+(03a chegirma — harakat sababi, 03c ulashish chaqirig‘i, 04a yorug‘ birinchi kadr). 30-noyabrdan beri har gift posti 117–150 ko‘rishda, o‘tkazib
+yuborish esa 39–69% orasida o‘zgaradi: **shu oraliqda video ichidagi o‘zgarishlar qamrovni siljitmadi.** 29a "To‘lqin" (~1 200 ko‘rish) —
+tushuntirilmagan yagona istisno; unga boshqa nazariya qurilmaydi. Obunachi 5 (o‘zgarmagan), izoh yo‘q. Ushlab turish bo‘yicha eng yaxshilari hamon
+muzqaymoq/shirinlik oilasi (118f 27,6%, 28c 37,9%, 01c 39,5%, 29a 39,9%, 02c 41,6%). Shuning uchun bugun mikro-sinov yo‘q: yangi tomoshabin uchun
+eng yaxshi video, tuzilmasi oxirgi haftadagi skeletdan (plashka, "Kuniga N so‘m", noyoblik bloki, "Profilingizda turadi", narx, bot kartasi) farqli.
+
+**Gift tanlovi.** Ushlab turuvchi oilalardan eng uzoq ko‘rsatilmagan nusxa — **Ice Cream #62286** (oxirgi 27a "Qadoq"). Choco Almond modeli 3%,
+Shamrock Green foni 1,5%, Cash belgisi 0,7%; kuniga 750 so‘m (katalogdan, available; chegirmalar 0/3/5/7%). Holiday Drink — ichimlik, olinmadi.
+**Gift sikli (60 fps Lottie, 180 kadr; 36 pozadan tekshirildi):** 0–10 va 145–179 butun, diagonal, tomoshabinga qaragan; tishlamlar 15, 45, 80;
+~100 faqat bo‘lak; 110–140 aylanib yana butun bo‘ladi. Videoda Lottie kadri qo‘lda boshqariladi (doim oshib boradi), ushlanadigan pozalar faqat
+butun yoki tishlangan diagonal holat (aylanish faqat harakatda). Muqovada 0-poza.
+
+**G‘oya.** Tarkibi — video qadoq orqasidagi tarkib yorlig‘i. Gift tepada (quti 1110, markaz 500,585) o‘z Shamrock Green fonida, sekin aylanuvchi
+halftone bosma nuqtalar, gift ortida iliq nur. Pastda (x 70–870, y 960–1540) oq qog‘oz yorliq, qalin qora ramka va soya, ostida shtrix-kod.
+Yorliq jadvaldek yuqoridan pastga suriladi, har bo‘lim tishlam bilan almashadi (bite.wav past, shokolad ushoqlari):
+0-kadr qora sarlavha "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga", "750 so‘m" (Anton, 750 sariq marker ustida 250 px); 0,5 s da birinchi tishlam.
+4,0 s "IJARA MUDDATI / 3–30 kun"; 7,4 s "QAYERDA TURADI? / Profilingizda" + matnsiz profil rasmi (avatar, ism chiziqlari, gift nishoni);
+shu payt muzqaymoq bo‘lakkacha yeyiladi va aylanib yana butun bo‘ladi; 10,3 s "NOYOBLIGI / Cash belgisi 0,7% / Choco Almond modeli 3%";
+15,1 s "NARXI / Kuniga 750 so‘m"; 16,1 s @ArendagaGiftBot (sariq yozuv, qora pill) va "↑ Havola profilda". 19,9 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,0 s; A (4 so‘z) ~4,3–7,4 s (3,1 s); B (3 so‘z) ~7,7–10,3 s (2,7 s); C (8 so‘z) ~10,6–15,1 s (4,5 s);
+narx ~15,3–19,9 s (4,6 s), bot va havola ~16,3–19,9 s (3,6 s). Bir soniyada ikki yangi blok yo‘q. Birinchi renderda: sarlavha kesilgan (58 → 50 px),
+sariq marker "Kuniga"ni yopgan (marker inline-block, past qator balandligi), "kun", "0,7%", "3%" kesilgan (o‘lchamlar kichraytirildi), yakuniy bo‘limda
+bot narx ustiga tushgan (narx bitta qatorga). Noyoblik bo‘limi 4,1 s edi — oxirgi almashinuv 12 kadr keyinga surildi. Sandboxdagi parallel renderda
+buzilgan Lottie kadri yo‘q (har kadr qo‘shnisiga nisbatan tekshirildi).
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 117–150 oralig‘ida qolsa — kutilgan; o‘tkazib yuborish muzqaymoq oilasidagi 38–50% da bo‘lsa
+yangi tuzilma (gift tepada, matn yorliqda) ushlashni yomonlashtirmagan. Bitta postdan xulosa chiqarmang.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: tarkib yorlig‘i, bo‘limlar tishlamda suriladi (yangi). Tartib: gift tepada x ≈ 500, matn pastdagi
+yorliqda x 70–870 (oldingi haftadagi "matn tepada, gift pastda" teskarisi). Ko‘rinish: shamrock yashil gradient (#93bd69 → #6fa352 → #4f8a3f),
+halftone nuqtalar, oq qog‘oz yorliq (#fbf8ee), qalin qora chiziqlar, shtrix-kod, shokolad ushoqlari. Palitra: fon — giftning Shamrock Green foni;
+urg‘u — sariyog‘ sariq #ffd84d (yashilga analog, tayoqcha va bodomga mos; marker va bot yozuvi); neytral — qog‘oz va siyoh #15170f; qo‘shimcha rang yo‘q.
+Shrift: Anton (gift videolarida 28a dan beri) + Manrope 800. Matn harakati: yorliq yuqoriga suriladi (8 kadr). Musiqa: `calm`, 64 bpm, A-major
+(root 57), seed 8137, `bed_V20261204c`, ovoz 0,28. Tovush: bite.wav 5 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun:
+yashil + sariq, oq-qora bosma yorliq, halftone, Anton, "gift tepada / matn pastda kartada" tuzilmasini darhol takrorlamang.
