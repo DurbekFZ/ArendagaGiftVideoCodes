@@ -1862,5 +1862,29 @@
    "prediction": "ulashish ≥ 2 (gift videolarida eng ko‘pi 1) yoki ko‘rishlar ≥ 200 (odatdagi 110–150); o‘tkazib yuborish 38–50% oralig‘ida qolishi kutiladi"
   },
   "measured_at": "2026-12-04T05:27:16+00:00"
+ },
+ {
+  "name": "20261204-1028-V20261204a",
+  "published_at": "2026-12-04T05:30:46+00:00",
+  "style": "custom",
+  "hook": "V20261204a",
+  "gifts": [
+   "vicecream-405488"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.52,
+  "media_id": "18456616501122435",
+  "permalink": "https://www.instagram.com/reel/Dgg9P4WNrIa/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261204a",
+  "concept": {
+   "title": "Yillik halqalar",
+   "hook": "Birinchi kadr — och pushti-krem kunduzgi yorug‘ fon (oxirgi haftadagi to‘q sahnalar o‘rniga), ortida daraxt kesimidagi yillik halqalar; katta Vice Cream archa-muzqaymoq; tepada chapda \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga / 750 so‘m\" (Lilita One, 750 qarag‘ay-yashil 250 px); 1,0 s da krem portlaydi, yashil novda o‘sib chiqadi, bezaklar qaytadi va yangi halqa qo‘shiladi",
+   "format": "Taym-laps o‘sish: giftning o‘z sikli (portlash → novda → archa) daraxt o‘sishi sifatida, har o‘sishda yangi yillik halqa; matn almashinuvi portlashlarda, har qator novdadek pastdan o‘sib chiqadi",
+   "why": "Yagona yorqin post 29a \"To‘lqin\" (1 221 ko‘rish) dan keyingi barcha gift videolarining 0-kadri va muqovasi to‘q/to‘yingan fonda edi; 29a esa och, kunduzgi yorug‘ fon bilan ochilgan. Bugun shu bitta farq sinaladi: ushlab turuvchi oiladan gift (Vice Cream), yorug‘ kunduzgi 0-kadr va muqova. Muvaffaqiyat: ko‘rishlar ≥ 200.",
+   "differs": "Ko‘rinish (yorug‘ och pushti kunduz, yillik halqalar — 28c dan beri birinchi yorug‘ gift foni, halqalar yangi), format (taym-laps o‘sish), palitra (rosewood oqartirilgan + qarag‘ay-yashil), shrift (Lilita One, 28c dan beri), matn harakati (novdadek pastdan o‘sish), musiqa (calm B-major 56 bpm, seed 4421), tovush (splat.wav yumshoq)"
+  }
  }
 ]
