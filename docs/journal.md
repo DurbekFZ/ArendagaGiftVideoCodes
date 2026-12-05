@@ -2380,3 +2380,46 @@ orbitalari, elektronlar, chang. Palitra: fon — to‘q binafsha (atom dekasinin
 Tovush: lift.wav 5 marta juda past (slayd almashganda), silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: atom 01/02/03/04, quyosh 02/04.
 Keyingi taqdimot videosi uchun: binafsha + laym, orbita, Space Grotesk ni takrorlamang. Natija ≤ 76% bo‘lsa, keyingi videolar 0-kadrida
 tomoshabin muddati saqlansin va boshqa o‘zgaruvchi (masalan, slayd turi) sinalsin.
+
+## 2026-12-05 — V20261205c "Raqamlar"
+
+**Tahlil (2026-12-05 14:18 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+**05a "Neon" (Vice Cream #405489, ovozli) e’lon qilinganidan ~8,5 soat o‘tib ham 0 ko‘rish, 0 qamrov va har ko‘rsatkichda 0** — tarqatilmadi;
+e’lon qadami muvaffaqiyatli, fayl oddiy 1080x1920 H.264/AAC, insights xatosiz qaytgan, ikki soatdan keyingi taqdimot posti odatdagidek 110 ko‘rish oldi.
+Sababi noma’lum (egasidan ilovada tekshirish so‘raldi). Neon hech qanday solishtirishga kiritilmadi; ovoz, neon ko‘rinish yoki Vice Cream haqida
+undan xulosa chiqarilmaydi. Qolgan gift postlari: 04c "Tarkibi" 121 ko‘rish / 45% o‘tkazib yuborish / 5,2 s; 04a "Yillik halqalar" 117 / 50,5% / 4,1 s;
+03c "Otkritka" 127 / 45,8% / 5,3 s; 03a "Karnay" 124 / 57,1% / 4,4 s. 30-noyabrdan beri har gift posti 117–160 ko‘rishda, o‘tkazib yuborishdan
+qat’i nazar; like, saqlash, ulashish deyarli nol, izoh yo‘q, obunachi 5 (o‘zgarmagan). Ushlashda eng yaxshilari hamon Ice Cream, Vice Cream,
+Whip Cupcake, Surge Board (38–46%). Namuna kichik, xulosalar zaif; mikro-sinov yo‘q.
+**Ehtiyot chorasi (Neon sababi aniqlanguncha):** video ovozsiz; ko‘rinishda ham, so‘zlarda ham lavha, vivyeska yoki brendga taqlid yo‘q.
+
+**Gift tanlovi.** Ushlab turuvchi oilalardan eng uzoq ko‘rsatilmagan nusxa — **Surge Board #3194** (oxirgi 26a "Levitatsiya"). Rune Nova modeli 2%,
+Shamrock Green foni 1,5%, Fried Egg belgisi 0,5%; kuniga 850 so‘m (katalogdan, available; chegirmalar 0/3/5/7%). Kecha fon rangi (04c bilan bir xil)
+uchun olinmagan edi — bugun fon sifatida gift foni emas, toshning binafshasi olindi. **Gift sikli (60 fps Lottie, 180 kadr; 36 pozadan tekshirildi):**
+taxta butun sikl davomida bir xil diagonal (~40°), tomoshabinga qaragan, hech qachon torayib qolmaydi; 45–135 da ostidan lavanda runa g‘ildiraklari
+chiqadi. Videoda Lottie haqiqiy tezlikda, har kadr ikki marta qidiriladi; muqovada 0-poza.
+
+**G‘oya.** Raqamlar — tekis shveytsar plakati, to‘rtta ulkan raqam. Taxta pastki yarimda oltin disk ustida katta (quti 1200, markaz 470,1190).
+Har almashinuvda taxta o‘z diagonali bo‘ylab oldinga otiladi (tezlik chiziqlari, yangi `slipstream.wav` past) va uning ortidan yangi rang maydoni
+aynan shu yo‘nalishda ekranni supurib o‘tadi, boshida oltin chiziq. Eski matn supurishdan oldin to‘liq so‘nadi, yangisi butunligicha ko‘tarilib
+kiradi — yarim so‘z hech qachon ko‘rinmaydi. Tepada to‘rt bo‘lakli chiziq: nechta raqam qolganini ko‘rsatadi (qolish sababi).
+0-kadr (och lavanda): qora plashka "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga", "850 so‘m" (850 binafsha, 300 px); 0,3 s da taxta otiladi.
+4,5 s (o‘rta lavanda) "MUDDAT / 3–30 kun / Profilingizda turadi"; 8,9 s (to‘q binafsha) oltin plashka "SURGE BOARD", oltin "0,5%",
+"Fried Egg belgisi"; 13,7 s (och lavanda) taxta kichrayib yuqoriga chiqadi, "TELEGRAM NFT SOVG‘A IJARASI / Kuniga / 850 so‘m", 15,3 s
+@ArendagaGiftBot (qora pill, oltin yozuv), 16,4 s "↑ Havola profilda". 19,9 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; muddat (5 so‘z) ~5,3–8,5 s (3,3 s); noyoblik (6 so‘z) ~9,7–13,5 s (3,9 s); narx 14,5–19,9 s (5,4 s),
+bot 15,5 s dan (4,4 s), havola 16,7 s dan (3,2 s). Bir soniyada ikki yangi blok yo‘q. Birinchi renderda noyoblik bloki 3,5 s edi — yakuniy
+sahna 6 kadr keyinga surildi. Sandboxdagi parallel renderda buzilgan Lottie kadri ko‘rinmadi.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 117–160 da bo‘lsa — kutilgan; agar bu ham 0 bo‘lsa, muammo Neon mazmunida emas, akkaunt
+yoki e’lon qadamida — egasiga darhol xabar berilsin. O‘tkazib yuborish Surge Board oilasidagi 40–46% da bo‘lsa tekis plakat ushlashni buzmagan.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: to‘rt raqamli plakat + diagonal supurish (yangi). Tartib: matn tepada chapda x = 70 (y 288–760),
+gift pastda x = 470 oltin disk ustida; yakunda gift kichrayadi, bot uning ostida. Ko‘rinish: tekis rang maydonlari, ingichka to‘r chiziqlari,
+oltin disk, tezlik chiziqlari, progress chizig‘i. Palitra: fon — binafsha oilasi (#efe7fd, #bea4f2, #2a1660; toshning yulduzidan); urg‘u — oltin
+#f5be3e (binafshaga komplementar, giftning halqasi); neytral — binafsha siyoh #1b0f36 va krem #fff8ec; raqam rangi #6a3cd0; yalpiz faqat giftda.
+Shrift: Bricolage Grotesque 800 (gift videolarida uzoqdan beri birinchi) + Manrope 800. Matn harakati: butun blok ko‘tarilib kiradi, so‘nadi.
+Musiqa: `calm`, 67 bpm, C♯-major (root 49), seed 9283, `bed_V20261205c`, ovoz 0,28. Tovush: slipstream.wav (yangi, `pipeline/audio.py`) 4 marta past,
+silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: lavanda/binafsha + oltin, tekis plakat, diagonal supurish, Bricolage Grotesque ni
+darhol takrorlamang.

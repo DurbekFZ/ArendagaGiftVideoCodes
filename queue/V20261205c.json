@@ -1,0 +1,14 @@
+{
+  "id": "V20261205c",
+  "slugs": ["surgeboard-3194"],
+  "caption": "Surge Board — Telegram NFT sovg‘a, ijaraga 🛹\n\nRaqamlarda: kuniga 850 so‘m. Profilingizda 3 kundan 30 kungacha turadi. Fried Egg belgisi — atigi 0,5%, Rune Nova modeli 2%.\n30 kunga olsangiz −7%.\n\nIjaraga olish: @ArendagaGiftBot — havola profilda.\n\n#telegram #nft #telegramgifts #nftsovga #ijara #uzbekistan",
+  "hero_ms": 300,
+  "music": {"name": "bed_V20261205c", "style": "calm", "bpm": 67, "root": 49, "scale": "major", "seconds": 21, "seed": 9283},
+  "concept": {
+    "title": "Raqamlar",
+    "hook": "Birinchi kadr — och lavanda tekis plakat, tepada qora plashka \"TELEGRAM NFT SOVG‘A IJARASI\", ostida \"Kuniga\" va ulkan binafsha \"850 so‘m\" (Bricolage Grotesque 800, 300 px), pastda oltin disk ustida katta Surge Board; 0,3 s da taxta o‘z diagonali bo‘ylab oldinga sakraydi, tepadagi to‘rt bo‘lakli chiziq yana uchta raqam borligini aytadi",
+    "format": "To‘rt raqam: 850 so‘m — 3–30 kun — 0,5% — 850 so‘m va bot. Har almashinuvda taxta diagonali bo‘ylab oldinga otiladi va uning ortidan yangi rang maydoni xuddi shu yo‘nalishda ekranni supurib o‘tadi (oltin chiziq boshida); eski matn undan oldin to‘liq so‘nadi, yangisi to‘liq kiradi",
+    "why": "30-noyabrdan beri har gift posti 117–160 ko‘rishda, ushlashdan qat’i nazar; qamrov sinovlari tasdiqlanmadi, shuning uchun mikro-sinov yo‘q — yangi tomoshabin uchun eng yaxshi video. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan nusxa (Surge Board #3194, oxirgi 26a). 05a \"Neon\" tarqalmagani sababli bugun ovozsiz va hech qanday lavha yoki yozuv-belgi taqlidisiz.",
+    "differs": "Format (to‘rt raqamli plakat, diagonal supurish — yangi), ko‘rinish (tekis shveytsar plakati, to‘r chiziqlari, oltin disk — yangi), palitra (lavanda/binafsha bir oila + oltin), shrift (Bricolage Grotesque 800 — gift videolarida uzoq vaqtdan beri birinchi), matn harakati (butun blok ko‘tarilib kiradi, so‘nib chiqadi), musiqa (calm C♯-major 67 bpm, seed 9283), tovush (yangi slipstream.wav), ovoz yo‘q"
+  }
+}

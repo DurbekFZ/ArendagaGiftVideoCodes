@@ -784,6 +784,19 @@ def neonhum():
     save("neonhum.wav", lowpass(hum + air, 1100) * 0.8)
 
 
+def slipstream():
+    """A board gliding past: a soft, short rush of air that sweeps from dark to a little brighter and dies away,
+    no tone, ring or click (about 0.55 s)."""
+    x = t(0.55)
+    noise = rng.standard_normal(len(x))
+    swell = np.sin(np.pi * np.minimum(1, x / 0.55)) ** 2.2
+    low = lowpass(noise, 500)
+    mid = lowpass(noise, 1900) - lowpass(noise, 600)
+    sweep = np.minimum(1, x / 0.3)
+    air = (low * (1 - sweep) * 0.3 + mid * sweep * 0.32) * swell
+    save("slipstream.wav", lowpass(air * np.minimum(1, x / 0.02), 2400))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -931,6 +944,8 @@ def ensure():
         send()
     if not (OUT / "neonhum.wav").exists():
         neonhum()
+    if not (OUT / "slipstream.wav").exists():
+        slipstream()
 
 
 if __name__ == "__main__":
