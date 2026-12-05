@@ -2005,5 +2005,28 @@
    "differs": "Ovoz (Sardor, +6%, −3Hz — haftalardan beri birinchi ovozli gift videosi), ko‘rinish (tungi neon, g‘isht devor — sahifada yo‘q edi), palitra (shokolad + neon pushti + krem), shrift (Caveat neon yozuv + Manrope raqamlar), format (bitta lavha yozuvini almashtiradi), tovush (yangi neonhum.wav), musiqa (calm F-minor 58 bpm, seed 5521)"
   },
   "measured_at": "2026-12-05T07:26:20+00:00"
+ },
+ {
+  "name": "20261205-1227-V20261205b",
+  "published_at": "2026-12-05T07:30:03+00:00",
+  "style": "custom",
+  "hook": "V20261205b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.2,
+  "media_id": "17978721380944221",
+  "permalink": "https://www.instagram.com/reel/DgjvrvJNKcH/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261205b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Dushanbaga",
+   "hook": "Birinchi kadr \"Qiyinmi?\" dagidek minimal: tepada bitta katta haqiqiy slayd (atom/01), ostida juda katta uch so‘z \"Dushanbaga taqdimot kerakmi?\" (Space Grotesk 700, 132 px, \"Dushanbaga\" laym rangda) va bitta laym plashka \"Tayyor taqdimot / buyurtma qiling\"; 2,0 s da keyingi slayd orbita bo‘ylab oldinga suzib keladi",
+   "format": "Muddat-savol → javob: haqiqiy slaydlar atom orbitasi bo‘ylab birin-ketin oldinga aylanib keladi (atom 01–04, quyosh 02, 04); ikki blok — \"Har slaydda matn yozilgan\", \"Narxlar botda — buyurtma bering\"; oxirida laym kartada @TaqdimotKerakBot va \"Telegramda qidiring\"",
+   "why": "To‘qqiz taqdimot postidan faqat 202b \"Ertaga\" (vaqt bosimi) 72,4% o‘tkazib yuborishga tushdi; 204b \"Qiyinmi?\" (minimal kadr, muddat yo‘q) 84,7% — o‘z 76% belgisidan o‘tmadi. Bugun aynan bitta o‘zgaruvchi qayta sinaladi: minimal kadr saqlanadi, so‘zlar tomoshabinning muddatiga almashadi (shanba kuni — dushanba). Bashorat: ≤ 76% vaqt bosimini qo‘llaydi, ≥ 84% — \"Ertaga\" tasodif.",
+   "differs": "Ochilish so‘zlari (muddat, 'ertaga'siz), format (slaydlar orbita bo‘ylab aylanadi — avval tarqatish, dasta, chat, lupa, oqim), ko‘rinish (to‘q binafsha tun, atom orbitalari va elektronlar — avval yalpiz, lavanda, kobalt, vermilion va boshqalar), shrift (Space Grotesk 700 — 28b dan beri), urg‘u (laym), musiqa (calm D-major 63 bpm, seed 7193), dekalar (atom 02/04 birinchi marta, quyosh 02/04 birinchi marta)"
+  }
  }
 ]
