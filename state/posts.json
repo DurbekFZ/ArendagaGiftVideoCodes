@@ -1969,5 +1969,29 @@
    "differs": "Tuzilma (gift tepada, matn pastdagi yorliqda, jadvaldek suriladi — yangi), format (tarkib yorlig‘i — yangi), ko‘rinish (yashil fon, halftone bosma nuqtalar, oq qog‘oz yorliq, qalin qora chiziqlar, shtrix-kod — yangi), palitra (shamrock yashil + sariyog‘ sariq + qog‘oz/siyoh), shrift (Anton — gift videolarida 28a dan beri), matn harakati (yorliq yuqoriga suriladi), musiqa (calm A-major 64 bpm, seed 8137), tovush (bite.wav yumshoq)"
   },
   "measured_at": "2026-12-05T05:36:47+00:00"
+ },
+ {
+  "name": "20261205-1038-V20261205a",
+  "published_at": "2026-12-05T05:42:01+00:00",
+  "style": "custom",
+  "hook": "V20261205a",
+  "gifts": [
+   "vicecream-405489"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.52,
+  "media_id": "18119446130115437",
+  "permalink": "https://www.instagram.com/reel/DgjjUgTOYzC/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261205a",
+  "concept": {
+   "title": "Neon",
+   "hook": "Birinchi kadr — tungi shokolad-g‘isht devor, tepada yonib turgan pushti neon lavha: \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga\" (neon yozuv), \"750 so‘m\" (236 px), pastda katta Vice Cream; erkak ovozi darhol \"Telegram NFT sovg‘a ijarasi. Kuniga yetti yuz ellik so‘m\" deydi, 0,6 s da muzqaymoq kosadan otilib chiqadi",
+   "format": "Neon lavha: bitta lavha uch marta yozuvini almashtiradi (narx → noyob belgi → muddat → narx va bot), har almashinuv giftning o‘z portlashida; har yozuvni ovoz o‘qiydi",
+   "why": "30-noyabrdan beri har gift posti 117–150 ko‘rishda, video ichidagi o‘zgarishlar qamrovni siljitmadi — sinov emas, yangi tomoshabin uchun eng yaxshi video. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan nusxa (Vice Cream #405489, oxirgi 26c). Oxirgi o‘n besh gift videosi ovozsiz edi; CLAUDE.md ovozli va ovozsizni aralashtirishni so‘raydi.",
+   "differs": "Ovoz (Sardor, +6%, −3Hz — haftalardan beri birinchi ovozli gift videosi), ko‘rinish (tungi neon, g‘isht devor — sahifada yo‘q edi), palitra (shokolad + neon pushti + krem), shrift (Caveat neon yozuv + Manrope raqamlar), format (bitta lavha yozuvini almashtiradi), tovush (yangi neonhum.wav), musiqa (calm F-minor 58 bpm, seed 5521)"
+  }
  }
 ]
