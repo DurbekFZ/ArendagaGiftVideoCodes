@@ -2301,3 +2301,43 @@ urg‘u — sariyog‘ sariq #ffd84d (yashilga analog, tayoqcha va bodomga mos; 
 Shrift: Anton (gift videolarida 28a dan beri) + Manrope 800. Matn harakati: yorliq yuqoriga suriladi (8 kadr). Musiqa: `calm`, 64 bpm, A-major
 (root 57), seed 8137, `bed_V20261204c`, ovoz 0,28. Tovush: bite.wav 5 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun:
 yashil + sariq, oq-qora bosma yorliq, halftone, Anton, "gift tepada / matn pastda kartada" tuzilmasini darhol takrorlamang.
+
+## 2026-12-05 — V20261205a "Neon"
+
+**Tahlil (2026-12-05 05:18 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+04c "Tarkibi" (Ice Cream #62286, ~15 soat) 120 ko‘rish / qamrov 99 / o‘tkazib yuborish 45,5% / o‘rtacha 5,2 s, like, saqlash, ulashish 0.
+Ushlab turish muzqaymoq oilasining odatiy oralig‘ida (38–50%); yangi tuzilma (gift tepada, matn yorliqda) ushlashni yomonlashtirmadi. 04a "Yillik
+halqalar" 117 / 50,5% / 4,1 s. 30-noyabrdan beri har gift posti 117–160 ko‘rishda, o‘tkazib yuborishdan qat’i nazar; obunachi 5 (o‘zgarmagan),
+izoh yo‘q. Qamrov video ichidagi o‘zgarishlarga bog‘liq emasligi tasdiqlanishda davom etmoqda — bugun ham mikro-sinov yo‘q, 29a haqida yangi
+nazariya yo‘q. Ushlab turuvchi oilalar hamon Ice Cream, Vice Cream, Whip Cupcake, Surge Board (38–50%). Namuna kichik, xulosalar zaif.
+
+**Gift tanlovi.** Eng uzoq ko‘rsatilmagan ikki nusxa — Surge Board #3194 (26a) va Vice Cream #405489 (26c). Surge Board #3194 ning foni
+Shamrock Green (kechagi 04c bilan bir xil) va modeli (Rune Nova) diagonal, tor taxta — 30 pozada ko‘rib, olinmadi. **Vice Cream #405489**: Circus
+modeli 3%, Marine Blue foni 1,5%, Police Hat belgisi 0,4%; kuniga 750 so‘m (katalogdan, available; chegirmalar 0/3/5/7%). Katalogda yangi oila yo‘q.
+**Gift sikli (60 fps Lottie, 180 kadr; 60 pozadan tekshirildi):** 152–179 va 0–12 butun, tomoshabinga qaragan; 18–30 qiyshayadi; 36–66 shira
+kosadan otilib chiqadi; 72–138 qayta o‘sadi; 140–150 qoshiq qaytadi. Videoda kadr qo‘lda boshqariladi (doim oshib boradi), ushlanadigan pozalar
+faqat 150–192 oralig‘ida. Muqovada 0-poza. 26c "Fokus" xuddi shu gift bilan sirk olami edi — bu safar sirk yo‘q.
+
+**G‘oya.** Neon — tungi shokolad-g‘isht devor, tepada bitta pushti neon lavha (ramka x 56–1024, y 236–814), pastda tokchada katta Vice Cream (quti
+1250, markaz 470,1175). Lavha yozuvini uch marta almashtiradi, har safar muzqaymoq o‘z animatsiyasida otilib chiqqanda (yangi neonhum.wav, past);
+har yozuvni erkak ovozi o‘qiydi. 0-kadr: "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga" (neon yozuv), "750 so‘m" (236 px); ovoz darhol boshlanadi,
+0,6 s da muzqaymoq otiladi. 4,6 s "VICE CREAM / Police Hat belgisi / 0,4%"; 8,8 s "IJARA MUDDATI / Profilingizda turadi / 3–30 kun";
+13,0 s "Kuniga / 750 so‘m", 14,3 s @ArendagaGiftBot (neon pill), 15,4 s "↑ Havola profilda". 19,5 s.
+Ovoz (Sardor, +6%, −3Hz): "Telegram NFT sovg‘a ijarasi. Kuniga yetti yuz ellik so‘m." / "Bu Vice Cream, noyob Police Hat belgisi bilan." /
+"U profilingizda uch kundan o‘ttiz kungacha turadi." / "Arendaga Gift botida oling. Havola profilda." Har gap o‘z bo‘limida tugaydi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,4 s; B (6 so‘z) 4,7–8,6 s (3,7 s); C (6 so‘z) 8,9–12,8 s (3,7 s); narx 13,1–19,5 s (6,3 s), bot 14,5 s dan
+(5 s), havola 15,7 s dan (3,8 s). Yozuv 4 kadrda to‘liq yonadi (miltillash yo‘q), faqat nur kuchayadi. Birinchi renderda "3–30 kun" va "Profilingizda
+turadi" ramkaga tegib turgan (220 → 196, 140 → 118 px), yakunda "↑ Havola profilda" ramka chizig‘i ustiga tushgan (ramka 578 px ga uzaytirildi).
+Gift hududidagi yorug‘lik kadrma-kadr tekshirildi — buzilgan Lottie kadri yo‘q.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ovoz haftalardan beri birinchi marta: o‘tkazib yuborish 38–50% da bo‘lsa ovoz ushlashni buzmagan;
+o‘rtacha tomosha 5 s dan oshsa, ovozli variant ehtimol foydali (bitta postdan xulosa chiqarmang). Ko‘rishlar 117–160 da qolishi kutiladi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: bitta neon lavha yozuvini almashtiradi, ovoz o‘qiydi (yangi). Tartib: matn tepada lavhada (markazda),
+gift pastda x = 470, tokcha ustida. Ko‘rinish: tungi shokolad-g‘isht devor (#2b1813 → #1d100c), neon ramka va devordagi pushti nur, tokcha,
+suzuvchi xira nuqtalar. Palitra: fon — giftning shokoladi (to‘qlashtirilgan); urg‘u — neon qulupnay pushti #ff4f9e / #ff2f86 (yadro #fff0f6);
+neytral — krem #fbe9d8; qo‘shimcha rang yo‘q. Shrift: Caveat 700 (gift videolarida 30c dan beri) neon yozuv + Manrope 800 raqamlar. Matn harakati:
+neon yonishi va o‘chishi. Musiqa: `calm`, 58 bpm, F-minor (root 53, birinchi marta), seed 5521, `bed_V20261205a`, ovoz 0,17. Tovush: neonhum.wav
+(yangi, `pipeline/audio.py`) 3 marta past. Ovoz: Sardor, +6%, −3Hz. Keyingi video uchun: neon, g‘isht devor, shokolad + pushti, Caveat va
+ovozni darhol takrorlamang (keyingi ovozli video — Madina).

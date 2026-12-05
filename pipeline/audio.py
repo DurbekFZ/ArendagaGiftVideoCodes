@@ -773,6 +773,17 @@ def send():
     save("send.wav", lowpass(track, 2600) * 0.8)
 
 
+def neonhum():
+    """A neon sign switching on: a soft, low electric hum that swells in and settles, no click, buzz or ring (about 0.6 s)."""
+    x = t(0.6)
+    swell = np.minimum(1, x / 0.08) ** 1.5 * np.exp(-np.maximum(0, x - 0.12) * 5.5)
+    phase = 2 * np.pi * 100 * x
+    hum = (np.sin(phase) + 0.3 * np.sin(2 * phase) + 0.08 * np.sin(3 * phase)) * swell * 0.45
+    noise = rng.standard_normal(len(x))
+    air = (lowpass(noise, 1200) - lowpass(noise, 300)) * swell * 0.06
+    save("neonhum.wav", lowpass(hum + air, 1100) * 0.8)
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -918,6 +929,8 @@ def ensure():
         globe()
     if not (OUT / "send.wav").exists():
         send()
+    if not (OUT / "neonhum.wav").exists():
+        neonhum()
 
 
 if __name__ == "__main__":
