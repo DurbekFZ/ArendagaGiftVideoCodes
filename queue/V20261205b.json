@@ -1,0 +1,23 @@
+{
+  "id": "V20261205b",
+  "slugs": [],
+  "caption": "Dushanbaga taqdimot kerakmi? Tayyor taqdimot buyurtma qiling 📊\n\nHar slaydda matn yozilgan bo‘ladi. Videoda — kimyo va astronomiya bo‘yicha namunalar.\n\nNarxlar botda: botga kiring, narxlarni ko‘ring va buyurtma bering. Telegramda @TaqdimotKerakBot ni qidiring.\n\n#taqdimot #prezentatsiya #slayd #talaba #oqituvchi #uzbekistan",
+  "hero_ms": 1500,
+  "music": {
+    "name": "bed_V20261205b",
+    "style": "calm",
+    "bpm": 63,
+    "root": 50,
+    "scale": "major",
+    "seconds": 20,
+    "seed": 7193
+  },
+  "concept": {
+    "product": "taqdimot",
+    "title": "Dushanbaga",
+    "hook": "Birinchi kadr \"Qiyinmi?\" dagidek minimal: tepada bitta katta haqiqiy slayd (atom/01), ostida juda katta uch so‘z \"Dushanbaga taqdimot kerakmi?\" (Space Grotesk 700, 132 px, \"Dushanbaga\" laym rangda) va bitta laym plashka \"Tayyor taqdimot / buyurtma qiling\"; 2,0 s da keyingi slayd orbita bo‘ylab oldinga suzib keladi",
+    "format": "Muddat-savol → javob: haqiqiy slaydlar atom orbitasi bo‘ylab birin-ketin oldinga aylanib keladi (atom 01–04, quyosh 02, 04); ikki blok — \"Har slaydda matn yozilgan\", \"Narxlar botda — buyurtma bering\"; oxirida laym kartada @TaqdimotKerakBot va \"Telegramda qidiring\"",
+    "why": "To‘qqiz taqdimot postidan faqat 202b \"Ertaga\" (vaqt bosimi) 72,4% o‘tkazib yuborishga tushdi; 204b \"Qiyinmi?\" (minimal kadr, muddat yo‘q) 84,7% — o‘z 76% belgisidan o‘tmadi. Bugun aynan bitta o‘zgaruvchi qayta sinaladi: minimal kadr saqlanadi, so‘zlar tomoshabinning muddatiga almashadi (shanba kuni — dushanba). Bashorat: ≤ 76% vaqt bosimini qo‘llaydi, ≥ 84% — \"Ertaga\" tasodif.",
+    "differs": "Ochilish so‘zlari (muddat, 'ertaga'siz), format (slaydlar orbita bo‘ylab aylanadi — avval tarqatish, dasta, chat, lupa, oqim), ko‘rinish (to‘q binafsha tun, atom orbitalari va elektronlar — avval yalpiz, lavanda, kobalt, vermilion va boshqalar), shrift (Space Grotesk 700 — 28b dan beri), urg‘u (laym), musiqa (calm D-major 63 bpm, seed 7193), dekalar (atom 02/04 birinchi marta, quyosh 02/04 birinchi marta)"
+  }
+}

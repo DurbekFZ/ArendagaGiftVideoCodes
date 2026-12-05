@@ -2341,3 +2341,42 @@ neytral — krem #fbe9d8; qo‘shimcha rang yo‘q. Shrift: Caveat 700 (gift vid
 neon yonishi va o‘chishi. Musiqa: `calm`, 58 bpm, F-minor (root 53, birinchi marta), seed 5521, `bed_V20261205a`, ovoz 0,17. Tovush: neonhum.wav
 (yangi, `pipeline/audio.py`) 3 marta past. Ovoz: Sardor, +6%, −3Hz. Keyingi video uchun: neon, g‘isht devor, shokolad + pushti, Caveat va
 ovozni darhol takrorlamang (keyingi ovozli video — Madina).
+
+## 2026-12-05 — V20261205b "Dushanbaga" (@TaqdimotKerakBot, o‘ninchi video)
+
+**Bashorat (video qurilishidan oldin yozildi).** Bugungi yagona o‘zgaruvchi — 0-kadrda tomoshabin his qiladigan muddat, "ertaga"dan boshqa
+so‘zda: "Dushanbaga taqdimot kerakmi?" (bugun shanba, post shu kuni chiqadi — gap rost). Kadr "Qiyinmi?" dagidek minimal: tepada bitta katta
+haqiqiy slayd, ostida uch juda katta so‘z, bitta taklif plashkasi "Tayyor taqdimot / buyurtma qiling", boshqa hech narsa yo‘q. Muddat faqat
+tomoshabinniki: xizmat muddati, tezligi, "ulguramiz" yo‘q. **O‘tish belgisi:** o‘tkazib yuborish ≤ 76% bo‘lsa — vaqt bosimi ishlaydi
+(202b "Ertaga" tasodif emas); ≥ 84% bo‘lsa — "Ertaga" tasodif bo‘lgan; 76–84% oralig‘i — noaniq, yana bitta takror kerak. Kutilgan natija:
+74–80%, o‘rtacha tomosha 2,6–3,4 s. Ko‘rishlar 100–115 da qolishi kutiladi (ochilish qamrovni o‘zgartirmagan).
+
+**Tahlil (dispetcher yangilagan o‘lchov, 2026-12-05 05:36 UTC; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** To‘qqiz post, hammasi
+101–115 ko‘rish, qamrov 72–92. 0-kadri slayd yoki xizmat bo‘lgan oltitasi: o‘tkazib yuborish 84,6–93,8%. 202b "Ertaga" (vaqt bosimi) 115 / 72,4% /
+3,4 s; 203b "Guruh chati" 108 / 81,6% / 2,6 s, 1 saqlash; 204b "Qiyinmi?" (minimal kadr, muddatsiz) 108 / qamrov 72 / 84,7% / 2,0 s, 1 saqlash —
+o‘z ≤ 76% belgisidan o‘tmadi. Izoh yo‘q, ulashish oxirgi oltitada yo‘q, obunachi 5 (o‘zgarmagan). Kechagi qoida bo‘yicha: minimal kadr o‘zi
+yordam bermadi, "Ertaga"dagi farq vaqt bosimidan bo‘lishi mumkin — lekin bu bitta postga tayanadi. Shuning uchun bugun faqat shu o‘zgaruvchi
+qayta sinaladi (bashorat yuqorida). Ko‘rishlar ushlab turishdan qat’i nazar 100–115 da; ochilish qamrovni o‘zgartirmagan. Navbat bo‘sh edi.
+
+**G‘oya.** Dushanbaga. To‘q binafsha tun (#120a2b → #1f1150 → #33197a), atom dekasining o‘z motivi: slayd ortida uchta orbita (laym, osmon-ko‘k,
+xira oq) va ularda sekin aylanuvchi elektronlar, pastki o‘ng burchakda ikkinchi xira orbita to‘plami, suzuvchi chang. 0-kadr: tepada atom/01
+(940 px, oq hoshiya, y 236–765), ostida "Dushanbaga / taqdimot / kerakmi?" (Space Grotesk 700, 132 px, "Dushanbaga" laym), laym plashkada
+"Tayyor taqdimot / buyurtma qiling" (Manrope 800, 54 px). Slaydlar orbita bo‘ylab almashadi: eskisi o‘ngga-orqaga kichrayib ketadi, yangisi
+chapdan-orqadan oldinga suzib keladi (20 kadr; qiyshaytirish yoki siqish yo‘q, faqat siljish va o‘lcham): 2,0 s atom/02, 5,0 s atom/03,
+7,5 s atom/04, 10,0 s quyosh/02, 12,6 s quyosh/04. 4,8 s "Har slaydda / matn yozilgan"; 9,2 s "Narxlar botda — / buyurtma bering" (102 px,
+ikkinchi qator laym). 12,9 s laym kartada "@TaqdimotKerakBot" (70 px), 13,7 s "Telegramda / qidiring" (116 px, "qidiring" laym). 19,2 s,
+ovozsiz. "haqiqiy" yo‘q (atom va quyosh dekalari); narx, xizmat muddati, tezlik, kafolat, "bepul", "Mavzuni botga yozing", "ertaga" yo‘q.
+Dushanba — faqat tomoshabinning muddati; ish o‘sha kungacha tayyor bo‘ladi degan gap yo‘q. Birinchi renderda: muqovada "Dushanbaga" 140 px
+bilan x ≈ 885 gacha chiqqan (132 px qilindi), vertikal orbita va elektroni matn ustunidan o‘tgan (orbita qisqartirildi), o‘rta bloklar kichik
+ko‘ringan (92 → 102 px), pastki yarim bo‘sh edi (xira ikkinchi orbita qo‘shildi).
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,4 s; A (4 so‘z) ~5,0–8,7 s (3,7 s); B (4 so‘z) ~9,4–12,5 s (3,1 s); bot ~13,0–19,2 s, "Telegramda qidiring"
+~14,0–19,2 s (5,2 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~860, y 850–~1440.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: muddat-savol → slaydlar orbita bo‘ylab aylanib keladi (yangi). Ko‘rinish: to‘q binafsha tun, atom
+orbitalari, elektronlar, chang. Palitra: fon — to‘q binafsha (atom dekasining o‘zi); urg‘u — laym #c8f24c (deka elektroni); neytral — lavanda-oq
+#f6f2ff va binafsha siyoh #160b38; qo‘shimcha — osmon-ko‘k #62d2f7 faqat orbita va elektronda. Shrift: Space Grotesk 700 (taqdimotda 28b dan beri)
++ Manrope 800. Matn harakati: bloklar chapdan suriladi. Musiqa: `calm`, 63 bpm, D-major (root 50), seed 7193, `bed_V20261205b`, ovoz 0,28.
+Tovush: lift.wav 5 marta juda past (slayd almashganda), silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: atom 01/02/03/04, quyosh 02/04.
+Keyingi taqdimot videosi uchun: binafsha + laym, orbita, Space Grotesk ni takrorlamang. Natija ≤ 76% bo‘lsa, keyingi videolar 0-kadrida
+tomoshabin muddati saqlansin va boshqa o‘zgaruvchi (masalan, slayd turi) sinalsin.
