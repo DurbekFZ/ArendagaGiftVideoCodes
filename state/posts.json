@@ -705,7 +705,7 @@
    "why": "Past o‘tkazib yuborishli postlarning (118f, 117c, 119a) birinchi 1,5 soniyasi iliq, to‘yingan, butun kadrni to‘ldirgan fonda katta, kadrni to‘ldiradigan asosiy obraz va darhol boshlangan voqeaga ega; yuqori o‘tkazib yuborishli 120a va 121a da gift kichikroq va kadrning katta qismi bo‘sh (oq qor, qorong‘i halqalar). Bu kuchsiz dalil (har biri bitta post), lekin shu yo‘nalishda: katta gift, iliq to‘la kadr, 0-kadrda shamlar yonmoqda. Yangi yil yaqin — tilak qilish hammaga tanish odat.",
    "differs": "Format (tilak / puflash — yangi), ko‘rinish (terrakota g‘isht devor, ravoq-tokcha, 8 qirrali yulduz — yangi), palitra (terrakota + firuza + krem, oltin faqat alangada; 121a ning indigo-oltinidan va 120b ning ko‘k-limonidan farqli), shrift (Fredoka 700 — 16f dan beri birinchi marta), gift (Chill Flame — 17a dan beri birinchi marta, so‘nggi uchtadan boshqa oila), musiqa (calm, E♭-major, 68 bpm, seed 163), effektlar (yangi blow.wav va kindle.wav)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261122-1036-V20261122a",
@@ -741,7 +741,7 @@
    "why": "Birinchi soniyalarni yonma-yon render qilib solishtirish: mahsulotsiz ochilishlar (116b makro, 116c faqat matn) eng yomon; lekin 121b va 118f deyarli bir xil tuzilishda (kicker pill + ikki qatorli sarlavha + markazda gift + narx stikeri) bo‘lsa ham 85% va 28% — demak kadr tuzilishi tushuntirmaydi, va oxirgi oltita post shu bir xil qolipda edi. Bu video qolipni buzadi (pill va stiker yo‘q), giftni 118f dagidan ham katta qiladi va birinchi soniyada katta maydonli o‘zgarish beradi (119a va 117c da 1 s kadri 0-kadrdan aniq farq qiladi, yomonlarida deyarli farq yo‘q).",
    "differs": "Format (hikoyasiz plakat — yangi), ko‘rinish (tekis elektr-binafsha, oq bo‘yoq dog‘lari — yangi), palitra (binafsha + kislotali laym + oq; avvalgi terrakota, indigo-oltin, ko‘k-limondan farqli), shrift (Rubik 800 sarlavha sifatida — birinchi marta), gift (Surge Board Graffiti — birinchi marta), musiqa (calm, D-major, 80 bpm, seed 181), effekt (yangi splat.wav), joylashuv (kicker pill va narx stikeri yo‘q)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261122-1936-V20261122b",
@@ -777,7 +777,7 @@
    "why": "22a (Graffiti) reklama qolipini tashladi va o‘tkazib yuborish 72–84% dan 57,6% ga tushdi (bitta nuqta, 139 ko‘rish). Bu video qolipdan yanada uzoqlashadi: sarlavha bandi ham yo‘q, matn bitta jismoniy narsada — yorliqda; 0,5 s ichida giftning o‘zida katta voqea (probka, ko‘pik), narx 0-kadrda eng yirik yozuv.",
    "differs": "Format (o‘giriladigan narx yorlig‘i — yangi), ko‘rinish (shampan-oltin xona, disko aks-nurlari, pufakchalar, krem qog‘oz yorliq ipda), palitra (oltin + zumrad + krem; avvalgi binafsha-laym, terrakota-firuza, indigo-oltindan farqli), shrift (Playfair Display 900 / 900 kursiv — 16-noyabrdan beri birinchi marta), joylashuv (matn yuqori bandda emas, giftga osilgan yorliqda), gift (Pool Float — 17b dan beri birinchi marta), musiqa (calm, F-major, 72 bpm, seed 197), yangi tovush cardflip.wav"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261123-1039-V20261123a",
@@ -813,7 +813,7 @@
    "why": "Qolipsiz ochilishlar (22a 58%, 22b 47%) o‘tkazib yuborishni pasaytirdi — narx 0-kadrda eng yirik yozuv va 0,5 s ichida giftning o‘zida katta voqea saqlanadi. Jack-in-the-Box animatsiyasining o‘zi syurpriz (qopqoq otilib ochiladi), shuning uchun voqea giftning o‘zida. Har 5 soniyada qayta ochilish — oxirigacha qolish uchun sabab. Like/saqlash/ulashish hamon 0 — captionda ulashish va izoh so‘rovi sinovdan o‘tkaziladi.",
    "differs": "Format (gapiradigan quti, nutq pufaklari — yangi), ko‘rinish (pop-art komiks: firuza rastr nuqtalar, sariq portlash, tezlik chiziqlari, qalin siyoh ramka — yangi), palitra (CMY bosma ranglari: firuza + magenta + sariq; oldingi oltin-zumrad, binafsha-laym, terrakota-firuzadan farqli), shrift (Bangers — yangi qo‘shildi), gift (Jack-in-the-Box — 16c dan beri birinchi marta, u yerda gift ko‘rsatilmagan edi), musiqa (calm, C-major, 70 bpm, seed 211), yangi tovush springbox.wav"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261123-1958-V20261123b",
@@ -854,7 +854,7 @@
    "why": "Statistika (100–220 ko‘rish, o‘tkazib yuborish 47–84%) kreativ sabablarni ajratib bermaydi, shuning uchun doimiy qoidalar qo‘llandi: 0-kadrda mahsulot va narx aniq, katta gift, 0,3 s da giftga nimadir bo‘ladi, o‘qish uchun qulay temp. Mif/fakt formati ijara haqidagi ikki asosiy shubhaga to‘g‘ridan-to‘g‘ri javob beradi.",
    "differs": "Format (mif va fakt muhrlari — yangi), ko‘rinish (to‘q o‘rmon-yashil sahna, prozhektor, kristall parchalar, rezina muhrlar — yangi), palitra (yashil + marjon-qizil + krem; oldingi firuza-magenta, oltin-zumrad, binafsha-laymdan farqli), shrift (Big Shoulders Stencil — 18e dan beri, Bricolage Grotesque — 17b dan beri), gift (Liberty Figure — birinchi marta), musiqa (calm, B♭-major, 76 bpm, seed 229), yangi tovush inkstamp.wav"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261124-1048-V20261124a",
@@ -890,7 +890,7 @@
    "why": "23b ga birinchi izoh keldi: tomoshabin giftni nega ijaraga olishini tushunmagan. Statistika (100–260 ko‘rish, o‘tkazib yuborish 46–84%) kreativ sababni ajratmaydi, shuning uchun video shu savolga oddiy so‘zlarda javob beradi va doimiy qoidalarni saqlaydi: 0-kadrda mahsulot va narx, katta gift, giftga darhol nimadir bo‘ladi, qulay o‘qish tezligi.",
    "differs": "Format (izohga javob + profil kartasi namoyishi — yangi), ko‘rinish (och krem qog‘oz, nuqtali to‘r, navy kontur va qattiq soyali tekis kartalar — oxirgi haftaning to‘q sahnalaridan farqli), palitra (krem + navy + safir + o‘rik), shrift (Unbounded 900/700 + Manrope), gift (Jingle Bells — 16e dan beri birinchi marta), musiqa (calm, E-major, 66 bpm, seed 241), yangi tovush feltdrop.wav"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261124-1936-V20261124b",
@@ -926,7 +926,7 @@
    "why": "Qamrov 886 dan ~200, ~140 va 46 gacha tushdi (sababi noma’lum). Shuning uchun hech qachon inkor etilmagan narsaga qaytildi: gift — yulduz, katta va harakatda, o‘z ranglaridan boy palitra, 0-kadrda mahsulot va narx, kam so‘z, qulay sur’at. Tushuntirish formati va qog‘oz ko‘rinishi yo‘q.",
    "differs": "Format (gift sikli bilan boshqariladigan montaj, shira pardasi o‘tishlari — yangi), ko‘rinish (to‘q binafsha neon, lava-lampa dog‘lari, pufakchalar — 24a krem qog‘ozidan butunlay farqli), palitra (binafsha + pushti + firuza), shrift (Paytone One — so‘nggi beshtada yo‘q), musiqa (calm, C#-minor, 70 bpm, seed 263), yangi syrup.wav tovushi, gift (Hex Pot — so‘nggi oltitada yo‘q)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261125-1035-V20261125a",
@@ -967,7 +967,7 @@
    "why": "Qamrov post sayin pasaymoqda (886 → ~200 → ~140 → ~100), sababi noma’lum va hech bir dizayn o‘zgarishi uni qimirlatmadi. Shuning uchun doim amal qilgan qoidalar: gift — yulduz, katta va harakatda, palitra uning o‘z ranglaridan (Navy Blue fon → chizma ko‘ki, mash’al qahrabosi urg‘u), 0-kadrda mahsulot va narx, kam so‘z, qulay sur’at. Hech qachon ko‘rsatilmagan gift (#45183).",
    "differs": "Format (texnik chizma, yetakchi chiziqli yorliqlar — yangi), ko‘rinish (ko‘k chizma varag‘i — yangi), palitra (chizma ko‘ki + qahrabo + akvamarin), shrift (Chakra Petch + Space Mono — so‘nggi o‘ntada yo‘q), musiqa (calm, G-major, 74 bpm, seed 307), yangi draft.wav tovushi, gift (Liberty Figure #45183 — birinchi marta)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261125-1933-V20261125b",
@@ -1003,7 +1003,7 @@
    "why": "Qamrov har postda ~100–125 atrofida barqaror, like, saqlash va ulashish deyarli 0, obunachi 2; bitta post raqamlari shovqin. Shuning uchun doim amal qilgan qoidalar: gift — yulduz, katta va harakatda, palitra uning o‘z ranglaridan (Pacific Green fon → to‘q firuza, kosaning oltini urg‘u, olov qizili faqat uchqunlarda), 0-kadrda mahsulot va narx, kam so‘z, qulay sur’at. Hech qachon ko‘rsatilmagan gift (#55224).",
    "differs": "Ko‘rinish (suzani mato, gullaydigan medalyon, kashta hoshiyalar — yangi), palitra (to‘q firuza + oltin + fil suyagi, olov qizili uchqunlarda), shrift (Bodoni Moda 900 / kursiv — 18d dan beri birinchi marta — + Manrope), harakat (oltin chok tikilishi, medalyon gullashi), musiqa (calm, A-minor, 64 bpm, seed 331), yangi silk.wav tovushi, gift (Chill Flame #55224 — birinchi marta)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261126-1036-V20261126a",
@@ -1039,7 +1039,7 @@
    "why": "Qamrov post boshiga ~100–140, like, saqlash, ulashish deyarli 0, obunachi 2; bitta post raqamlari shovqin. Eng yaxshi so‘nggi post (25a) 0-kadri yorqin, yuqori kontrastli edi; eng yomoni (25b) to‘q, naqshli fonda oltin gift — farq bor, lekin isbot emas. Shu sababli: yorug‘ fon, gift yagona yulduz, toza kontrast, 0-kadrda mahsulot va narx, kam so‘z, qulay sur’at. Katalogdagi yagona hech qachon ko‘rsatilmagan gift (#3194).",
    "differs": "Ko‘rinish (och shalfey studiya, perspektiv pol to‘ri, magnit taglik, maydon halqalari — yangi; so‘nggi 4 ta to‘q fonli edi), palitra (shalfey + binafsha + o‘rmon siyohi, firuza faqat halqalarda), shrift (Lilita One — 18f dan beri birinchi marta — + Manrope), harakat (taxta pog‘onama-pog‘ona ko‘tariladi, sakrash yo‘q), musiqa (calm, D♭-major, 62 bpm, seed 359), yangi hover.wav tovushi, gift (Surge Board #3194 — birinchi marta)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261126-1357-V20261126b",
@@ -1074,7 +1074,7 @@
    "why": "Taqdimot uchun birinchi video — solishtiradigan post yo‘q. Gift postlaridan faqat inkor etilmagan umumiy saboqlar: 0-kadrda mahsulot va taklif oddiy so‘zlarda, mahsulotning o‘zi (slayd) katta, darhol harakat, kam so‘z, qulay o‘qish sur’ati. Uch qadam — xizmat qanday ishlashini faqat ma’lum faktlar bilan aytadi.",
    "differs": "Birinchi taqdimot videosi. Gift videolaridan: mahsulot (slaydlar), yorug‘ sovuq qog‘oz/yalpiz fon (deka rangiga qarab o‘zgaradi), qo‘llanma formati raqamli qadamlar bilan, Rubik 800 + Manrope, calm E-major 68 bpm seed 412, pageturn/cardflip tovushlari"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261126-1938-V20261126c",
@@ -1110,7 +1110,7 @@
    "why": "Qamrov post boshiga ~80–145, like, saqlash, ulashish deyarli 0, obunachi 2 dan 3 ga. Bitta post raqamlari shovqin, sabab chiqarilmadi. Doimiy qoidalar: gift — yulduz, katta va harakatda (1,2 s da u bilan nimadir sodir bo‘ladi — qolish sababi), palitra o‘z ranglaridan, 0-kadrda mahsulot va narx, kam so‘z, qulay sur’at. Vice Cream #405489 faqat 16-noyabrda uch giftli viktorinada bir lahza ko‘ringan, hech qachon bosh qahramon bo‘lmagan; Holiday Drink (Crystal Shot modeli) ichimlikka ishora qilgani uchun olinmadi.",
    "differs": "Ko‘rinish (sirk chodiri: yelpig‘ich dengiz-ko‘k chiziqlar, prožektor konusi, bayroqchalar, qizil-krem chiziqli baraban, tushayotgan sepkilar, tutun bulutlari — yangi), format (fokus: yo‘qolish va qaytish — yangi), palitra (dengiz-ko‘k + qulupnay pushti + krem, qizil faqat baraban, pill, bayroqcha), shrift (Fredoka 700 — 21b dan beri birinchi marta — + Manrope), musiqa (calm, F-major, 72 bpm, seed 433), yangi poof.wav tovushi, gift (Vice Cream #405489 — birinchi marta bosh qahramon)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261127-1032-V20261127a",
@@ -1146,7 +1146,7 @@
    "why": "Gift postlari 105–145 ko‘rish oralig‘ida, like 0–3, saqlash va ulashish 0, obunachi 3. Bitta postning o‘tkazib yuborish foizi shovqin, sabab-hikoya chiqarilmadi. Doimiy qoidalar: gift — yulduz, katta va harakatda (1 soniya ichida qadoq ochiladi va tishlam olinadi — qolish sababi), palitra o‘z ranglaridan, 0-kadrda mahsulot va narx, kam so‘z, qulay sur’at. Ice Cream #62286 faqat 20-noyabrda ikki giftli ovoz berishda ko‘ringan, hech qachon yolg‘iz bosh qahramon bo‘lmagan; Holiday Drink ichimlikka ishora qilgani uchun olinmadi.",
    "differs": "Ko‘rinish (vanil-krem qadoq: sirpanuvchi pista chiziqlar, tepada oqib turgan shokolad, pastda qadoqning tishli choki, aylanuvchi tishli pista muhr, bodom bo‘laklari — yangi), format (qadoq ochilishi va yorliq-stikerlar — yangi), palitra (vanil + pista-yashil + kakao — oldingi beshtadan farqli), shrift (Bungee — 19a dan beri birinchi marta — + Manrope), musiqa (calm, D-major, 66 bpm, seed 457), tovush (foil.wav va bite.wav bir martadan, poof/hover/silk yo‘q), gift (Ice Cream #62286 — birinchi marta yolg‘iz)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261127-1227-V20261127b",
@@ -1181,7 +1181,7 @@
    "why": "Birinchi taqdimot videosi (126b) 89,9% o‘tkazib yuborishga, lekin 6,9 s o‘rtacha tomoshaga ega: qolganlar uzoq ko‘radi, yo‘qotish ochilishda. Shuning uchun 0-kadr tezroq o‘qiladigan qilindi: to‘yingan fon, tik va keng slayd, katta oq sarlavha, birinchi soniyada harakat (ag‘darilish). Bitta post — xulosa emas.",
    "differs": "126b dan: to‘q to‘yingan firuza-yashil fon (och qog‘oz o‘rniga), qadamlar ro‘yxati yo‘q — varaqlash/ag‘darish formati, pvid dekasi bosh qahramon, Bricolage Grotesque (Rubik emas), aylanuvchi to‘rt yoyli sikl bezagi, calm B♭-major 76 bpm seed 509, tovush: bitta pageturn va bitta swipe"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261127-1930-V20261127c",
@@ -1217,7 +1217,7 @@
    "why": "Gift postlari 106–145 ko‘rish oralig‘ida, like 0–3, saqlash va ulashish 0, obunachi 3. 27a \"Qadoq\" 8,5 soatda 130 / 41,9% / 5,2 s, 26c \"Fokus\" 110 / 63,7% / 3,5 s; bitta postning o‘tkazib yuborish foizi shovqin, sabab-hikoya chiqarilmadi. Doimiy qoidalar: gift — yulduz, katta va harakatda (qopqoq 1 soniyada ochiladi, 1,5 s da gift parchalanadi — qolish sababi), palitra o‘z ranglaridan, 0-kadrda mahsulot va narx, kam so‘z, qulay sur’at. Katalogda hech qachon ko‘rsatilmagan gift faqat Holiday Drink (ichimlik — olinmadi); Whip Cupcake #40503 faqat bir marta, 18-noyabrda ko‘rsatilgan.",
    "differs": "Ko‘rinish (shiferrang-ko‘k qandolatxona vitrinasi: keng sekin chiziqli devor, iliq nur, peshtaxta qirrasi, qog‘oz to‘rli taglik, shisha qopqoq, shakar sepkilar — yangi), format (vitrina ochilishi + giftning parchalanib qayta yig‘ilishi ikki marta — yangi), palitra (shiferrang-ko‘k + o‘rik + krem — oldingi beshtadan farqli), shrift (Fraunces 900 — 21a dan beri birinchi marta — + Manrope), matn harakati (pastdan ko‘tariladi, chapdan emas), musiqa (calm, A♭-major, 68 bpm, seed 541), tovush (yangi lift.wav — qopqoq ko‘tarilishi; poof.wav juda past, bir marta), gift (Whip Cupcake — 18e bunkeridan butunlay boshqa dunyo)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261128-1031-V20261128a",
@@ -1253,7 +1253,7 @@
    "why": "27a \"Qadoq\" 131 / 41,5% / 5,2 s va 27c \"Vitrina\" 123 / 44% / 5,0 s — 18-noyabrdan beri eng yaxshi juftlik; ikkalasida ham birinchi soniyada giftni yopib turgan narsa olib tashlanadi (qadoq yirtiladi, shisha qopqoq ko‘tariladi). Zaif postlar 25b \"Suzani\" 90,8% va 26c \"Fokus\" 63,7% da bunday ochilish yo‘q edi va fon to‘q edi. Bu ikki postga asoslangan taxmin, qoida emas; shuning uchun ochilishdagi harakat sinab ko‘riladi, lekin tartib va ko‘rinish butunlay boshqa. Vice Cream #48461 hech qachon yolg‘iz ko‘rsatilmagan.",
    "differs": "Tartib (gift tepada markazda, matn pastki ustunda — so‘nggi videolarda matn tepada edi), ko‘rinish (qarag‘ay-yashil + muz: muz bloki, yoriqlar, uchuvchi muz parchalari, qirov naqshlari, qor — yangi), palitra (qarag‘ay-yashil + muz-firuza + qirov-oq, analog), shrift (Anton — 20b dan beri birinchi marta — + Manrope), matn harakati (xiradan tiniqlashib muzlaydi), tovush (yangi icecrack.wav, calm F♯-major 70 bpm)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261128-1229-V20261128b",
@@ -1288,7 +1288,7 @@
    "why": "Ikkala oldingi taqdimot videosi 90,2% (126b, 6,7 s) va 92,9% (127b, 2,0 s) o‘tkazib yuborildi; ikkalasi ham 0-kadrda hujjatni (slaydni) birinchi o‘ringa qo‘ygan edi. Ikki post — sabab noma’lum; taxmin: sahifa auditoriyasi slaydni ko‘rib \"bu men uchun emas\" deydi. Shuning uchun 0-kadr odamga tanish vaziyat haqida juda katta qisqa savol bilan gapiradi, taklif ham shu yerda, slaydlar esa darhol javob bo‘lib keladi; uchta juda boshqa rangdagi deka ketma-ket kelishi kontrastli harakat beradi. Egasi bugun uchta yangi qisqa dekani ko‘rsatishni so‘ragan.",
    "differs": "Format (qadamlar ham, varaqlash ham emas: har deka uchun butun kadr rangi almashadi), ochilish (slayd emas, katta savol; slaydlar pastda kichik yelpig‘ich), ko‘rinish (to‘q siyoh + uch rang nuri, keyin koinot / suv / krem olamlari — oldingi och qog‘oz va firuza fonlardan farqli), shrift (Space Grotesk — 19b dan beri birinchi marta), tovush (calm C-major 64 bpm, birinchi marta root 48; faqat ikki yumshoq swipe), dekalar (quyosh, suv, marketing — birinchi marta)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261128-1930-V20261128c",
@@ -1324,7 +1324,7 @@
    "why": "So‘nggi uch gift posti (27a \"Qadoq\" 41,5% / 5,2 s, 27c \"Vitrina\" 44% / 5,0 s, 28a \"Muz\" 42,9% / 6,1 s) eng barqaror seriya: uchalasida 0-kadrda mahsulot va narx yirik, gift ulkan va yagona yorqin obyekt, birinchi soniyada gift bilan jismoniy voqea sodir bo‘ladi, keyin uchta tinch blok. Uchchalasi ham shirinlik gifti — sabab gift oilasida bo‘lishi ham mumkin (ishonch past). Shu sababli birinchi soniyadagi voqea saqlandi (bu safar qopqoq emas, giftning o‘z tishlami), qolgani o‘zgartirildi. Ulashish/saqlash hamon 0: tomosha yaxshi, harakat yo‘q — captionda oddiy savol (qaysi shar?) izoh uchun sinov. Ice Cream #192500 hech qachon yolg‘iz ko‘rsatilmagan.",
    "differs": "Format (har blok tishlam bilan keladi, gift tiklanadi — yangi), tartib (matn tepada markazda x = 470 bo‘yicha tekislangan, avvalgilar chapga tekis edi), ko‘rinish (och lilac + aylanuvchi qaymoq-spiral + uch rangli yumshoq dog‘lar + shar o‘lchagich — yangi), palitra (lilac + malina + shokolad siyoh), shrift (Lilita One — 18f dan beri birinchi marta), matn harakati (\"qaymoq tomchisi\" — yuqoridan cho‘zilib tushib tebranadi), tovush (yangi nibble.wav, calm D♭-major 74 bpm)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261129-1031-V20261129a",
@@ -1360,7 +1360,7 @@
    "why": "So‘nggi to‘rt gift posti (Qadoq 42%, Vitrina 44%, Muz 42,9%, Uch shar 37,4%) barqaror ushladi: 0-kadrda mahsulot va narx yirik, gift ulkan va yagona yorqin obyekt, birinchi soniyada gift bilan jismoniy voqea, keyin uchta tinch blok, ovozsiz. To‘rttasi ham shirinlik — bu safar shirinlik bo‘lmagan gift (Surge Board) bilan shu tuzilma sinaladi: oila ta’sirini ajratish uchun. Qamrov va harakat (izoh, ulashish) hamon nol — captionda izoh o‘rniga do‘stga yuborish so‘raladi.",
    "differs": "Gift (shirinlik emas, Surge Board — 18d dan beri birinchi marta), ko‘rinish (yorug‘ retro sörf posteri: shaftoli osmon, chiziqli quyosh, qatlamli ko‘k dengiz, bulut, chaykalar — yangi), palitra (shaftoli + kobalt + navy, komplementar), shrift (Paytone One — 24b dan beri birinchi marta), matn harakati (o‘ngdan qiyshiq sirpanib kirish, chapga chiqish — yangi), tovush (yangi surf.wav, calm A-major 62 bpm), caption harakati (do‘stga yuborish)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261129-1228-V20261129b",
@@ -1395,7 +1395,7 @@
    "why": "Uchta taqdimot posti 88–93% o‘tkazib yuborilgan, lekin 128b (katta savol bilan ochilgan) birinchi 2 ta ulashishni oldi. Shuning uchun katta savol + darhol ko‘rinadigan slaydlar saqlandi, savol esa talabaga yanada aniq bo‘ldi (fan nomi), va ulashishga sabab berildi: oxirida \"Kursdoshingizga yuboring\". Uch post — xulosa emas, faqat yo‘nalish.",
    "differs": "Ko‘rinish (xantal-sariq daftar chiziqlari + to‘q ko‘k siyoh — oldingi och muz-ko‘k, firuza va siyoh fonlardan farqli), format (tanlov ramkasi + papka yorliqlari + karta tarqatish), shrift (Fraunces serif — taqdimot videolarida birinchi marta), dekalar (jahon, pvid, gemini, islom — gemini birinchi marta), musiqa (calm G-major 72 bpm, root 55 birinchi marta), tovush (feltdrop va silk, swipe/pageturn emas), CTA ga ulashish satri qo‘shildi"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261129-1934-V20261129c",
@@ -1431,7 +1431,7 @@
    "why": "So‘nggi besh gift posti 37–44% o‘tkazib yuborish bilan barqaror: 0-kadrda mahsulot va narx yirik, gift ulkan va yagona yorqin obyekt, birinchi soniyada gift bilan jismoniy voqea, uchta tinch blok, ovozsiz. To‘lqin (shirinlik emas) ham 37,7% ushladi va 454 ko‘rish oldi — tuzilma gift oilasiga bog‘liq emasga o‘xshaydi; bitta breakout esa tarqatish omadi bo‘lishi mumkin. Tuzilma saqlanadi, gift, olam, palitra, shrift, harakat va musiqa almashtiriladi. Yangi tomoshabinlar uchun caption bot nima ekanini va havola qayerdaligini aniq aytadi.",
    "differs": "Gift (Moon Pendant — 21a dan beri birinchi marta, zargarlik), ko‘rinish (fil suyagi almanax varag‘i, safir oy siferblati, 12 oy fazasi halqasi — yangi), palitra (fil suyagi + safir + navy, oltin faqat yaltirashda), shrift (Bodoni Moda 900), matn harakati (kalendar varag‘idek ag‘darilish — yangi), voqea (tanga kabi aylanish — yangi), tovush (yangi twirl.wav, calm C-minor 66 bpm)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261130-1033-V20261130a",
@@ -1467,7 +1467,7 @@
    "why": "29a \"To‘lqin\" (1 204 ko‘rish, 39,6%) va 29c \"Oy kalendari\" (112, 61,3%) solishtirildi: ikkalasida bir xil matn va tartib, lekin To‘lqinda giftning o‘z harakati birinchi 3 soniya davomida to‘xtamaydi (to‘lqin, sakrayotgan baliq), gift fondan rang bilan keskin ajralgan va bezak kam; Oy kalendarida 0,8 s lik bitta aylanishdan keyin gift qotib qoladi, safir kulon safir siferblat ustida yo‘qoladi, fon och va mayda bezakli. Bugungi video To‘lqin va 37–44% lik to‘rt postning umumiy jihatlarini oladi: 0-kadrda yirik mahsulot + narx, ulkan gift, birinchi soniyalarda giftning o‘zida to‘xtovsiz harakat, kontrast palitra, uchta tinch blok, ovozsiz",
    "differs": "Gift oilasi (qo‘ng‘iroq; taxta ham, kulon ham emas, 24a dan beri birinchi marta), olam (olxo‘ri qishki kecha, qor, gingerbread naqsh), matn harakati (ipga osilgan mayatnik), effekt (ko‘rinadigan tovush halqalari), shrift (Rubik 900), musiqa (E♭-major 76 bpm), yangi sway.wav tovushi"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261130-1230-V20261130b",
@@ -1502,7 +1502,7 @@
    "why": "To‘rt taqdimot posti 85–93% o‘tkazib yuborilgan; ularning ochilish kadrlari (0, 15, 30, 60, 90) tekshirildi — to‘rttasi ham deyarli qotib turgan kartalar (126b och fonda butunlay qotgan, 127b bitta ag‘darilishdan keyin qotgan, 128b to‘q siyoh fonda kichik yelpig‘ich, 129b qotgan to‘r, faqat ramka sakraydi). Gift videolaridagi gipoteza sinaladi: birinchi 3 soniyada qahramon (slaydlar) to‘xtovsiz katta harakatda va to‘yingan fondan keskin ajralgan, matn esa katta va qimirlamaydi. Savol + oddiy taklif saqlandi (oxirgi ikki savolli ochilish o‘tkazib yuborishni biroz kamaytirdi va ulashish oldi).",
    "differs": "Ochilish harakati (to‘xtovsiz slayd lentalari — avval qotgan kartalar), ko‘rinish (to‘yingan vermilion + limon + krem + siyoh — avval och muz-ko‘k, firuza, siyoh, xantal), shrift (Anton — taqdimot videolarida birinchi marta), format (oqim va o‘ngdan tutib olinadigan slaydlar), ulashish so‘zi (\"Guruhdoshingizga ulashing\"), musiqa (calm D-major 80 bpm, root 50 birinchi marta), tovush (draft va lift, swipe/feltdrop emas)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261130-1935-V20261130c",
@@ -1538,7 +1538,7 @@
    "why": "Yaxshi beshlikning to‘rttasi shirinlik (Qadoq, Vitrina, Muz, Uch shar) va beshinchisi o‘yinchoqsimon taxta; Oy kalendari (kulon) va Qo‘ng‘iroq (qo‘ng‘iroqlar) 57–61%. Fon yorug‘ligi (krem, lilac, shaftoli va to‘q shifer, to‘q yashil) farq qilmaydi; umumiy narsa — shirinlik/o‘yinchoq gift va har blokda giftning o‘z animatsiyasidagi voqea (tishlash, yorilish). Shuning uchun yana oziq gift, har blokda yorilish, tuzilma o‘sha (0-kadrda taklif va narx, 3 blok, ovozsiz); olam, palitra, shrift va harakat yangi.",
    "differs": "Ko‘rinish (qulupnay-qizil emal muzlatgich eshigi, krem tutqich, qirov chok, magnitlar — yangi), palitra (qulupnay + asal + krem/rezavor siyoh; ko‘k faqat giftda), shrift (Bricolage Grotesque 800 gift videolarida 23b dan beri, Caveat 17c dan beri), matn harakati (magnitli karta urib yopishtiriladi va yulib olinadi — yangi), tovush (yangi magnet.wav, calm C-major 64 bpm), gift (Vice Cream #405492, 19a dan beri birinchi marta)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261201-1034-V20261201a",
@@ -1574,7 +1574,7 @@
    "why": "27-noyabrdan beri gift postlari: shirinlik/o‘yinchoq giftlar (Ice Cream, Vice Cream, Whip Cupcake, Surge Board) 37–45% o‘tkazib yuborish, Moon Pendant, Jingle Bells 57–61%. Gift va dizayn chalkash, namunalar oz, lekin ajralish izchil. Shuning uchun oziq oilasidan hali hech qachon ko‘rsatilmagan gift (Holiday Drink — kakao krujkasi), tuzilma o‘sha (0-kadrda taklif va narx, 3 blok, ovozsiz); olam, palitra, shrift va harakat yangi.",
    "differs": "Gift (Holiday Drink — birinchi marta), ko‘rinish (to‘q kakao kafe, karamel nur, latte-art spiral, gilos-krem katak dasturxon, likopcha — yangi), palitra (kakao + karamel + krem, gilos faqat pill va dasturxonda), shrift (Alfa Slab One — birinchi marta), matn harakati (bug‘dek ko‘tarilish — yangi), tovush (yangi steam.wav, calm B♭-major 74 bpm)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261201-1237-V20261201b",
@@ -1609,7 +1609,7 @@
    "why": "Besh taqdimot posti besh xil ochilish bilan 84,5–93,1% o‘tkazib yuborilgan, gift videolari shu sahifada 37–60%: ochilish dizayni hal qiluvchi emas ko‘rinadi, ehtimoliy sabab — auditoriya (sahifa gift qiziqishi bo‘yicha ko‘rsatiladi). Shuning uchun yangi hiyla emas: qoidaga ko‘ra toza, chiroyli, halol video — 0-kadrda taklif va slayd, slaydlar katta, kam so‘z, qulay sur’at, oxirida ulashish taklifi (beshdan uchtasi ulashilgan).",
    "differs": "Format (lupa bilan yaqindan ko‘rish — avval qadamlar, ag‘darish, rang olamlari, tanlov ramkasi, lentalar), ko‘rinish (to‘q o‘rmon-yashil + laym, nuqta maydoni, orbita chiziqlari — avval muz-ko‘k, firuza, siyoh, xantal, vermilion), shrift (Paytone One — birinchi marta), dekalar (healthy, atom, biznes — birinchi marta), ingliz tilidagi deka, ulashish so‘zi (\"Do‘stingizga yuboring\"), musiqa (calm F-major 70 bpm, root 53 birinchi marta), tovush (hover va magnet)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261201-1933-V20261201c",
@@ -1645,7 +1645,7 @@
    "why": "Gift postlarida shirinlik/o‘yinchoq giftlar 38–50% o‘tkazib yuborish, kulon/qo‘ng‘iroq/olov 57–91% (kichik namuna, gift va dizayn chalkash). Ishlatilmagan slug qolmadi — oziq oilasidan eng uzoq ko‘rsatilmagan va so‘nggi beshlikda bo‘lmagan gift: Ice Cream #211816 (18-noyabr). Tuzilma ishlagani kabi (0-kadrda taklif va narx, 3 blok, ovozsiz); olam, palitra, shrift, harakat va musiqa yangi. 1-dekabr — qishning birinchi kuni, qor shari mavsumga mos.",
    "differs": "Ko‘rinish (tungi ko‘k osmon, ichidan oltin yonuvchi shisha qor shari, qor uyumi — yangi), format/harakat (silkitish, girdob, qor parchasidek qo‘nuvchi matn — yangi), palitra (tungi ko‘k + eski oltin + qor oqi; oxirgi beshlikda ko‘k fon yo‘q), shrift (Fredoka — 26-noyabrdan beri birinchi), tovush (yangi globe.wav, calm B-minor 58 bpm)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261202-1043-V20261202a",
@@ -1681,7 +1681,7 @@
    "why": "So‘nggi uch gift posti ham oziq oilasidan (30c, 01a, 01c) va 37–50% da; katalogda yangi slug yo‘q. Oziq/o‘yinchoq oilasidan Vice Cream 30-noyabrda ko‘rsatilgani uchun eng uzoq ko‘rsatilmagan boshqa gift turi — Candy Cane (20-noyabr, o‘shanda 69%, lekin u paytda barcha postlar 60–85% edi). Bu sinov: ishlaydigan tuzilma (0-kadrda taklif va narx, 3 blok, ovozsiz, ~19,8 s) bilan konfet ham 38–50% ga tushadimi — gift oilasi yoki dizayn hal qiladimi. Dekabr — konfet tayoqcha mavsumi.",
    "differs": "Format (savol-javob FAQ — yangi), harakat (konfet-chiziqli diagonal parda + gift aylanishi — yangi), ko‘rinish (to‘q archa-yashil, tonal yalpiz-konfet doirasi, amber yaltirash, pastda chiziqli lenta; 20a dagi och yalpiz qog‘oz-kesmadan farqli), shrift (Bungee — 27a dan beri), musiqa (calm, 68 bpm, E-major — birinchi marta), tovush (silk.wav pardalar uchun)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261202-1229-V20261202b",
@@ -1716,7 +1716,7 @@
    "why": "Olti taqdimot posti olti xil ochilish bilan 84,6–93,8% o‘tkazib yuborilgan (gift videolari 39–57%). Hamma ochilish slayd yoki taqdimot haqidagi matn bilan boshlangan edi; bugun bir marta halol sinov: avval talabaga tanish vaziyat (ertaga taqdimot, slayd bo‘sh), keyin javob — tayyor slaydlar. Dizayn bilan hal bo‘lishini da’vo qilmaymiz.",
    "differs": "Ochilish (vaziyat: kalendar eslatmasi + bo‘sh slayd — avval slayd yoki savol), format (bo‘sh slayd ustiga tushib to‘planadigan dasta), ko‘rinish (kobalt + tonal kalendar to‘ri + marjon — avval muz-ko‘k, firuza, siyoh, xantal, vermilion, o‘rmon-yashil), shrift (Unbounded — taqdimot videolarida birinchi marta), ulashish so‘zi (\"Bu videoni sinfdoshingizga yuboring\"), musiqa (calm A♭-major 66 bpm, root 56 birinchi marta)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261202-1938-V20261202c",
@@ -1752,7 +1752,7 @@
    "why": "Gift oilasi bo‘yicha qayta hisob: Ice Cream, Vice Cream, Whip Cupcake, Surge Board, Holiday Drink 38–50% (27-noyabrdan beri), Candy Cane, Moon Pendant, Jingle Bells, Chill Flame, Jack-in-the-Box 57–91%. Ushlab turuvchi giftlar animatsiyasi o‘zgarish hikoyasi (tishlanadi, eriydi, portlab qayta quriladi), yo‘qotuvchilariniki faqat aylanish yoki yaltirash — gipoteza. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagani Whip Cupcake (27-noyabr). Bu video giftning o‘z o‘zgarishini markazga qo‘yadi.",
    "differs": "Format (gift sikli sahna almashinuvi + kunlar chizg‘ichi — yangi), ko‘rinish (shifer-moviy + o‘rik, kosacha qog‘ozi burmalari, krem to‘lqinli tasma — yangi), shrift (Chakra Petch — 25a dan beri), matn harakati (krem kabi ko‘tarilib kirish, chapga chiqib ketish), musiqa (calm, 60 bpm, F#-major — root 54 birinchi marta), tovush (poof.wav)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261203-1031-V20261203a",
@@ -1789,7 +1789,7 @@
    "differs": "Ko‘rinish (to‘q olxo‘ri sahna + xurmo rang, spot nur, karnay halqalari, ekvalayzer — yangi), shrift (Big Shoulders Stencil — 23b dan beri birinchi), matn harakati (prujinadek otilib chiqish, qutiga bosib kiritish), format (giftning yopilish-ochilish sikli ritm + chegirma bloki), musiqa (calm, 66 bpm, A♭-minor, seed 3109), tovush (springbox.wav — 23a dan beri birinchi)",
    "prediction": "o‘tkazib yuborish 38–50% (ushlab turuvchi oraliq), agar gipoteza to‘g‘ri bo‘lsa"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261203-1228-V20261203b",
@@ -1824,7 +1824,7 @@
    "why": "Yetti taqdimot postidan oltitasi slayd yoki xizmat bilan ochilib 85–94% o‘tkazib yuborildi; tomoshabin vaziyati bilan ochilgan 202b \"Ertaga\" 72,4% va 3,4 s oldi. Bitta post — yo‘nalish, xulosa emas. Bugun shu yo‘nalishning ikkinchi, boshqacha sinovi: talaba taniydigan boshqa aniq payt (domla guruh chatida taqdimot so‘raydi), muddat so‘zisiz.",
    "differs": "Ochilish (guruh chatidagi domla xabari — avval kalendar eslatmasi, savollar yoki slaydlar), format (chat oqimi, slaydlar rasm-xabar bo‘lib keladi), ko‘rinish (lavanda fon, maktab doodle naqshi, chat pufakchalari — avval muz-ko‘k, firuza, siyoh, xantal, vermilion, o‘rmon-yashil, kobalt), shrift (Fredoka — taqdimot videolarida birinchi marta), urg‘u (firuza + pushti yurak), musiqa (calm C#-major 74 bpm, root 61 birinchi marta), yangi tovush send.wav"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261203-2005-V20261203c",
@@ -1861,7 +1861,7 @@
    "differs": "Ko‘rinish (safir stol + havo pochtasi otkritkasi, marka, muhr, qog‘oz samolyot — yangi dunyo), shrift (Fraunces 900 — gift videolarida 27c dan beri birinchi), matn harakati (muhrdek bosish, yuqoriga ko‘tarib olish), format (otkritka + ulashish bloki), musiqa (calm, 70 bpm, D-major, seed 3719), tovush (inkstamp.wav — 23b dan beri, draft.wav — gift videolarida birinchi)",
    "prediction": "ulashish ≥ 2 (gift videolarida eng ko‘pi 1) yoki ko‘rishlar ≥ 200 (odatdagi 110–150); o‘tkazib yuborish 38–50% oralig‘ida qolishi kutiladi"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261204-1028-V20261204a",
@@ -1897,7 +1897,7 @@
    "why": "Yagona yorqin post 29a \"To‘lqin\" (1 221 ko‘rish) dan keyingi barcha gift videolarining 0-kadri va muqovasi to‘q/to‘yingan fonda edi; 29a esa och, kunduzgi yorug‘ fon bilan ochilgan. Bugun shu bitta farq sinaladi: ushlab turuvchi oiladan gift (Vice Cream), yorug‘ kunduzgi 0-kadr va muqova. Muvaffaqiyat: ko‘rishlar ≥ 200.",
    "differs": "Ko‘rinish (yorug‘ och pushti kunduz, yillik halqalar — 28c dan beri birinchi yorug‘ gift foni, halqalar yangi), format (taym-laps o‘sish), palitra (rosewood oqartirilgan + qarag‘ay-yashil), shrift (Lilita One, 28c dan beri), matn harakati (novdadek pastdan o‘sish), musiqa (calm B-major 56 bpm, seed 4421), tovush (splat.wav yumshoq)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261204-1227-V20261204b",
@@ -1932,7 +1932,7 @@
    "why": "Sakkiz taqdimot postining oltitasi xizmat yoki slayd bilan ochilib 85–94% o‘tkazib yuborildi; tomoshabin vaziyati bilan ochilgan ikkitasi yaxshiroq: 202b \"Ertaga\" 72,4% / 3,4 s, 203b \"Guruh chati\" 81,6% / 2,6 s (bashorat 70–78% bajarilmadi). 203b kadrida ko‘p narsa bor edi (xabar, avatar, vaqt, ikki slayd, taklif). Bugun bitta o‘zgaruvchi: tomoshabinning o‘z muammosi uch-to‘rt juda katta so‘zda, yonida bitta katta slayd, boshqa hech narsa yo‘q.",
    "differs": "Ochilish (muammo-savol uch so‘zda, vaqt bosimisiz — avval eslatma, chat, savol 'Qaysi fandan?', slaydlar), format (bitta ramkaga slaydlar tarqatish, marker chizig‘i), ko‘rinish (yalpiz fon, konsentrik halqalar — avval muz-ko‘k, firuza, siyoh, xantal, vermilion, o‘rmon-yashil, kobalt, lavanda), shrift (Alfa Slab One — taqdimot videolarida birinchi marta), urg‘u (marjon marker), musiqa (calm E♭-major 60 bpm, taqdimot videolarida root 51 birinchi marta), dekalar (pvid va healthy)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261204-1932-V20261204c",
@@ -1968,7 +1968,7 @@
    "why": "30-noyabrdan beri har gift posti 117–150 ko‘rishda; uch qamrov sinovi ketma-ket tasdiqlanmadi, shuning uchun bugun mikro-sinov emas — yangi tomoshabin uchun eng yaxshi video. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan nusxa (Ice Cream #62286, oxirgi 27a). So‘nggi gift videolarining bir xil skeleti (plashka, \"Kuniga N so‘m\", noyoblik bloki, \"Profilingizda turadi\", narx, bot kartasi) o‘rniga yangi tuzilma: gift tepada, matn pastda bitta bosma yorliqda, bo‘limlar tishlam bilan almashadi.",
    "differs": "Tuzilma (gift tepada, matn pastdagi yorliqda, jadvaldek suriladi — yangi), format (tarkib yorlig‘i — yangi), ko‘rinish (yashil fon, halftone bosma nuqtalar, oq qog‘oz yorliq, qalin qora chiziqlar, shtrix-kod — yangi), palitra (shamrock yashil + sariyog‘ sariq + qog‘oz/siyoh), shrift (Anton — gift videolarida 28a dan beri), matn harakati (yorliq yuqoriga suriladi), musiqa (calm A-major 64 bpm, seed 8137), tovush (bite.wav yumshoq)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261205-1038-V20261205a",
@@ -2004,7 +2004,7 @@
    "why": "30-noyabrdan beri har gift posti 117–150 ko‘rishda, video ichidagi o‘zgarishlar qamrovni siljitmadi — sinov emas, yangi tomoshabin uchun eng yaxshi video. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan nusxa (Vice Cream #405489, oxirgi 26c). Oxirgi o‘n besh gift videosi ovozsiz edi; CLAUDE.md ovozli va ovozsizni aralashtirishni so‘raydi.",
    "differs": "Ovoz (Sardor, +6%, −3Hz — haftalardan beri birinchi ovozli gift videosi), ko‘rinish (tungi neon, g‘isht devor — sahifada yo‘q edi), palitra (shokolad + neon pushti + krem), shrift (Caveat neon yozuv + Manrope raqamlar), format (bitta lavha yozuvini almashtiradi), tovush (yangi neonhum.wav), musiqa (calm F-minor 58 bpm, seed 5521)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  },
  {
   "name": "20261205-1227-V20261205b",
@@ -2039,6 +2039,6 @@
    "why": "To‘qqiz taqdimot postidan faqat 202b \"Ertaga\" (vaqt bosimi) 72,4% o‘tkazib yuborishga tushdi; 204b \"Qiyinmi?\" (minimal kadr, muddat yo‘q) 84,7% — o‘z 76% belgisidan o‘tmadi. Bugun aynan bitta o‘zgaruvchi qayta sinaladi: minimal kadr saqlanadi, so‘zlar tomoshabinning muddatiga almashadi (shanba kuni — dushanba). Bashorat: ≤ 76% vaqt bosimini qo‘llaydi, ≥ 84% — \"Ertaga\" tasodif.",
    "differs": "Ochilish so‘zlari (muddat, 'ertaga'siz), format (slaydlar orbita bo‘ylab aylanadi — avval tarqatish, dasta, chat, lupa, oqim), ko‘rinish (to‘q binafsha tun, atom orbitalari va elektronlar — avval yalpiz, lavanda, kobalt, vermilion va boshqalar), shrift (Space Grotesk 700 — 28b dan beri), urg‘u (laym), musiqa (calm D-major 63 bpm, seed 7193), dekalar (atom 02/04 birinchi marta, quyosh 02/04 birinchi marta)"
   },
-  "measured_at": "2026-12-05T12:08:51+00:00"
+  "measured_at": "2026-12-05T14:18:30+00:00"
  }
 ]
