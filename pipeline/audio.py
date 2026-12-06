@@ -815,6 +815,17 @@ def eraser():
     save("eraser.wav", felt * env)
 
 
+def depthswell():
+    """A soft swell of deep water passing under a hull: a low, wordless rise and fall of filtered noise over a quiet
+    sub tone that glides down a little, no ping, ring or click (about 0.9 s)."""
+    x = t(0.9)
+    noise = rng.standard_normal(len(x))
+    water = lowpass(noise, 420) * 0.9 + (lowpass(noise, 1100) - lowpass(noise, 420)) * 0.25
+    sub = np.sin(2 * np.pi * np.cumsum(78 - 14 * x) / SR) * 0.35
+    env = np.sin(np.pi * np.minimum(1, x / 0.9)) ** 2.4
+    save("depthswell.wav", lowpass((water + sub) * env * np.minimum(1, x / 0.03), 1400))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -967,6 +978,8 @@ def ensure():
     if not (OUT / "eraser.wav").exists():
         chalkline()
         eraser()
+    if not (OUT / "depthswell.wav").exists():
+        depthswell()
 
 
 if __name__ == "__main__":

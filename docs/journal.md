@@ -2511,3 +2511,42 @@ krem #fbf6e8 va yashil siyoh #0f2a1d; qo‘shimcha rang yo‘q. Shrift: Rubik 80
 suriladi, chapga ketadi. Musiqa: `calm`, 70 bpm, F-major (root 53), seed 4861, `bed_V20261206b`, ovoz 0,28. Tovush: magnet.wav 6 marta juda past
 (teginish), silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: healthy 01/03/05/08/09/10. Keyingi taqdimot videosi uchun: yashil + kungaboqar,
 Rubik, teginish-ochilish, healthy dekasini darhol takrorlamang. Natija ≤ 76% bo‘lsa — keyingi videolar birinchi soniyasida voqea saqlansin.
+
+## 2026-12-06 — V20261206c "Radar"
+
+**Tahlil (2026-12-06 14:18 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+06a "Doska" (Ice Cream #192500, ovozsiz) 121 ko‘rish / 52,9% o‘tkazib yuborish / 5,6 s; 05c "Raqamlar" 141 / 48% / 6,1 s; 04c "Tarkibi" 121 / 45% /
+5,2 s; 04a "Yillik halqalar" 117 / 50,5% / 4,1 s; 03c "Otkritka" 128 / 45,4% / 5,3 s. 05a "Neon" hamon 2 ko‘rish — tarqatilmagan, sababi noma’lum,
+hech qanday solishtirishga kiritilmadi. 30-noyabrdan beri tarqatilgan har gift posti 117–160 ko‘rishda, ushlashdan qat’i nazar; oxirgi beshtada
+like, saqlash, ulashish yo‘q, izoh yo‘q, obunachi 5 (o‘zgarmagan). Ushlashda eng yaxshilari hamon Ice Cream, Vice Cream, Whip Cupcake, Surge Board
+(38–50%). Eng ko‘p ko‘rilgan gift posti 29a "To‘lqin" (Surge Board #19409, 1221) — bitta istisno, sababi aniqlanmagan. Namuna kichik, xulosa zaif;
+mikro-sinov yo‘q. Ehtiyot chorasi (Neon): ovozsiz, lavha yoki vivyeska ko‘rinishi yo‘q.
+
+**Gift tanlovi.** Ushlab turuvchi oilalardan eng uzoq ko‘rsatilmagan available nusxa — **Surge Board #19409** (oxirgi 29a). Holiday Drink #3492 hozir
+rented. Model 4% (nomi boshqa kompaniya mahsuloti nomi — ekranda ham, captionda ham aytilmadi), Silver Blue foni 1%, Eagle belgisi 0,4%; kuniga 850 so‘m
+(katalogdan; chegirmalar 0/3/5/7%). **Gift sikli (60 fps, 180 kadr, 12 pozadan tekshirildi):** 0 va 150–179 to‘liq diagonal, tomoshabinga qaragan;
+10–30 taxta burilib qisqa ko‘rinadi; 45–135 to‘lqin va baliq sakrashi. Videoda 0-pozada turadi (sekin tebranadi) va 0,13 s, 4,5 s, 13,9 s da to‘liq
+sikl bir marta o‘ynaydi (3 s) — qisqa poza faqat harakatda bir lahza ko‘rinadi. Muqovada 0-poza.
+
+**G‘oya.** Radar — chuqur dengiz sonar ekrani. Fon giftning Silver Blue oilasidan to‘qlashtirilgan (#1f5069 → #123448 → #091c29), keng xira halqalar,
+yuqoriga suzuvchi zarrachalar. Pastki yarmida radar (markaz 470,1185, r 372): halqalar, xoch, 5° li shkala, har 3 s da bir aylanadigan nur va u o‘tganda
+yonadigan xira chiroqchalar. Markazda katta Surge Board (quti 1000), to‘rtta amber "qulf" qavsi ichida; har matn almashinuvida ekrandan amber puls
+tarqaladi va qavslar qisiladi. Matn ekran ustida markazda (y 262–~760), qisqa amber skan chizig‘i ortidan 8 kadrda butunligicha ochiladi, 6 kadrda
+so‘nadi. 0-kadr: "TELEGRAM NFT SOVG‘A IJARASI" (amber plashka), "Kuniga", "850 so‘m" (Chakra Petch 700, 850 amber 250 px). 4,5 s "NODIR TOPILDI /
+Eagle belgisi / atigi 0,4%"; 9,1 s "IJARA / 3 kundan / 30 kungacha / profilingizda turadi"; 13,9 s "Kuniga 850 so‘m", 15,0 s @ArendagaGiftBot (oq pill),
+16,1 s "↑ Havola profilda". 19,7 s, ovozsiz. Birinchi renderda 0-pozada taxta boshi chap yuqori qavsga tegdi — gift 22 px o‘ngga surildi, qavslar kengaytirildi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,1 s; B (6 so‘z) ~4,8–8,7 s (3,9 s); C (7 so‘z) ~9,4–13,5 s (4,1 s); yakun ~14,2–19,7 s, havola ~16,3–19,7 s
+(3,4 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn tepada (o‘ng tugmalar ustunidan yuqorida); radar ichidagi gift x ≈ 200–790,
+qavslar x 148–800, y 866–1500.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 117–160 da qolishi kutiladi; o‘tkazib yuborish Surge Board oilasidagi 40–52% atrofida bo‘lsa,
+to‘q fon va markazlashgan matn ushlashni buzmagan. 29a dagi 1221 ko‘rish takrorlanishi kutilmaydi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: radar qidiruvi, puls va qulf qavslari (yangi). Tartib: matn tepada markazda (x 540), gift aylana ekran
+ichida x ≈ 490. Ko‘rinish: sonar ekrani, halqalar, aylanuvchi nur, chiroqchalar, suzuvchi zarrachalar. Palitra: fon — Silver Blue oilasi, to‘q;
+urg‘u — amber #ffb547 (ko‘kka komplementar, jag‘ qiziliga yaqin, iliq); neytral — muz oqi #eef6f9 va kumush-ko‘k chiziq #80a4b8; qo‘shimcha rang yo‘q.
+Shrift: Chakra Petch 700 (02c dan beri birinchi) + Manrope 800. Matn harakati: amber skan chizig‘i bilan ochilish, so‘nish. Musiqa: `calm`, 60 bpm,
+D-minor (root 50), seed 7319, `bed_V20261206c`, ovoz 0,28. Tovush: yangi depthswell.wav (`pipeline/audio.py`, chuqur suv to‘lqini, jaranglamaydi)
+4 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: to‘q dengiz-ko‘k + amber, radar/sonar, Chakra Petch, skan chizig‘i va
+"qulf qavslari" ni darhol takrorlamang.
