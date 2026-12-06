@@ -2468,3 +2468,46 @@ Dark Green foni (doska); urg‘u — pushti bo‘r #ff93cf (pushti shar, yashilg
 bo‘r changidek paydo bo‘lish, o‘chirg‘ich bilan artilish. Musiqa: `calm`, 66 bpm, G-major (root 55), seed 2417, `bed_V20261206a`, ovoz 0,28.
 Tovush: yangi chalkline.wav (1 marta, halqa) va eraser.wav (3 marta) `pipeline/audio.py` da. Ovoz: yo‘q. Keyingi video uchun: bo‘r doskasi,
 to‘q yashil + pushti, Paytone One, o‘chirg‘ich almashuvi va "1-2-3 qadam" formatini darhol takrorlamang.
+
+## 2026-12-06 — V20261206b "Bir teginish" (@TaqdimotKerakBot, o‘n birinchi video)
+
+**Bashorat (video qurilishidan oldin yozildi).** O‘tish belgisi: o‘tkazib yuborish **≤ 76%** bo‘lsa — birinchi soniyadagi ko‘rinadigan
+voqea muhim ("Ertaga" ning ustunligi shundan); **≥ 84%** bo‘lsa — qo‘llamaydi; 76–84% — noaniq. Kutilgan natija: 74–80%, o‘rtacha tomosha
+2,6–3,4 s. Ko‘rishlar 100–115 da qolishi kutiladi.
+
+**Tahlil (dispetcher yangilagan o‘lchov; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** O‘nta post, hammasi 101–115 ko‘rish,
+qamrov 72–92. 202b "Ertaga" 72,4% / 3,4 s; 205b "Dushanbaga" (minimal kadr + katta muddat so‘zi) 111 / 80,4% / 2,4 s — o‘z qoidasi bo‘yicha
+noaniq (76–84%); 203b "Guruh chati" 81,8% / 2,5 s, 1 saqlash; 204b "Qiyinmi?" 84,7% / 2,0 s, 1 saqlash; oldingi oltitasi 84,6–93,8%.
+"Tomoshabin vaziyati bilan ochish" uch marta qayta sinaldi: 80–82%, 80% va 85% — eski ochilishlardan ~5 punkt yaxshiroq bo‘lishi mumkin,
+"Ertaga" ning 72% i esa qisman tasodif bo‘lishi mumkin. Shunday qayd etiladi, kuchli xulosa yo‘q. Izoh yo‘q, ulashish oxirgi yettitada yo‘q,
+obunachi 5 (o‘zgarmagan). Navbat bo‘sh edi.
+
+**202b va 204b/205b ning birinchi ikki soniyasi kadrma-kadr (0, 12, 30, 45, 60-kadr stillari).** "Ertaga" da bor, minimal ikkitasida yo‘q:
+(1) **ko‘rinadigan voqea** — 1,3 s da bo‘sh slayd ustiga haqiqiy slayd tushadi (oldin → keyin), 0–0,8 s eslatma titraydi; 204b/205b da
+0–60-kadrlar deyarli bir xil qotgan kadr (faqat 204b da 0,4 s marker chizig‘i); (2) birinchi slayd bo‘sh, o‘zim chizgan — "muammo" holati;
+(3) katta matn taklifning o‘zi ("Tayyor taqdimot"), muddat esa kichik eslatma kartasida; (4) to‘yingan kobalt fon, kuchli kontrast; (5) slayd
+860 px (minimallarda 940 px — kattaroq, demak farq emas). **Tanlangan bitta farq: birinchi soniyadagi voqea — bo‘sh slayd ko‘z oldida haqiqiy
+slaydga aylanadi.** Qolgan hammasi "Dushanbaga" dagidek saqlandi: tepada bitta 940 px slayd, ostida uch juda katta so‘z (muddat savoli),
+bitta taklif plashkasi, boshqa hech narsa yo‘q. Muddat so‘zi "Ertaga" (bugun yakshanba, taqdimot dushanbaga — rost; muddat faqat
+tomoshabinniki, ish shu kungacha tayyor bo‘ladi degan gap yo‘q).
+
+**G‘oya.** Bir teginish. To‘q o‘rmon yashili (#1d5538 → #15402c → #0d2c1f), chap yuqoridan sekin aylanuvchi xira krem nurlar, slayd ortida iliq
+kungaboqar nur, suzuvchi chang. 0-kadr: tepada bo‘sh slayd (o‘zim chizdim: bo‘sh sarlavha ramkasida miltillovchi kursor, kulrang chiziqlar, "+"
+bilan bo‘sh doira), ostida "Ertaga / taqdimot / kerakmi?" (Rubik 800, 132 px, "Ertaga" kungaboqar), kungaboqar plashkada "Tayyor taqdimot /
+buyurtma qiling". 0,33 s da bo‘sh slaydga kungaboqar teginish tushadi, halqa tarqaladi va 0,4–0,8 s da teginish nuqtasidan doira bo‘lib haqiqiy
+healthy/01 ochiladi (12 kadr). Keyin har slayd shu yo‘l bilan: eskisi chapga ketadi, o‘ngdan bo‘sh slayd kiradi, teginish, haqiqiy slayd ochiladi —
+2,8 s healthy/03, 5,3 s healthy/08, 7,7 s healthy/05, 10,2 s healthy/09, 12,4 s healthy/10. 4,9 s "Matni ham / yozilgan / bo‘ladi"; 9,3 s
+"Narxlarni / botda / bilib oling" (120 px, o‘rta qator kungaboqar). 13,1 s krem kartada "@TaqdimotKerakBot" (70 px), 13,8 s "Telegramda /
+qidiring" (124 px). 19,0 s, ovozsiz. healthy 06 ishlatilmadi; narx, xizmat muddati, tezlik, kafolat, "bepul", "Mavzuni botga yozing" yo‘q.
+Birinchi renderda muqovada oldingi slayd ko‘rinmadi (`still` holatda o‘lcham 0 ga tushgan) — tuzatildi; teginish 14 → 10-kadrga oldinga surildi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,5 s; A (4 so‘z) ~5,0–8,8 s (3,8 s); B (4 so‘z) ~9,4–12,7 s (3,3 s); yakun ~13,2–19,0 s, "Telegramda
+qidiring" ~14,0–19,0 s (5,0 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 70–~860, y 838–~1500; slayd y 236–765.
+Sandbox renderida buzilgan kadr ko‘rinmadi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: bo‘sh → tayyor, teginish bilan doira bo‘lib ochilish, takrorlanadi (yangi). Ko‘rinish: o‘rmon
+yashili, aylanuvchi nurlar, chang. Palitra: fon — o‘rmon yashili (healthy muqovasi); urg‘u — kungaboqar #ffc83d (deka olma ikonkasi); neytral —
+krem #fbf6e8 va yashil siyoh #0f2a1d; qo‘shimcha rang yo‘q. Shrift: Rubik 800 (taqdimotda birinchi marta), bitta oila. Matn harakati: o‘ngdan
+suriladi, chapga ketadi. Musiqa: `calm`, 70 bpm, F-major (root 53), seed 4861, `bed_V20261206b`, ovoz 0,28. Tovush: magnet.wav 6 marta juda past
+(teginish), silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: healthy 01/03/05/08/09/10. Keyingi taqdimot videosi uchun: yashil + kungaboqar,
+Rubik, teginish-ochilish, healthy dekasini darhol takrorlamang. Natija ≤ 76% bo‘lsa — keyingi videolar birinchi soniyasida voqea saqlansin.

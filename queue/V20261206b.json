@@ -1,0 +1,15 @@
+{
+  "id": "V20261206b",
+  "slugs": [],
+  "caption": "Ertaga taqdimot kerakmi? Tayyor taqdimot buyurtma qiling 📊\n\nSlaydlarning matni ham yozilgan bo‘ladi. Videoda — sog‘lom turmush tarzi mavzusidagi namuna.\n\nNarxlarni botda bilib oling: botga kiring va buyurtma bering. Telegramda @TaqdimotKerakBot ni qidiring.\n\n#taqdimot #prezentatsiya #slayd #talaba #oqituvchi #uzbekistan",
+  "hero_ms": 1200,
+  "music": {"name": "bed_V20261206b", "style": "calm", "bpm": 70, "root": 53, "scale": "major", "seconds": 20, "seed": 4861},
+  "concept": {
+    "product": "taqdimot",
+    "title": "Bir teginish",
+    "hook": "Birinchi kadr minimal (\"Dushanbaga\" dagi tartib): tepada katta slayd — lekin bo‘sh, o‘zim chizgan (kursor miltillaydi, kulrang chiziqlar, bo‘sh ikonka doirasi); ostida juda katta \"Ertaga taqdimot kerakmi?\" (Rubik 800, 132 px, \"Ertaga\" kungaboqar rangida) va kungaboqar plashka \"Tayyor taqdimot / buyurtma qiling\". 0,5 s da bo‘sh slaydga kungaboqar teginish tushadi va 1,0 s gacha undan doira bo‘lib haqiqiy healthy/01 ochiladi — birinchi soniyada ko‘rinadigan voqea",
+    "format": "Bo‘sh → tayyor, takrorlanuvchi: har safar o‘ngdan bo‘sh slayd kiradi, unga teginiladi va doira bo‘lib haqiqiy slayd ochiladi (healthy 01, 03, 08, 05, 09, 10); ikki blok — \"Matni ham yozilgan bo‘ladi\", \"Narxlarni botda bilib oling\"; oxirida krem kartada @TaqdimotKerakBot va \"Telegramda qidiring\"",
+    "why": "Ertaga (72,4%) birinchi ikki soniyada voqea ko‘rsatgan (1,3 s da bo‘sh slayd ustiga haqiqiy slayd tushgan), Qiyinmi? (84,7%) va Dushanbaga (80,4%) esa 0–2 s davomida qotib turgan kadr edi. Bugun minimal kadr va muddat so‘zi saqlanadi, faqat birinchi soniyadagi voqea qaytariladi. Bashorat: ≤ 76% voqea muhimligini qo‘llaydi, ≥ 84% qo‘llamaydi.",
+    "differs": "Format (teginish bilan bo‘sh slayddan haqiqiy slayd ochiladi — yangi), ko‘rinish (to‘q o‘rmon yashili, sekin aylanuvchi nurlar, iliq nur — taqdimotda yangi), urg‘u (kungaboqar), shrift (Rubik 800 — taqdimotda birinchi marta), dekalar (healthy 01/05/09 birinchi marta), musiqa (calm F-major 70 bpm, seed 4861), tovush (magnet.wav teginishda, silk.wav yakunda)"
+  }
+}
