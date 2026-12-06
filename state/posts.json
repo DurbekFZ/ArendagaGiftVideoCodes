@@ -2076,5 +2076,29 @@
    "differs": "Format (to‘rt raqamli plakat, diagonal supurish — yangi), ko‘rinish (tekis shveytsar plakati, to‘r chiziqlari, oltin disk — yangi), palitra (lavanda/binafsha bir oila + oltin), shrift (Bricolage Grotesque 800 — gift videolarida uzoq vaqtdan beri birinchi), matn harakati (butun blok ko‘tarilib kiradi, so‘nib chiqadi), musiqa (calm C♯-major 67 bpm, seed 9283), tovush (yangi slipstream.wav), ovoz yo‘q"
   },
   "measured_at": "2026-12-06T05:32:58+00:00"
+ },
+ {
+  "name": "20261206-1034-V20261206a",
+  "published_at": "2026-12-06T05:37:44+00:00",
+  "style": "custom",
+  "hook": "V20261206a",
+  "gifts": [
+   "icecream-192500"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.9,
+  "media_id": "18122946797059215",
+  "permalink": "https://www.instagram.com/reel/DgmHn62B5v2/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261206a",
+  "concept": {
+   "title": "Doska",
+   "hook": "Birinchi kadr — giftning o‘z Dark Green rangidagi bo‘r doskasi, yuqori o‘ngda katta Ice Cream (Trio Scoop), uni darhol pushti bo‘r halqa o‘rab chiziladi; pastda bo‘r bilan \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga 750 so‘m\" (Paytone One, 750 pushti 250 px); yuqori chapda uchta bo‘r doira 1-2-3 — uch qadam kelishini va’da qiladi",
+   "format": "Uch qadamli dars (tutorial): 1-qadam Giftni tanlang / Beanie belgisi 0,5% — 2-qadam 3–30 kunga oling / Profilingizda turadi — 3-qadam @ArendagaGiftBot, Kuniga 750 so‘m, ↑ Havola profilda. Qadamlar orasida kigiz o‘chirg‘ich doskani zigzag bilan artib o‘tadi va haqiqiy bo‘r izi qoladi; har artishda muzqaymoq bir sakraydi",
+   "why": "30-noyabrdan beri har tarqatilgan gift posti 117–160 ko‘rishda, ushlashdan qat’i nazar; mikro-sinov yo‘q — yangi tomoshabin uchun eng yaxshi video. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan nusxa (Ice Cream #192500, oxirgi 28c). Neon sababi noma’lum bo‘lgani uchun ovozsiz, lavha yoki vivyeskasiz.",
+   "differs": "Format (uch qadamli dars, o‘chirg‘ich bilan almashuv — yangi), ko‘rinish (bo‘r doskasi, yog‘och ramka va tokcha, bo‘r donadorligi — yangi), tartib (gift yuqori o‘ngda, matn pastki chap ustunda — oxirgi beshtadan farqli), palitra (to‘q yashil doska + pushti bo‘r + bo‘r oqi), shrift (Paytone One — gift videolarida 29a dan beri birinchi), musiqa (calm G-major 66 bpm, seed 2417), tovush (yangi chalkline.wav va eraser.wav), ovoz yo‘q"
+  }
  }
 ]
