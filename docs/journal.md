@@ -2423,3 +2423,48 @@ Shrift: Bricolage Grotesque 800 (gift videolarida uzoqdan beri birinchi) + Manro
 Musiqa: `calm`, 67 bpm, C♯-major (root 49), seed 9283, `bed_V20261205c`, ovoz 0,28. Tovush: slipstream.wav (yangi, `pipeline/audio.py`) 4 marta past,
 silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: lavanda/binafsha + oltin, tekis plakat, diagonal supurish, Bricolage Grotesque ni
 darhol takrorlamang.
+
+## 2026-12-06 — V20261206a "Doska"
+
+**Tahlil (2026-12-06 05:18 UTC o‘lchovi; Stars posti 118c, o‘chirilgan 118a va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+05c "Raqamlar" (Surge Board #3194, ovozsiz, ~15 soat) 141 ko‘rish / qamrov 110 / o‘tkazib yuborish 48% / o‘rtacha 6,1 s (19,9 s dan), like,
+saqlash, ulashish 0. Odatiy tarqalish va oxirgi gift postlari ichida eng uzun o‘rtacha tomosha — lekin bu bitta post, unga qurilmaydi.
+**05a "Neon" (Vice Cream, ovozli) bir kundan keyin ham 2 ko‘rish** — Instagram tarqatmadi, sababi noma’lum (egasi ilovada tekshirmoqda);
+hech qanday solishtirishga kiritilmadi, undan xulosa yo‘q. U oxirgi kunlardagi yagona ovozli gift video edi — bu hozircha tasodif, topilma emas;
+ehtiyot uchun bugun ham ovozsiz, lavha/vivyeska ko‘rinishisiz. Qolganlari: 04c "Tarkibi" 121 / 45%, 04a 117 / 50,5%, 03c 127 / 45,8%, 03a 124 / 57,1%.
+30-noyabrdan beri tarqatilgan har gift posti 117–160 ko‘rishda, o‘tkazib yuborishdan qat’i nazar; obunachi 5 (o‘zgarmagan), izoh yo‘q,
+qamrov mikro-sinovlari yo‘q. Ushlashda eng yaxshilari hamon Ice Cream, Vice Cream, Whip Cupcake, Surge Board (38–50%). Namuna kichik, xulosa zaif.
+
+**Gift tanlovi.** Ushlab turuvchi oilalardan eng uzoq ko‘rsatilmagan, available nusxa — **Ice Cream #192500** (oxirgi 28c "Uch shar";
+Vice Cream #48461 ham 28-noyabrda bo‘lgan, lekin hozir rented). Trio Scoop modeli 3%, Dark Green foni 1,5%, Beanie belgisi 0,5%;
+kuniga 750 so‘m (katalogdan; chegirmalar 0/3/5/7%). **Gift sikli (60 fps Lottie, 180 kadr; 16 pozadan tekshirildi):** 0–6 va 150–179 butun,
+tomoshabinga qaragan; 12–108 sharlar birma-bir yeyiladi; 120–144 qayta tiklanadi. Videoda faqat 150–186 (mod 180) oralig‘ida sekin
+tebranadi — tishlangan poza hech qachon ko‘rinmaydi (28c dagi tishlam mexanikasi takrorlanmadi). Muqovada 0-poza.
+Eslatma: `<Freeze>` yoki `onAnimationLoaded`dagi bitta seek bilan pozalar o‘zgarmaydi — 05c dagi ikki marta seek (`useLayoutEffect`) kerak.
+
+**G‘oya.** Doska — uch qadamli dars. Giftning o‘z Dark Green rangidagi bo‘r doskasi (#46593a → #25351f), eski bo‘r izlari, yog‘och ramka va
+pastda bo‘r tayoqchalari turgan tokcha. Gift yuqori o‘ngda katta (quti 1050, markaz 690,545), uni 0-kadrdan pushti bo‘r halqa o‘rab chiziladi
+(0,5 s), yonida bo‘r yulduzchalar. Yuqori chapda uchta bo‘r doira 1-2-3 — davomini va’da qiladi; joriy qadam pushti bo‘yaladi.
+Matn pastki chap ustunda (x 70–~860, y 930–~1515), bo‘r donadorligi SVG filtr bilan (qat’iy seed, miltillamaydi), har blok butunligicha
+"bo‘r changi"dek paydo bo‘ladi. Qadamlar orasida kigiz o‘chirg‘ich ustunni zigzag bilan artib o‘tadi va haqiqiy bo‘r izi qoladi; shu payt
+muzqaymoq bir sakraydi. 0-kadr: "TELEGRAM NFT SOVG‘A IJARASI" (bo‘r ramkada), "Kuniga", "750 so‘m" (Paytone One, 750 pushti 250 px).
+4,7 s "1-QADAM / Giftni tanlang / Beanie belgisi — 0,5%"; 9,0 s "2-QADAM / 3–30 kunga oling / Profilingizda turadi"; 13,3 s
+"3-QADAM / Kuniga 750 so‘m" + @ArendagaGiftBot (bo‘r-oq pill), 14,7 s "↑ Havola profilda". 19,9 s, ovozsiz.
+Birinchi renderda yakuniy "Kuniga 750 so‘m" bitta qatorda x ≈ 884 gacha chiqqan — ikki qatorga bo‘lindi, narx bot ustiga ko‘tarildi;
+bo‘r donadorligi biroz yumshatildi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,2 s; 1-qadam (6 so‘z) ~4,9–8,6 s (3,7 s); 2-qadam (6 so‘z) ~9,2–12,9 s (3,7 s); yakun ~13,6–19,9 s
+(6,3 s), havola ~14,9–19,9 s (5,0 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 8 so‘z (yakunda). Gift hududi kadrma-kadr tekshirildi —
+sakrash yo‘q (eng katta farq 4,5, faqat suzish harakati).
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 117–160 da qolishi kutiladi; o‘tkazib yuborish muzqaymoq oilasidagi 38–50% da bo‘lsa
+"dars" formati va gift yuqorida/matn pastda tartibi ushlashni buzmagan. Bu ham 0 ko‘rish olsa — muammo akkaunt yoki e’lon qadamida, Neon
+mazmunida emas.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: uch qadamli dars, o‘chirg‘ich bilan almashuv (yangi). Tartib: gift yuqori o‘ngda, matn pastki
+chap ustunda, qadam doiralari yuqori chapda. Ko‘rinish: bo‘r doskasi, yog‘och ramka, tokcha, bo‘r halqa va izlar. Palitra: fon — giftning
+Dark Green foni (doska); urg‘u — pushti bo‘r #ff93cf (pushti shar, yashilga komplementar); neytral — bo‘r oqi #f4f1e4 va shokolad-yog‘och
+#7a4a2c; limon faqat tokchadagi bitta bo‘rda. Shrift: Paytone One (gift videolarida 29a dan beri birinchi) + Manrope 800. Matn harakati:
+bo‘r changidek paydo bo‘lish, o‘chirg‘ich bilan artilish. Musiqa: `calm`, 66 bpm, G-major (root 55), seed 2417, `bed_V20261206a`, ovoz 0,28.
+Tovush: yangi chalkline.wav (1 marta, halqa) va eraser.wav (3 marta) `pipeline/audio.py` da. Ovoz: yo‘q. Keyingi video uchun: bo‘r doskasi,
+to‘q yashil + pushti, Paytone One, o‘chirg‘ich almashuvi va "1-2-3 qadam" formatini darhol takrorlamang.

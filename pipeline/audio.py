@@ -797,6 +797,24 @@ def slipstream():
     save("slipstream.wav", lowpass(air * np.minimum(1, x / 0.02), 2400))
 
 
+def chalkline():
+    """Soft chalk drawing one round stroke on a slate board: dry, grainy, low and short, no squeak or ring (about 0.6 s)."""
+    x = t(0.6)
+    noise = rng.standard_normal(len(x))
+    grain = (lowpass(noise, 3200) - lowpass(noise, 700)) * (1 + 0.5 * np.sin(2 * np.pi * 23 * x))
+    env = np.sin(np.pi * np.minimum(1, x / 0.6)) ** 1.5 * np.minimum(1, x / 0.015)
+    save("chalkline.wav", lowpass(grain * env, 2600))
+
+
+def eraser():
+    """A felt eraser wiped once across a board: a soft, muffled swish that rises and fades, no tone (about 0.5 s)."""
+    x = t(0.5)
+    noise = rng.standard_normal(len(x))
+    felt = lowpass(noise, 900) * 0.7 + (lowpass(noise, 1800) - lowpass(noise, 900)) * 0.3
+    env = np.sin(np.pi * np.minimum(1, x / 0.5)) ** 2 * (1 + 0.25 * np.sin(2 * np.pi * 9 * x))
+    save("eraser.wav", felt * env)
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -946,6 +964,9 @@ def ensure():
         neonhum()
     if not (OUT / "slipstream.wav").exists():
         slipstream()
+    if not (OUT / "eraser.wav").exists():
+        chalkline()
+        eraser()
 
 
 if __name__ == "__main__":
