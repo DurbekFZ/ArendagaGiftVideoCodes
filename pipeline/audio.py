@@ -826,6 +826,17 @@ def depthswell():
     save("depthswell.wav", lowpass((water + sub) * env * np.minimum(1, x / 0.03), 1400))
 
 
+def canopy():
+    """A small parachute catching the air: a soft, low billow of cloth that swells once with a slow flutter and
+    settles, no snap, click or ring (about 0.8 s)."""
+    x = t(0.8)
+    noise = rng.standard_normal(len(x))
+    swell = np.minimum(1, x / 0.18) ** 1.6 * np.exp(-np.maximum(0, x - 0.2) * 4.5)
+    flutter = 1 + 0.25 * np.sin(2 * np.pi * (11 - 5 * x) * x)
+    cloth = (lowpass(noise, 1300) - lowpass(noise, 180)) * swell * flutter * 0.5
+    save("canopy.wav", lowpass(cloth * np.minimum(1, x / 0.03), 1600))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -980,6 +991,8 @@ def ensure():
         eraser()
     if not (OUT / "depthswell.wav").exists():
         depthswell()
+    if not (OUT / "canopy.wav").exists():
+        canopy()
 
 
 if __name__ == "__main__":

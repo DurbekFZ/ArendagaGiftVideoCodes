@@ -2550,3 +2550,47 @@ Shrift: Chakra Petch 700 (02c dan beri birinchi) + Manrope 800. Matn harakati: a
 D-minor (root 50), seed 7319, `bed_V20261206c`, ovoz 0,28. Tovush: yangi depthswell.wav (`pipeline/audio.py`, chuqur suv to‘lqini, jaranglamaydi)
 4 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: to‘q dengiz-ko‘k + amber, radar/sonar, Chakra Petch, skan chizig‘i va
 "qulf qavslari" ni darhol takrorlamang.
+
+## 2026-12-07 — V20261207a "Parashyut"
+
+**Tahlil (2026-12-07 05:18 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+06c "Radar" (Surge Board #19409, ovozsiz, ~15 soat) 149 ko‘rish / qamrov 125 / o‘tkazib yuborish 38,3% / o‘rtacha 6,5 s (19,7 s dan), 2 like —
+oxirgi haftadagi eng yaxshi ushlash va birinchi like'lar. U giftning paydo bo‘lishini kichik hikoyaga aylantirgan edi (ekran qidiradi, "topadi",
+taxta o‘z to‘lqinida sakraydi). Bu bitta post — qoida emas, faqat qayd. 05c "Raqamlar" 141 / 48% / 6,1 s; 06a "Doska" 121 / 52,9% / 5,6 s;
+04c "Tarkibi" 121 / 45% / 5,2 s. 05a "Neon" hamon 2 ko‘rish — tarqatilmagan, hech qanday solishtirishga kiritilmadi. Tarqatilgan har gift posti
+117–160 ko‘rishda; saqlash va ulashish yo‘q, izoh yo‘q, obunachi 5 (o‘zgarmagan). Ushlab turuvchi oilalar hamon Ice Cream, Vice Cream, Whip Cupcake,
+Surge Board (38–53%). Namuna kichik, xulosa zaif; mikro-sinov yo‘q. Ehtiyot chorasi: ovozsiz, lavha/vivyeska ko‘rinishi yo‘q. Navbat bo‘sh edi.
+
+**Gift tanlovi.** Surge Board oxirgi uchtadan ikkitasida bo‘lgani uchun boshqa oila. Ushlab turuvchi oilalardagi available nusxalardan eng uzoq
+ko‘rsatilmagani — **Whip Cupcake #40503** (oxirgi 02c; Holiday Drink, Vice Cream #48461 va #405492 hozir rented). Wasteland modeli 2,5%,
+Dark Green foni 1,2%, Rook belgisi 0,5%; kuniga 750 so‘m (katalogdan; chegirmalar 0/3/5/7%). **Gift sikli (60 fps, 180 kadr, 45 pozadan tekshirildi):**
+0–8 va 160–179 butun, tomoshabinga qaragan; 12–28 bunker eshigi ochiladi; 32–48 hammasi otilib ketadi; 52–60 bo‘sh kosa; 64–96 krem ko‘tariladi;
+100–156 bunker qayta quriladi. Videoda 0-pozada turadi va 46, 298, 446-kadrlarda to‘liq sikl bir marta o‘ynaydi (3 s). Muqovada 0-poza.
+
+**G‘oya.** Parashyut — havo orqali tushirish. Kunduzgi och shalfey-yashil osmon (#eef3e3 → #c4d5a8), qog‘oz bulutlar, o‘ng tepada xira quyosh nuri,
+pastda giftning Dark Green tonlaridagi to‘rt qatlam tepalik va o‘tlar. 0-kadr: chapda zaytun plashka "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga",
+"750 so‘m" (Unbounded 800, 750 mandarin 196 px); ostida mandarin-krem chiziqli parashyutda katta Whip Cupcake (quti 1020, x = 470) sekin tebranib
+tushadi, bulutlar va havo chiziqlari yuqoriga o‘tadi. 1,47 s da qo‘nadi: chang, o‘tlar silkinadi, parashyut gift ortida o‘ngga yiqilib so‘nadi,
+qo‘nishda giftning o‘z sikli o‘ynaydi (eshik ochiladi, hammasi otiladi, krem ko‘tarilib bunker qayta quriladi). Keyingi har krem karta (zaytun hoshiya)
+o‘z kichik parashyutida yuqoridan suzib tushadi, joyiga o‘rnashgach parashyut o‘ng tepaga uchib ketadi; karta har doim butun va to‘liq ko‘rinadi.
+4,5 s "WHIP CUPCAKE / Rook belgisi / atigi 0,5%"; 9,4 s "IJARA MUDDATI / 3–30 kun / Profilingizda turadi"; 14,3 s "Kuniga / 750 so‘m",
+15,4 s @ArendagaGiftBot (zaytun pill), 16,5 s "↑ Havola profilda". 19,9 s, ovozsiz.
+Birinchi renderda 0-kadrda parashyut "750" ustiga tushgan (mandarin ustida mandarin) — gift pastga, parashyut yassiroq, narx 210 → 196 px;
+parashyut yiqilishi "banan" shaklida edi — qisqartirildi; gift 940 → 1020 px ga kattalashtirildi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; B (6 so‘z) ~5,0–8,9 s (3,9 s); C (6 so‘z) ~9,9–13,8 s (3,9 s); narx ~14,8–19,9 s (5,1 s), bot 15,6 s dan,
+havola ~16,7–19,9 s (3,2 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 72–~960, y 236–~860 (o‘ng tugmalar ustunidan yuqorida);
+gift x ~180–720, kosa tubi y ≈ 1515. Sandbox renderida buzilgan Lottie kadri ko‘rinmadi.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 117–160 da qolishi kutiladi; o‘tkazib yuborish Whip Cupcake oilasidagi 41–45% atrofida yoki
+undan past bo‘lsa, och kunduzgi fon va "gift bilan voqea" ochilishi ushlashni buzmagan. Radar va Parashyut ikkalasi ham yaxshi ushlasa,
+"giftning paydo bo‘lishi — kichik hikoya" yo‘nalishi kuzatishga arziydi (hali qoida emas).
+
+**Tanlovlar (takrorlamaslik uchun).** Format: parashyutda tushirish, kartalar parashyutda suzib keladi (yangi). Tartib: matn chap ustunda
+(ochilishda osmonda, keyin krem kartada), gift pastda x = 470 tepalikda. Ko‘rinish: kunduzgi osmon, qog‘oz bulutlar, qatlamli tepaliklar,
+o‘tlar, chiziqli parashyutlar. Palitra: fon — shalfey-yashil (giftning Dark Green foni och va o‘z tonlarida); urg‘u — mandarin #e9692a (gift kremi,
+yashilga komplementar); neytral — krem #fff7e8 va zaytun siyoh #22301a / #3d5530; qo‘shimcha rang yo‘q (qizil faqat giftda). Shrift: Unbounded
+800/700 (gift videolarida 24a dan beri birinchi) + Manrope 800. Matn harakati: karta parashyutda tushib prujinadek o‘rnashadi, butunligicha so‘nadi.
+Musiqa: `calm`, 64 bpm, B♭-major (root 58), seed 6043, `bed_V20261207a`, ovoz 0,28. Tovush: yangi canopy.wav (`pipeline/audio.py`, parashyut
+gazlamasining yumshoq shamoli) 4 marta past, feltdrop.wav 1 marta (qo‘nish), silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: och
+shalfey-yashil + mandarin, parashyut/osmon/tepaliklar, Unbounded va "karta parashyutda" harakatini darhol takrorlamang.
