@@ -2183,5 +2183,29 @@
    "differs": "Format (radar qidiruvi, qulf qavslari — yangi), ko‘rinish (sonar ekrani, halqalar, aylanuvchi nur, chiroqchalar — yangi), palitra (giftning Silver Blue oilasi to‘q + amber), tartib (matn tepada markazda, gift aylana ekran ichida), shrift (Chakra Petch 700 — oxirgi beshtada yo‘q), matn harakati (skan chizig‘i bilan ochilish), musiqa (calm D-minor 60 bpm, seed 7319), tovush (yangi depthswell.wav), ovoz yo‘q"
   },
   "measured_at": "2026-12-07T05:30:35+00:00"
+ },
+ {
+  "name": "20261207-1032-V20261207a",
+  "published_at": "2026-12-07T05:35:30+00:00",
+  "style": "custom",
+  "hook": "V20261207a",
+  "gifts": [
+   "whipcupcake-40503"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.88,
+  "media_id": "18135393511828463",
+  "permalink": "https://www.instagram.com/reel/DgosKgOT18R/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261207a",
+  "concept": {
+   "title": "Parashyut",
+   "hook": "Birinchi kadr — och shalfey-yashil osmon, pastda qatlamli yashil tepaliklar; tepada zaytun plashka \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga\" va ulkan \"750 so‘m\" (Unbounded 800, 750 mandarin 210 px); ostida mandarin-krem chiziqli parashyutda osilib tushayotgan katta Whip Cupcake. 1,5 s da u yerga qo‘nadi, chang ko‘tariladi va qo‘nishda o‘z animatsiyasi o‘ynaydi: bunker eshigi ochilib hammasi otilib ketadi, krem qayta ko‘tariladi, bunker qayta quriladi",
+   "format": "Havo orqali tushirish hikoyasi: gift parashyutda qo‘nadi, keyin har matn kartasi o‘z kichik parashyutida suzib tushadi, joyiga o‘rnashgach parashyut uchib ketadi; to‘rt blok — narx, nodir belgi (Rook 0,5%), ijara muddati, narx va bot. Gift har yangi kartada o‘z siklini qayta o‘ynaydi",
+   "why": "30-noyabrdan beri har tarqatilgan gift posti 117–160 ko‘rishda, ushlashdan qat’i nazar; mikro-sinov yo‘q — yangi tomoshabin uchun eng yaxshi video. Kechagi Radar (eng yaxshi ushlash, 38,3%) giftning paydo bo‘lishini kichik hikoyaga aylantirgan edi — bu safar boshqa hikoya: gift osmondan tushadi va qo‘nishda portlab qayta quriladi. Ushlab turuvchi oiladan eng uzoq ko‘rsatilmagan available nusxa (Whip Cupcake #40503, oxirgi 2-dekabr). Ehtiyot chorasi sifatida ovozsiz va lavha ko‘rinishisiz.",
+   "differs": "Format (parashyutda tushirish, kartalar parashyutda suzib keladi — yangi), ko‘rinish (kunduzgi och osmon, qog‘oz bulutlar, qatlamli tepaliklar — oxirgi beshta to‘q yoki tekis plakat edi), palitra (shalfey-yashil + mandarin + krem), tartib (matn chap ustunda kartada, gift pastda tepalikda), shrift (Unbounded 800/700 — 24-noyabrdan beri gift videolarida yo‘q), matn harakati (karta parashyutda tushadi), musiqa (calm B♭-major 64 bpm, seed 6043), tovush (yangi canopy.wav), ovoz yo‘q"
+  }
  }
 ]
