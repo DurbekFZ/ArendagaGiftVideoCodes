@@ -2219,5 +2219,28 @@
    "differs": "Format (parashyutda tushirish, kartalar parashyutda suzib keladi — yangi), ko‘rinish (kunduzgi och osmon, qog‘oz bulutlar, qatlamli tepaliklar — oxirgi beshta to‘q yoki tekis plakat edi), palitra (shalfey-yashil + mandarin + krem), tartib (matn chap ustunda kartada, gift pastda tepalikda), shrift (Unbounded 800/700 — 24-noyabrdan beri gift videolarida yo‘q), matn harakati (karta parashyutda tushadi), musiqa (calm B♭-major 64 bpm, seed 6043), tovush (yangi canopy.wav), ovoz yo‘q"
   },
   "measured_at": "2026-12-07T07:35:09+00:00"
+ },
+ {
+  "name": "20261207-1236-V20261207b",
+  "published_at": "2026-12-07T07:39:26+00:00",
+  "style": "custom",
+  "hook": "V20261207b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.01,
+  "media_id": "18409017772205227",
+  "permalink": "https://www.instagram.com/reel/Dgo6WR0yybk/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261207b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Ekranda",
+   "hook": "0-kadr: qorong‘i xona, tepada proyektor ekrani va unda katta marketing/01 slaydi; ostida juda katta \"Tayyor taqdimot kerakmi?\" (Playfair Display 800, \"kerakmi?\" o‘rik rangli kursiv) va o‘rik plashkada \"Buyurtma qiling\". Sinov emas — oddiy, aniq taklif va katta slayd",
+   "format": "Taqdimot ko‘rsatilayotgan payt: slaydlar ekranda haqiqiy namoyishdagidek chapga surilib almashadi (marketing 01/02/03, suv 01/03, jahon 01/03), kichik o‘rik lazer nuqtasi faqat rasmlar ustida yuradi; ikki blok — \"Slaydlar matni bilan tayyor\", \"Botga kiring, narxlarni ko‘ring\"; oxirida krem kartada @TaqdimotKerakBot va \"Telegramda qidiring\"",
+   "why": "O‘n bir taqdimot postidan o‘ntasi birinchi 3 soniyada 80–94% tomoshabinni yo‘qotdi; hech bir ochilish turi bu sahifa auditoriyasini ushlamadi (ehtimol sahifa NFT sovg‘a qiziquvchilariga ko‘rsatiladi). Mikro-sinovlar to‘xtatildi: taqdimot kerak bo‘lgan talaba yoki o‘qituvchi uchun shunchaki aniq va chiroyli video — taklif va slayd 0-kadrda, slaydlar katta va o‘qiladigan, vaqt bosimi so‘zlari yo‘q",
+   "differs": "Format (proyektor ekranida namoyish, lazer nuqtasi — yangi), ko‘rinish (qorong‘i espresso xona, nur konusi, changlar, tinglovchilar siluetlari — yangi), palitra (espresso + o‘rik + krem, marketing dekasidan), shrift (Playfair Display 800 kursiv bilan — taqdimotda birinchi marta), dekalar birikmasi (marketing + suv + jahon — yangi), musiqa (calm, G♭-major, 62 bpm, seed 8317 — yangi kalit), tovush (yangi beam.wav)"
+  }
  }
 ]
