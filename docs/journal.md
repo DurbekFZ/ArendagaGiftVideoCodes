@@ -2594,3 +2594,42 @@ yashilga komplementar); neytral — krem #fff7e8 va zaytun siyoh #22301a / #3d55
 Musiqa: `calm`, 64 bpm, B♭-major (root 58), seed 6043, `bed_V20261207a`, ovoz 0,28. Tovush: yangi canopy.wav (`pipeline/audio.py`, parashyut
 gazlamasining yumshoq shamoli) 4 marta past, feltdrop.wav 1 marta (qo‘nish), silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: och
 shalfey-yashil + mandarin, parashyut/osmon/tepaliklar, Unbounded va "karta parashyutda" harakatini darhol takrorlamang.
+
+## 2026-12-07 — V20261207b "Ekranda" (@TaqdimotKerakBot, o‘n ikkinchi video)
+
+**Tahlil (dispetcher yangilagan o‘lchov; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** O‘n bitta post, 94–115 ko‘rish, qamrov 72–93.
+206b "Bir teginish" ("ertaga" + birinchi soniyadagi voqea) 94 ko‘rish / qamrov 73 / **o‘tkazib yuborish 91,7%** / o‘rtacha 1,8 s — o‘z qoidasi
+bo‘yicha (≥ 84%) sinov muvaffaqiyatsiz. 205b "Dushanbaga" 80,8% / 2,3 s; 203b "Guruh chati" 81,8% / 2,5 s; 204b "Qiyinmi?" 84,7% / 2,0 s;
+126b–201b 84,6–93,8%. Demak 202b "Ertaga" ning 72,4% i katta ehtimol bilan tasodif bo‘lgan. **Ochiq qayd: hozirgacha sinalgan hech bir ochilish
+(xizmat, slayd, vaziyat, muddat, harakat) bu sahifa auditoriyasini ushlamadi — o‘n bir postdan o‘ntasi birinchi 3 soniyada 80–94% ni yo‘qotdi.
+Ochilish mikro-sinovlari to‘xtatildi.** Taxmin (isbot emas): Instagram bu sahifani talabalarga emas, NFT sovg‘alariga qiziquvchilarga ko‘rsatadi;
+egasiga alohida sahifa ochish tavsiya qilingan, javob hali yo‘q. Izoh yo‘q; jami 3 ulashish, 2 saqlash, 4 like (11 postda); obunachi 5
+(o‘zgarmagan). Navbat bo‘sh edi. Bugungi maqsad — taqdimot kerak bo‘lgan talaba yoki o‘qituvchi uchun shunchaki aniq va chiroyli video,
+vaqt bosimi so‘zlarisiz ("ertaga", hafta kunlari yo‘q).
+
+**G‘oya.** Ekranda — taqdimot ko‘rsatilayotgan payt. Qorong‘i espresso xona (#2a1f19 → #1c1511 → #120d0a), devorda xira panel chiziqlari, ekran
+atrofida iliq o‘rik nur yoyilgan; pastdagi tinglovchilar siluetlari ortidagi linzadan ekranga nur konusi, nurda chang suzadi, nur sekin nafas
+oladi. Tepada tortma proyektor ekrani (qora hoshiya, tayoq, tutqich), slayd 940 px (y 280–809). 0-kadr: ekranda marketing/01, ostida
+"Tayyor / taqdimot / kerakmi?" (Playfair Display 800, 134 px, "kerakmi?" o‘rik kursiv), o‘rik plashkada "Buyurtma qiling" (Manrope 800).
+Slaydlar haqiqiy namoyishdagidek chapga surilib almashadi (14 kadr), almashishda nur bir lahza pasayadi: 2,2 s suv/01, 4,4 s marketing/02,
+6,8 s suv/03, 9,0 s jahon/01, 11,2 s jahon/03, 13,2 s marketing/03. Kichik o‘rik lazer nuqtasi faqat rasm va belgilar ustida yuradi
+(P ikonkalari, suv tomchisi, globus, vaqt chizig‘i nuqtalari), matn ustida emas; suv/03 da lazer yo‘q. 4,9 s "Slaydlar / matni bilan /
+tayyor"; 9,3 s "Botga kiring, / narxlarni / ko‘ring" (124 px, oxirgi qator o‘rik kursiv). Matn xira-aniq bo‘lib "yonadi" va xuddi shunday
+so‘nadi. 13,2 s krem kartada "@TaqdimotKerakBot" (Manrope 800, 70 px, @ to‘q o‘rik), 13,9 s "Telegramda / qidiring" (128 px). 19,0 s, ovozsiz.
+"haqiqiy" yo‘q; narx, muddat, tezlik, kafolat, "bepul", "Mavzuni botga yozing", "ertaga" yo‘q. Ekranda faqat namunalar, yangi slayd o‘ylab
+topilmagan. Birinchi renderda lazer suv/03 va marketing/03 da matn ustiga tushgan — nuqtalar rasmlarga ko‘chirildi, suv/03 da olib tashlandi.
+
+**O‘qish tezligi.** Ochilish (5 so‘z) 0–4,5 s; A (4 so‘z) ~5,2–8,7 s (3,5 s); B (4 so‘z) ~9,6–12,7 s (3,1 s); yakun ~13,3–19,0 s, "Telegramda
+qidiring" ~14,2–19,0 s (4,8 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 5 so‘z. Matn x 70–~870, y 900–~1465; ekran y 228–850.
+Sandbox renderida buzilgan kadr ko‘rinmadi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: proyektor ekranida namoyish, surilib almashuvchi slaydlar, lazer nuqtasi (yangi). Ko‘rinish:
+qorong‘i xona, nur konusi, chang, tinglovchilar siluetlari. Palitra: fon — espresso to‘q jigarrang (marketing dekasining yakuniy slaydi);
+urg‘u — o‘rik #f4a259 (dekaning och to‘q sariq P ikonkasi); neytral — krem #fbf3e6 (deka qog‘ozi) va espresso siyoh; qo‘shimcha rang yo‘q.
+Shrift: Playfair Display 800 + kursiv (taqdimotda birinchi marta) + Manrope 800. Matn harakati: xiralikdan aniqlanib yonish. Musiqa: `calm`,
+62 bpm, G♭-major (root 54, taqdimotda birinchi marta), seed 8317, `bed_V20261207b`, ovoz 0,28. Tovush: yangi `beam.wav` (`pipeline/audio.py`,
+proyektor nurining yumshoq nafasi, chertishsiz) 6 marta past, silk.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: marketing 01/02/03, suv 01/03,
+jahon 01/03. Keyingi taqdimot videosi uchun: qorong‘i xona + o‘rik, proyektor/nur, Playfair, lazerni takrorlamang.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 90–115 da, o‘tkazib yuborish 80–94% da qolishi kutiladi. Ulashish, saqlash yoki izoh
+bo‘lsa — talaba/o‘qituvchi uchun foydali bo‘lgani belgisi; egasi alohida sahifa haqida javob bermaguncha shu uslubda davom etish.

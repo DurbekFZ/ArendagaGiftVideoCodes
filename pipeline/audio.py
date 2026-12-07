@@ -837,6 +837,17 @@ def canopy():
     save("canopy.wav", lowpass(cloth * np.minimum(1, x / 0.03), 1600))
 
 
+def beam():
+    """A projector beam settling on a new slide: a very soft, low breath of warm air with a faint fan hum that fades,
+    no click, tick or ring (about 0.5 s)."""
+    x = t(0.5)
+    noise = rng.standard_normal(len(x))
+    swell = np.minimum(1, x / 0.08) ** 1.4 * np.exp(-np.maximum(0, x - 0.08) * 6)
+    air = (lowpass(noise, 900) - lowpass(noise, 140)) * swell * 0.45
+    hum = np.sin(2 * np.pi * 110 * x) * swell * 0.05
+    save("beam.wav", lowpass((air + hum) * np.minimum(1, x / 0.02), 1100))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -993,6 +1004,8 @@ def ensure():
         depthswell()
     if not (OUT / "canopy.wav").exists():
         canopy()
+    if not (OUT / "beam.wav").exists():
+        beam()
 
 
 if __name__ == "__main__":
