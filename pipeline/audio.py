@@ -848,6 +848,19 @@ def beam():
     save("beam.wav", lowpass((air + hum) * np.minimum(1, x / 0.02), 1100))
 
 
+def hinge():
+    """A little wooden calendar door swinging shut: a short, soft push of air through felt that ends in a muffled,
+    padded close, no creak, click, knock or ring (about 0.45 s)."""
+    x = t(0.45)
+    noise = rng.standard_normal(len(x))
+    swing = np.minimum(1, x / 0.12) ** 1.5 * np.exp(-np.maximum(0, x - 0.14) * 9)
+    air = (lowpass(noise, 1000) - lowpass(noise, 160)) * swing * 0.4
+    land = np.clip((x - 0.2) / 0.02, 0, 1) * np.exp(-np.maximum(0, x - 0.2) * 28)
+    close = np.sin(2 * np.pi * 92 * x) * land * 0.22
+    padded = lowpass(noise, 260) * land * 0.5
+    save("hinge.wav", lowpass((air + close + padded) * np.minimum(1, x / 0.02), 1000))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -1006,6 +1019,8 @@ def ensure():
         canopy()
     if not (OUT / "beam.wav").exists():
         beam()
+    if not (OUT / "hinge.wav").exists():
+        hinge()
 
 
 if __name__ == "__main__":

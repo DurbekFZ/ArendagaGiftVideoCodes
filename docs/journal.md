@@ -2633,3 +2633,47 @@ jahon 01/03. Keyingi taqdimot videosi uchun: qorong‘i xona + o‘rik, proyekto
 
 **Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 90–115 da, o‘tkazib yuborish 80–94% da qolishi kutiladi. Ulashish, saqlash yoki izoh
 bo‘lsa — talaba/o‘qituvchi uchun foydali bo‘lgani belgisi; egasi alohida sahifa haqida javob bermaguncha shu uslubda davom etish.
+
+## 2026-12-07 — V20261207c "Eshikchalar"
+
+**Tahlil (2026-12-07 ~14:20 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+07a "Parashyut" (Whip Cupcake #40503, ovozsiz, ~9 soat) 117 ko‘rish / qamrov 103 / o‘tkazib yuborish 50% / o‘rtacha 5,3 s — odatiy.
+06c "Radar" (Surge Board #19409) 159 / 38,2% / 6,7 s, 2 like — haftaning eng yaxshisi. Ikkalasi ham "giftning paydo bo‘lishi — kichik hikoya"
+edi: biri eng yaxshi, ikkinchisi o‘rtacha chiqdi — demak bu yo‘nalishda qoida yo‘q, faqat ikki nuqta. 05c 141 / 48%; 06a 121 / 52,9%;
+04c 121 / 45%. 05a "Neon" hamon 2 ko‘rish — tarqatilmagan, sababi noma’lum, solishtirishga kiritilmadi. Tarqatilgan har gift posti
+117–160 ko‘rishda; saqlash, ulashish va izoh yo‘q. Obunachi bugun 5 → 6 (bir haftadan ortiq vaqtda birinchi o‘zgarish, sababi noma’lum).
+Ushlab turuvchi oilalar hamon Ice Cream, Vice Cream, Whip Cupcake, Surge Board, Holiday Drink (38–53%). Namuna kichik, xulosa zaif;
+mikro-sinov yo‘q. Ehtiyot chorasi: ovozsiz, lavha/vivyeska ko‘rinishi yo‘q. Navbat bo‘sh edi.
+
+**Gift tanlovi.** Whip Cupcake bugun ertalab, Surge Board oxirgi to‘rtdan ikkitasida bo‘lgan; Holiday Drink #3492 rented. Ushlab turuvchi
+oilalardan eng uzoq (tarqatilgan holda) ko‘rsatilmagani — Vice Cream (oxirgi tarqatilgani 04a; 05a tarqatilmadi). **Vice Cream #405488**:
+Pine Cone modeli 3%, Rosewood foni 1,5%, Kudu Totem belgisi 0,4%; kuniga 750 so‘m (katalogdan, available; chegirmalar 0/3/5/7%).
+Gift sikli (04a dagi tekshiruv): 144–179 va 0–6 to‘la archa; 36 da krem otiladi; 144 dan qayta butun. Videoda 152–176 oralig‘ida sekin
+"nafas oladi", 0 va 440-kadrlarda 160 dan boshlab to‘liq sikl bir marta o‘ynaydi (otilish ~0,9 s da). Muqovada 160-poza.
+
+**G‘oya.** Eshikchalar — dekabr kalendari. Butun kadr raqamli kichik qog‘oz eshikchalar devori (rosewood), ba’zilari ochiq va ichida xira
+yalpiz nur; tepada va pastda yalpiz-krem chiroqchalar sekin miltillaydi. Yuqorida katta eshik ochiq, ichida krem karta; pastda ochiq eshikcha
+(o‘z eshigi chapga ochilgan) ichida tokchada katta Vice Cream (quti 1150, markaz 470,1210). 0-kadr: yalpiz plashka "TELEGRAM NFT SOVG‘A
+IJARASI", "Kuniga", "750 so‘m" (Fraunces 900, 750 yalpiz marker ustida 230 px). 0,9 s da krem otiladi (yalpiz-krem uchqunlar), archa qayta
+o‘sadi. Har almashinuvda yuqori eshik chap ilgakda yopiladi (9 kadr), bir lahza 1 / 2 / 3 raqami va yalpiz yulduz ko‘rinadi (7 kadr),
+yangi karta bilan ochiladi (10 kadr); eshik ochilganda gift sal sakraydi. 5,1 s "VICE CREAM / Kudu Totem belgisi / atigi 0,4%";
+9,9 s "IJARA MUDDATI / 3–30 kun / Profilingizda turadi"; 14,7 s "Kuniga / 750 so‘m" (gift siklini yana o‘ynaydi), 15,8 s @ArendagaGiftBot
+(siyoh pill), 17,0 s "↑ Havola profilda". 19,8 s, ovozsiz. Birinchi renderda yakuniy "Kuniga 750 so‘m" bitta qatorda kartadan chiqib
+"so‘" kesilgan edi — ikki qatorga bo‘lindi; kartalar mazmuni vertikal markazlandi (pastda bo‘sh joy qolmasin).
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; B (6 so‘z) ~5,1–9,1 s (3,9 s); C (6 so‘z) ~9,9–13,9 s (3,9 s); narx ~14,7–19,8 s (5,1 s),
+bot 15,8 s dan (4,0 s), havola 17,0 s dan (2,8 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Karta x 60–1020, y 236–826
+(o‘ng tugmalar ustunidan yuqorida); tokcha x 150–790, y 880–1570; gift x ~300–650. Sandbox renderida buzilgan Lottie kadri ko‘rinmadi.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 117–160 da qolishi kutiladi; o‘tkazib yuborish Vice Cream oilasidagi 43–50% da yoki
+pastroq bo‘lsa, iliq rosewood devor va "eshik ortida" almashuvi ushlashni buzmagan. Dekabr kayfiyati (archa, chiroqchalar) yaxshi ishlasa,
+mavsumiy ko‘rinishni boshqa oilada ham sinash mumkin.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: kalendar eshikchalari, yuqori eshik yopilib-ochilishi bilan almashuv, raqamli eshik (yangi).
+Tartib: matn tepadagi eshik ichida krem kartada (x 112), gift pastda ochiq eshikchada x = 470. Ko‘rinish: raqamli eshikchalar devori,
+chiroqchalar, ochiq tokcha-nisha. Palitra: fon — rosewood oilasi (#6a2f38 / #86444e / #4a1d25, giftning foni); urg‘u — yalpiz #97dcc3
+(rosewoodga komplementar, archaga yaqin); neytral — krem #fbf0e6 va vino siyoh #2c1015; qo‘shimcha rang yo‘q. Shrift: Fraunces 900/700
+(gift videolarida 10 postdan beri birinchi) + Manrope 800. Matn harakati: eshik ilgakda yopiladi/ochiladi, raqam marker bilan.
+Musiqa: `calm`, 72 bpm, A-major (root 57), seed 3907, `bed_V20261207c`, ovoz 0,28. Tovush: yangi hinge.wav (`pipeline/audio.py`, kigizli
+eshikning yumshoq yopilishi, g‘ichirlash va jaranglashsiz) 3 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun:
+rosewood + yalpiz, eshikchalar devori, Fraunces, eshik bilan almashuvni darhol takrorlamang.
