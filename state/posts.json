@@ -2254,5 +2254,29 @@
    "differs": "Format (proyektor ekranida namoyish, lazer nuqtasi — yangi), ko‘rinish (qorong‘i espresso xona, nur konusi, changlar, tinglovchilar siluetlari — yangi), palitra (espresso + o‘rik + krem, marketing dekasidan), shrift (Playfair Display 800 kursiv bilan — taqdimotda birinchi marta), dekalar birikmasi (marketing + suv + jahon — yangi), musiqa (calm, G♭-major, 62 bpm, seed 8317 — yangi kalit), tovush (yangi beam.wav)"
   },
   "measured_at": "2026-12-07T14:30:14+00:00"
+ },
+ {
+  "name": "20261207-1931-V20261207c",
+  "published_at": "2026-12-07T14:34:20+00:00",
+  "style": "custom",
+  "hook": "V20261207c",
+  "gifts": [
+   "vicecream-405488"
+  ],
+  "slot_hour": 19,
+  "seconds": 19.82,
+  "media_id": "18137421682775989",
+  "permalink": "https://www.instagram.com/reel/Dgpp1hZhiPF/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261207c",
+  "concept": {
+   "title": "Eshikchalar",
+   "hook": "Birinchi kadr — raqamli kichik qog‘oz eshikchalar devori (dekabr kalendari kabi), tepada yalpiz chiroqchalar; yuqoridagi katta eshik ochiq, ichidagi krem kartada yalpiz plashka \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga\" va ulkan \"750 so‘m\" (Fraunces 900, 750 yalpiz marker ustida 230 px); pastda ochiq eshikcha ichida katta Vice Cream (Pine Cone — kichik archa). 0,9 s da giftning o‘z animatsiyasi: krem otilib chiqadi, archa qayta o‘sadi",
+   "format": "Kalendar eshikchalari: har yangi matn \"keyingi eshik ortida\" — tepadagi eshik yopiladi (bir lahza 1, 2, 3 raqami ko‘rinadi) va yangi karta bilan qayta ochiladi; to‘rt karta — narx, nodir belgi (Kudu Totem 0,4%), ijara muddati, narx va bot. Gift boshida va narx bilan o‘z siklini o‘ynaydi",
+   "why": "Tarqatilgan har gift posti 117–160 ko‘rishda, ushlashdan qat’i nazar; mikro-sinov yo‘q — sahifani birinchi ko‘rayotgan odam uchun eng yaxshi video. Ushlab turuvchi oilalardan eng uzoq tarqatilgan holda ko‘rsatilmagani Vice Cream (oxirgi tarqatilgani 4-dekabr; 05a tarqatilmadi), nusxa #405488 available. Pine Cone modeli kichik archaga o‘xshaydi — dekabr kayfiyatiga mos, sanaga bog‘liq da’vosiz. Ovozsiz, lavha ko‘rinishisiz.",
+   "differs": "Format (kalendar eshikchalari, eshik yopilib-ochilishi bilan almashuv — yangi), ko‘rinish (raqamli eshikchalar devori, chiroqchalar, ochiq eshik-tokcha), palitra (rosewood devor + yalpiz + krem; oxirgi beshtada sage/mandarin, dengiz-ko‘k/amber, doska-yashil/pushti, lavanda/oltin), tartib (matn tepadagi eshik ichida kartada, gift pastdagi ochiq eshikchada x = 470), shrift (Fraunces 900/700 — gift videolarida 10 postdan beri yo‘q), matn harakati (eshik yopilib ochiladi), musiqa (calm A-major 72 bpm, seed 3907), tovush (yangi hinge.wav), ovoz yo‘q"
+  }
  }
 ]
