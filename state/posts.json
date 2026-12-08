@@ -2361,5 +2361,29 @@
    "differs": "Format (kanvasdagi slayd devori, kamera uzoqlashib-yaqinlashadi, tanlov ramkasi — yangi; oxirgi beshtada guruh chati, tarqatish, orbita, teginish-ochilish, proyektor), ko‘rinish (och tuman-firuza nuqtali kanvas, oq oyna, PVID halqasi; oxirgi beshtada lavanda, yalpiz, to‘q binafsha, o‘rmon yashili, espresso xona), palitra (tuman-firuza + PVID ko‘ki + to‘q firuza siyoh), shrift (Lilita One — taqdimotda birinchi marta), matn harakati (qatorlar ko‘tariladi, blok chapga ketadi), musiqa (calm D-minor 68 bpm, root 62, seed 8803), tovush (slipstream.wav kamera harakatida, hover.wav yakunda), ovoz yo‘q"
   },
   "measured_at": "2026-12-08T15:10:52+00:00"
+ },
+ {
+  "name": "20261208-2012-V20261208c",
+  "published_at": "2026-12-08T15:15:44+00:00",
+  "style": "custom",
+  "hook": "V20261208c",
+  "gifts": [
+   "holidaydrink-3492"
+  ],
+  "slot_hour": 20,
+  "seconds": 19.52,
+  "media_id": "18133807423923713",
+  "permalink": "https://www.instagram.com/reel/DgsTXQeKTQ7/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261208c",
+  "concept": {
+   "title": "To‘qima",
+   "hook": "Birinchi kadr — qo‘lda to‘qilgan karamel sviter fonida yengil qor, tepadan uzun firuza to‘qima sharf osilib turadi, unda krem yorliq \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga\" va karamel yamoq ustida ulkan \"750 so‘m\" (Fredoka 700). Pastda iliq karamel nurda, to‘qilgan dasturxoncha ustida katta Holiday Drink, kristallari yaltiraydi",
+   "format": "To‘qima sharf: har yangi xabar sharfning keyingi bo‘lagiga to‘qilgan; sharf bir uzunlikka yuqoriga tortiladi (qorparcha va romb naqshli fair-isle chiziq o‘tadi), sharf tebranib to‘xtaydi, gift sakraydi. Ketma-ket: narx → Caramel foni 1,2% → 3–30 kun profilingizda → narx va bot",
+   "why": "Tarqatilgan har gift posti 104–160 ko‘rishda, ushlashdan qat’i nazar; mikro-sinov yo‘q — sahifani birinchi ko‘rayotgan odam uchun eng yaxshi video. Ushlab turuvchi oilalardan Holiday Drink eng uzoq ko‘rsatilmagan (oxirgi 1-dekabr) va hozir available. Ovozsiz, lavha ko‘rinishisiz. Qishki, lekin diniy bayramga bog‘lanmagan ko‘rinish.",
+   "differs": "Format (to‘qima sharf yuqoriga tortiladi — yangi), ko‘rinish (to‘qilgan sviter va sharf, fair-isle naqsh, to‘qilgan dasturxoncha; oxirgi beshtada qog‘oz dengiz, eshikchalar devori, osmon/parashyut, sonar, doska), palitra (karamel jun + firuza + krem + shokolad; oxirgi beshtada muz-ko‘k/laym, rosewood/yalpiz, shalfey/mandarin, dengiz-ko‘k/amber, doska-yashil/pushti), tartib (matn sharfda x = 112, gift pastda x = 470), shrift (Fredoka 700/600 — gift videolarida 26-noyabrdan beri yo‘q), matn harakati (sharf bilan birga yuqoriga suriladi), musiqa (calm F-major 70 bpm, seed 4417), tovush (yangi yarn.wav), ovoz yo‘q"
+  }
  }
 ]
