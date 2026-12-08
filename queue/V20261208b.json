@@ -1,0 +1,23 @@
+{
+  "id": "V20261208b",
+  "slugs": [],
+  "caption": "Tayyor taqdimot buyurtma qiling 📊\n\nSlaydlar matni bilan yozilgan holda tayyorlanadi. Botga kiring, narxlarni ko‘ring va buyurtma bering.\n\nTelegramda qidiring: @TaqdimotKerakBot\n\n#taqdimot #prezentatsiya #slayd #talaba #oqituvchi #uzbekistan",
+  "hero_ms": 300,
+  "music": {
+    "name": "bed_V20261208b",
+    "style": "calm",
+    "bpm": 68,
+    "root": 62,
+    "scale": "minor",
+    "seconds": 21,
+    "seed": 8803
+  },
+  "concept": {
+    "product": "taqdimot",
+    "title": "Slayd devori",
+    "hook": "Birinchi kadr — oq oynada katta haqiqiy slayd (pvid/01, 900 px), ostida juda katta \"Tayyor / taqdimot\" (Lilita One 168 px, \"taqdimot\" ko‘k) va to‘q firuza plashkada \"Buyurtma qiling\". 1,1 s da kamera uzoqlashadi va 16 ta haqiqiy slayddan iborat butun devor ko‘rinadi — qolish uchun sabab",
+    "format": "Slayd devori: dizayn kanvasidagi to‘rt qator slayd (pvid 01/04–14, biznes 03/05, islom 01/09); ko‘k tanlov ramkasi bitta slaydga sakraydi, kamera unga uchib kiradi, keyin slayddan slaydga suriladi; yakunda yana butun devor, ostida bot kartasi",
+    "why": "O‘n ikki taqdimot postidan o‘n bittasi birinchi 3 soniyada 80–94% ni yo‘qotdi; ochilish mikro-sinovlari to‘xtatilgan. Bu sahifa olgan yagona signal — ulashish (128b, 129b, 207b) — va ularning umumiyligi bir nechta fan/dekani birdan ko‘rsatish edi. Shuning uchun butun deka devori: talaba yoki o‘qituvchi bir qarashda butun ishni ko‘radi, sinfdoshiga yuborishga arziydigan video. Eng kam ko‘rsatilgan pvid dekasi (07–11, 13, 14 birinchi marta) va biznes 03/05, islom 01/09.",
+    "differs": "Format (kanvasdagi slayd devori, kamera uzoqlashib-yaqinlashadi, tanlov ramkasi — yangi; oxirgi beshtada guruh chati, tarqatish, orbita, teginish-ochilish, proyektor), ko‘rinish (och tuman-firuza nuqtali kanvas, oq oyna, PVID halqasi; oxirgi beshtada lavanda, yalpiz, to‘q binafsha, o‘rmon yashili, espresso xona), palitra (tuman-firuza + PVID ko‘ki + to‘q firuza siyoh), shrift (Lilita One — taqdimotda birinchi marta), matn harakati (qatorlar ko‘tariladi, blok chapga ketadi), musiqa (calm D-minor 68 bpm, root 62, seed 8803), tovush (slipstream.wav kamera harakatida, hover.wav yakunda), ovoz yo‘q"
+  }
+}

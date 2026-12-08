@@ -2718,3 +2718,38 @@ qo‘shimcha rang yo‘q. Shrift: Rubik 800/900 + Manrope 800. Matn harakati: to
 68 bpm, E-major (root 52), seed 5281, `bed_V20261208a`, ovoz 0,28. Tovush: yangi paperwave.wav (`pipeline/audio.py`, qalin qog‘ozning
 yumshoq shitirlashi, chertishsiz) 3 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: qog‘oz kesma to‘lqinlar,
 muz-ko‘k + laym, Rubik, savol yorlig‘i va to‘lqin almashuvini darhol takrorlamang.
+
+## 2026-12-08 — V20261208b "Slayd devori" (@TaqdimotKerakBot, o‘n uchinchi video)
+
+**Tahlil (dispetcher yangilagan o‘lchov; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** O‘n ikki post, 101–115 ko‘rish, qamrov 72–93.
+207b "Ekranda" 110 / qamrov 92 / o‘tkazib yuborish 87,3% / o‘rtacha 1,8 s, 1 ulashish; 206b "Bir teginish" 105 / 91,6% / 1,8 s; 205b 80,8%;
+203b 81,8%; 204b 84,7%; 202b "Ertaga" 72,4% (katta ehtimol bilan tasodif); 126b–201b 84,6–93,8%. O‘n ikkidan o‘n biri birinchi 3 soniyada
+80–94% ni yo‘qotdi; ochilish mikro-sinovlari to‘xtatilgan (taxmin: sahifa talabalarga emas, NFT auditoriyasiga ko‘rsatilmoqda; alohida sahifa
+haqida egasidan javob yo‘q). Izoh yo‘q; like 4, saqlash 2 (203b, 204b); ulashish 128b "Uch olam" (2), 129b "Qaysi fandan?" (1), 207b "Ekranda"
+(1). Ulashilgan uchtasining umumiyligi — bir videoda bir nechta fan/deka ko‘rsatilgan; bu uch post, xulosa emas, yo‘nalish. Obunachi 6
+(o‘zgarmagan). Navbat bo‘sh edi.
+
+**G‘oya.** Slayd devori. Och tuman-firuza fon (#f1f6f5 → #d2e3df) nuqtali kanvas, burchaklarda sekin aylanuvchi PVID halqasi motivi (firuza
+tuslari + bitta ko‘k bo‘lak). Tepada oq yumaloq oyna (x 30–1050, y 226–850), ichida nuqtali kanvasda 4×4 haqiqiy slayd devori: pvid 01/04/05/06,
+07/08/09/10, 11/12/13/14, biznes 03/05, islom 01/09. 0-kadr: oynada pvid/01 (900 px), ostida "Tayyor / taqdimot" (Lilita One 168 px,
+"taqdimot" ko‘k), to‘q firuza plashkada "Buyurtma qiling". 1,1–2,1 s kamera uzoqlashib butun devorni ko‘rsatadi, 2,5 s ko‘k tanlov ramkasi
+(burchak tutqichlari bilan, slayd tashqarisida) pvid/06 ga sakraydi, kamera unga uchib kiradi; keyin surilib pvid/10, pvid/14, islom/01,
+biznes/05. 4,9 s "Har slaydi / matni bilan / yozilgan"; 9,3 s "Botga kiring, / narxlarni / ko‘ring" (138 px). 13,3 s kamera yana butun devorga
+uzoqlashadi, ostida to‘q firuza kartada "@TaqdimotKerakBot" (Manrope 800, 70 px, @ och ko‘k), 14,0 s "Telegramda / qidiring" (140 px). 19,0 s,
+ovozsiz. islom slaydlari o‘zgartirilmagan, ustida hech narsa yo‘q (ramka faqat slayd tashqarisida). pvid 02/03, biznes 03/05 dan boshqasi
+ishlatilmadi; "haqiqiy" yo‘q; narx, muddat, tezlik, kafolat, "bepul", "Mavzuni botga yozing", "ertaga" yo‘q. Birinchi renderda halqa
+bo‘laklarining yumaloq uchlari bir-biriga minib dog‘ hosil qilgan — tekis uchga o‘tkazildi.
+
+**O‘qish tezligi.** Ochilish (3 so‘z) 0–4,5 s; A (5 so‘z) ~5,4–8,7 s (3,3 s); B (4 so‘z) ~9,7–12,7 s (3,0 s); yakun ~13,4–19,0 s, "Telegramda
+qidiring" ~14,3–19,0 s (4,7 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 5 so‘z. Matn x 70–~800, y 935–~1425. Sandbox renderida buzilgan
+kadr ko‘rinmadi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: kanvasdagi slayd devori, kamera uzoqlashadi/yaqinlashadi/suriladi, ko‘k tanlov ramkasi (yangi).
+Ko‘rinish: och nuqtali kanvas, oq oyna, PVID halqasi. Palitra: fon — tuman-firuza (pvid slayd qog‘ozi); urg‘u — PVID ko‘ki #2f6fe0; neytral —
+to‘q firuza siyoh #0d353b va oq; qo‘shimcha rang yo‘q. Shrift: Lilita One (taqdimotda birinchi marta) + Manrope 800. Matn harakati: qatorlar
+pastdan prujinadek ko‘tariladi, blok chapga ketadi. Musiqa: `calm`, 68 bpm, D-minor (root 62), seed 8803, `bed_V20261208b`, ovoz 0,28.
+Tovush: slipstream.wav 7 marta juda past (kamera harakati), hover.wav 1 marta (yakun). Ovoz: yo‘q. Dekalar: pvid 01/04–14 (07–11, 13, 14
+birinchi marta), biznes 03/05, islom 01/09. Keyingi taqdimot videosi uchun: kanvas devori, tuman-firuza + ko‘k, Lilita One ni takrorlamang.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 100–115 da, o‘tkazib yuborish 80–94% da qolishi kutiladi. Ulashish yoki saqlash bo‘lsa —
+ko‘p slaydni birdan ko‘rsatish talaba/o‘qituvchi uchun foydali ekani belgisi.
