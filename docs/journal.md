@@ -2753,3 +2753,43 @@ birinchi marta), biznes 03/05, islom 01/09. Keyingi taqdimot videosi uchun: kanv
 
 **Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 100–115 da, o‘tkazib yuborish 80–94% da qolishi kutiladi. Ulashish yoki saqlash bo‘lsa —
 ko‘p slaydni birdan ko‘rsatish talaba/o‘qituvchi uchun foydali ekani belgisi.
+
+## 2026-12-08 — V20261208c "To‘qima"
+
+**Tahlil (2026-12-08 ~14:20 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+08a "Qog‘oz dengiz" (Surge Board #25384, ovozsiz, ~9 soat) 132 ko‘rish / qamrov 105 / o‘tkazib yuborish 48,6% / o‘rtacha 5,8 s, 1 like — odatiy-yaxshi.
+07c "Eshikchalar" 105 / 45,8% / 4,7 s; 07a "Parashyut" 117 / 50% / 5,3 s; 06c "Radar" 159 / 38,2% / 6,7 s, 2 like — hamon haftaning eng yaxshisi.
+05a "Neon" 2 ko‘rish — tarqatilmagan, sababi noma’lum, solishtirilmadi. Tarqatilgan har gift posti ~100–160 ko‘rishda, dizayndan qat’i nazar;
+saqlash, ulashish va izoh yo‘q. Obunachi 7 (bir hafta oldin 5, kecha 6) — kichik, lekin birinchi barqaror o‘sish; sababi noma’lum, bitta videoga
+bog‘lanmadi. Ushlab turuvchi oilalar hamon Ice Cream, Vice Cream, Whip Cupcake, Surge Board, Holiday Drink. Namuna kichik, xulosa zaif;
+mikro-sinov yo‘q. Ehtiyot chorasi: ovozsiz, lavha/vivyeska ko‘rinishi yo‘q. Navbat bo‘sh edi.
+
+**Gift tanlovi.** Surge Board ertalab, Vice Cream 07c, Whip Cupcake 07a, Ice Cream #62286/#192500 shu hafta ko‘rsatilgan. **Holiday Drink #3492**
+yana available va oxirgi marta 1-dekabrda (01a "Qish menyusi") ko‘rsatilgan — shu olindi. Caramel foni 1,2%; kuniga 750 so‘m (katalogdan,
+chegirmalar 0/3/5/7%). Model nomi (Crystal Shot) ekranda va izohda ishlatilmadi; Santa Hat belgisi ham (diniy bayramga bog‘lanmasin) — faqat
+Caramel foni. Ichimlik tasvirlanmadi, faqat katalog nomi. Gift sikli (01a tekshiruvi): 48–84 kadrda krujka buriladi; videoda butun vaqt 90↔126
+oralig‘ida ping-pong (to‘g‘ri qaraydi, kristallar yaltiraydi), muqovada 108. Birinchi renderda sikl boshidan o‘ynab, ~1,8 s da krujka burilgani
+ko‘ringan — ping-pongga o‘tkazildi. Popuk uchlari vafli naychalarga tegmasligi uchun popuk qisqartirildi, krujka 12 px pastga tushirildi.
+
+**G‘oya.** To‘qima — qishki to‘qilgan jun. Butun kadr karamel sviter to‘qimasi (stokinet ilmoqlar), pastda krem-firuza fair-isle chiziq, yengil qor,
+krujka ortida iliq karamel nur. Tepadan uzun firuza to‘qima sharf osilgan (x 64–1016, y ≤ 806, ostida popuklar); har xabar sharfning keyingi
+bo‘lagiga "to‘qilgan", sharf 18 kadrda bir uzunlikka yuqoriga tortiladi (krem-karamel qorparcha/romb fair-isle chiziq o‘tadi), keyin tebranib
+to‘xtaydi, krujka to‘qilgan dasturxonchada sakraydi. 0-kadr: krem yorliq "TELEGRAM NFT SOVG‘A IJARASI", "Kuniga", "750 so‘m" (Fredoka 700;
+750 tikilgan karamel yamoqda 236 px). 4,9 s "HOLIDAY DRINK" / "Caramel foni" / "atigi 1,2%"; 9,7 s "3 kundan / 30 kungacha" / "profilingizda turadi";
+14,1 s "Kuniga / 750 so‘m", 15,1 s @ArendagaGiftBot (shokolad pill, sharfda), 16,1 s "↑ Havola profilda" (krujka ostida). 19,5 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; A (7 so‘z) ~4,9–9,1 s (4,2 s); B (6 so‘z) ~9,7–13,5 s (3,8 s); narx ~14,1–19,5 s (5,4 s), bot 15,1 s dan
+(4,4 s), havola 16,1 s dan (3,4 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 112–~870, y 252–~760; gift x ~190–780,
+y ~870–1530; havola y 1462–~1535. Tortish paytida (0,6 s) matn butunligicha sharf bilan suriladi. Sandbox renderida buzilgan Lottie kadri ko‘rinmadi.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 100–160 da qolishi kutiladi; o‘tkazib yuborish Holiday Drink 01a dagi 49,6% atrofida yoki
+pastroq bo‘lsa, iliq to‘qima ko‘rinish ushlashni buzmagan. Obunachilar o‘sishi davom etadimi — kuzatish, lekin bitta videoga bog‘lamaslik.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: to‘qima sharf yuqoriga tortiladi, xabarlar sharf bo‘laklarida (yangi). Tartib: matn tepada sharfda
+x = 112, gift pastda x = 470 dasturxonchada; yakunda gift biroz kichrayadi, havola uning ostida. Ko‘rinish: to‘qilgan sviter va sharf, fair-isle naqsh,
+popuklar, to‘qilgan dasturxoncha, qor. Palitra: fon — karamel jun (#8d5221 / #b7742f / #c98a3e, giftning Caramel foni); urg‘u — firuza #156a6a
+(krujka, karamelga komplementar); neytral — krem #fff3df va shokolad siyoh #2a1408; yamoqlar och karamel #f2b24c. Shrift: Fredoka 700/600
+(gift videolarida 26-noyabrdan beri birinchi) + Manrope 800. Matn harakati: sharf bilan birga tortiladi, tebranib to‘xtaydi. Musiqa: `calm`, 70 bpm,
+F-major (root 53), seed 4417, `bed_V20261208c`, ovoz 0,28. Tovush: yangi yarn.wav (`pipeline/audio.py`, jun sharfning yumshoq sirpanishi,
+chertishsiz) 3 marta, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: karamel + firuza, to‘qima/sviter, Fredoka va "sharf tortiladi"
+almashuvini darhol takrorlamang.

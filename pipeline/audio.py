@@ -873,6 +873,18 @@ def paperwave():
     save("paperwave.wav", lowpass((paper + body) * np.minimum(1, x / 0.04), 1700))
 
 
+def yarn():
+    """A knitted wool scarf drawn down through the hands: a soft, woolly, muffled rub that swells and settles,
+    with a gentle fibrous texture, no click, snap, tone or ring (about 0.8 s)."""
+    x = t(0.8)
+    noise = rng.standard_normal(len(x))
+    swell = np.sin(np.pi * np.minimum(1, x / 0.8)) ** 1.8
+    nap = 1 + 0.22 * np.sin(2 * np.pi * (11 + 4 * x) * x)
+    wool = (lowpass(noise, 1100) - lowpass(noise, 180)) * swell * nap * 0.5
+    body = lowpass(noise, 240) * swell * 0.3
+    save("yarn.wav", lowpass((wool + body) * np.minimum(1, x / 0.05), 1300))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -1035,6 +1047,8 @@ def ensure():
         hinge()
     if not (OUT / "paperwave.wav").exists():
         paperwave()
+    if not (OUT / "yarn.wav").exists():
+        yarn()
 
 
 if __name__ == "__main__":
