@@ -2677,3 +2677,44 @@ chiroqchalar, ochiq tokcha-nisha. Palitra: fon — rosewood oilasi (#6a2f38 / #8
 Musiqa: `calm`, 72 bpm, A-major (root 57), seed 3907, `bed_V20261207c`, ovoz 0,28. Tovush: yangi hinge.wav (`pipeline/audio.py`, kigizli
 eshikning yumshoq yopilishi, g‘ichirlash va jaranglashsiz) 3 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun:
 rosewood + yalpiz, eshikchalar devori, Fraunces, eshik bilan almashuvni darhol takrorlamang.
+
+## 2026-12-08 — V20261208a "Qog‘oz dengiz"
+
+**Tahlil (2026-12-08 05:18 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+07c "Eshikchalar" (Vice Cream #405488, ovozsiz, ~15 soat) 104 ko‘rish / qamrov 94 / o‘tkazib yuborish 46,3% / o‘rtacha 4,6 s — odatiy,
+qamrovi biroz past. 07a "Parashyut" 117 / 50% / 5,3 s; 06c "Radar" (Surge Board #19409) 159 / 38,2% / 6,7 s, 2 like — hamon haftaning eng
+yaxshisi; 06a 121 / 52,9%; 05c 141 / 48%. 05a "Neon" 2 ko‘rish — tarqatilmagan, solishtirishga kiritilmadi. Tarqatilgan har gift posti
+104–160 ko‘rishda, dizayndan qat’i nazar; saqlash, ulashish va izoh yo‘q; obunachi 6 (o‘zgarmagan). Ushlab turuvchi oilalar hamon Ice Cream,
+Vice Cream, Whip Cupcake, Surge Board, Holiday Drink (38–53%). Namuna kichik, xulosa zaif; mikro-sinov yo‘q. Ehtiyot chorasi: ovozsiz,
+lavha/vivyeska ko‘rinishi yo‘q. Navbat bo‘sh edi.
+
+**Gift tanlovi.** Holiday Drink #3492, Ice Cream #211816 rented; Ice Cream #62286 (4-dek) va #192500 (6-dek) shu hafta ko‘rsatilgan.
+Ushlab turuvchi oilalarning available nusxalaridan eng uzoq ko‘rsatilmagani — **Surge Board #25384** (oxirgi 03c). Graffiti modeli 4%,
+Sapphire foni 1,2%, Tulip belgisi 0,4%; kuniga 850 so‘m (katalogdan). Gift sikli (03c dagi tekshiruv): 0–8 va 166–179 toza diagonal;
+10–36 sho‘ng‘ish, 44–70 bo‘yoq to‘lqini, 70–160 to‘lqinda. Videoda 2-pozada turadi (sekin tebranadi), 10, 128, 262, 386-kadrlarda to‘liq
+sikl bir marta o‘ynaydi. Muqovada 2-poza.
+
+**G‘oya.** Qog‘oz dengiz — qog‘ozdan kesilgan qishki dengiz. Och muz-ko‘k osmon (#f1f6fc → #c4d9ef), o‘ngda och laym qog‘oz quyosh,
+matn bilan dengiz oralig‘ida qog‘oz qor parchalari; pastda giftning Sapphire ko‘klaridagi besh qatlam qog‘oz to‘lqin (soyali, sekin
+chayqaladi), ularda katta Surge Board (quti 1060, markaz 470,1170). Format: savol–javob. 0-kadr: laym plashka "TELEGRAM NFT SOVG‘A
+IJARASI", "Kuniga", "850 so‘m" (Rubik 900, 850 laym qog‘oz bo‘yoq ustida 250 px). Har almashinuvda to‘rt ko‘k qog‘oz tasma butun kadrdan
+pastdan yuqoriga o‘tadi (qorong‘isi 3 kadr to‘liq yopadi), o‘tgach yangi karta turadi va taxta o‘z to‘lqinida sakraydi. 4,5 s "Qayerda
+turadi?" (qog‘oz savol yorlig‘i) / "Telegram / profilingizda" / laym "3–30 kun"; 8,9 s "Nodirmi?" / "Tulip belgisi" / "atigi 0,4%";
+13,1 s "Kuniga / 850 so‘m", 14,1 s @ArendagaGiftBot (siyoh pill), 15,0 s "↑ Havola profilda". 19,5 s, ovozsiz.
+Birinchi renderda to‘lqin juda sekin o‘tib, matnni ~1 s yashirgan va ochilish 3,8 s qolgan — to‘lqin tezlashtirildi (ROLL 13 → 10),
+almashinuvlar qayta joylandi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,0 s; A (6 so‘z) ~4,8–8,5 s (3,7 s); B (5 so‘z) ~9,3–12,7 s (3,4 s); yakun ~13,4–19,5 s (6,1 s),
+havola 15,0 s dan (4,5 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 84–~960, y 248–~810; gift x ~165–770, y ~860–1460.
+Sandbox renderida buzilgan Lottie kadri ko‘rinmadi.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 104–160 da qolishi kutiladi; o‘tkazib yuborish Surge Board oilasidagi 38–52% da
+bo‘lsa, och qog‘oz ko‘rinish va savol–javob ushlashni buzmagan.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: savol–javob, qog‘oz to‘lqin bilan almashuv (yangi). Tartib: matn chapda x = 84, gift pastda
+to‘lqinlarda x = 470. Ko‘rinish: qog‘oz kesma, qatlamli to‘lqinlar, qog‘oz qor parchalari, laym quyosh. Palitra: fon — muz-ko‘k osmon va
+Sapphire ko‘klari (#a9c9ea → #123f96); urg‘u — laym #c8ec3c (ko‘kka split-komplementar); neytral — qog‘oz oq #fdfcf7 va sapfir siyoh #0b2557;
+qo‘shimcha rang yo‘q. Shrift: Rubik 800/900 + Manrope 800. Matn harakati: to‘lqin o‘tgach karta pastdan joyiga o‘tiradi. Musiqa: `calm`,
+68 bpm, E-major (root 52), seed 5281, `bed_V20261208a`, ovoz 0,28. Tovush: yangi paperwave.wav (`pipeline/audio.py`, qalin qog‘ozning
+yumshoq shitirlashi, chertishsiz) 3 marta past, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: qog‘oz kesma to‘lqinlar,
+muz-ko‘k + laym, Rubik, savol yorlig‘i va to‘lqin almashuvini darhol takrorlamang.

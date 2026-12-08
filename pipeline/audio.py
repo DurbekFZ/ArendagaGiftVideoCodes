@@ -861,6 +861,18 @@ def hinge():
     save("hinge.wav", lowpass((air + close + padded) * np.minimum(1, x / 0.02), 1000))
 
 
+def paperwave():
+    """A paper wave rolling past: a soft, breathy rustle of thick paper that swells and recedes once, low and
+    rounded, no crackle, snap, click or ring (about 0.9 s)."""
+    x = t(0.9)
+    noise = rng.standard_normal(len(x))
+    swell = np.sin(np.pi * np.minimum(1, x / 0.9)) ** 2.2
+    grain = 1 + 0.18 * np.sin(2 * np.pi * (7 + 3 * x) * x)
+    paper = (lowpass(noise, 1500) - lowpass(noise, 220)) * swell * grain * 0.5
+    body = lowpass(noise, 300) * swell * 0.35
+    save("paperwave.wav", lowpass((paper + body) * np.minimum(1, x / 0.04), 1700))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -1021,6 +1033,8 @@ def ensure():
         beam()
     if not (OUT / "hinge.wav").exists():
         hinge()
+    if not (OUT / "paperwave.wav").exists():
+        paperwave()
 
 
 if __name__ == "__main__":
