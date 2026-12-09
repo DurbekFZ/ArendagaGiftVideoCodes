@@ -2793,3 +2793,46 @@ popuklar, to‘qilgan dasturxoncha, qor. Palitra: fon — karamel jun (#8d5221 /
 F-major (root 53), seed 4417, `bed_V20261208c`, ovoz 0,28. Tovush: yangi yarn.wav (`pipeline/audio.py`, jun sharfning yumshoq sirpanishi,
 chertishsiz) 3 marta, silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: karamel + firuza, to‘qima/sviter, Fredoka va "sharf tortiladi"
 almashuvini darhol takrorlamang.
+
+## 2026-12-09 — V20261209a "Muz ichida"
+
+**Tahlil (2026-12-09 05:18 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+08c "To‘qima" (Holiday Drink #3492, ovozsiz, ~14 soat) 129 ko‘rish / qamrov 103 / o‘tkazib yuborish 61,7% / o‘rtacha 4,1 s, 1 like — so‘nggi
+postlardan (45–50%) zaifroq ushlash. Holiday Drink ning oldingi posti 01a ham 50% atrofida edi: ikki postda bu oila endi "ushlab turuvchi" emas,
+o‘rtacha ko‘rinadi (zaif dalil). 08a "Qog‘oz dengiz" (Surge Board) 132 / 48,6% / 5,8 s, 1 like; 07c "Eshikchalar" (Vice Cream) 106 / 46,4% / 4,7 s;
+07a "Parashyut" 117 / 50% / 5,3 s; 06c "Radar" (Surge Board) 159 / 38,2% / 6,7 s, 2 like — hamon o‘n kunning eng yaxshisi. 05a "Neon" 2 ko‘rish,
+tarqatilmagan, sababi noma’lum — solishtirilmadi. Tarqatilgan har gift posti ~100–160 ko‘rishda; saqlash, ulashish, izoh yo‘q. Obunachi 7
+(kechadan o‘zgarmagan). Eng yaxshi ushlaganlar muzqaymoq/shirinlik va Surge Board (38–46%); eng yomonlari Candy Cane, Holiday Drink 08c, Moon Pendant
+(61–69%). Namuna kichik, xulosa zaif; mikro-sinov yo‘q. Ehtiyot chorasi: ovozsiz, lavha/vivyeska ko‘rinishi yo‘q. Navbat bo‘sh edi.
+
+**Gift tanlovi.** Ice Cream 6-dekabrdan beri ko‘rsatilmagan; available nusxalardan eng uzoq ko‘rsatilmagani — **Ice Cream #62286** (oxirgi 04c
+"Tarkibi"). Choco Almond modeli 3%, Shamrock Green foni 1,5%, Cash belgisi 0,7%; kuniga 750 so‘m (katalogdan, chegirmalar 0/3/5/7%). Lottie
+4-kadrda ushlanadi (butun, diagonal, tomoshabinga qaragan); 298–384 video kadrlarida (model plitasi) o‘z siklini bir marta o‘ynaydi (tishlamlar,
+keyin yana butun). Muqovada 4-poza.
+
+**G‘oya.** Muz ichida. Qishki tun giftning shamrock-yashilida (#2c6e43 → #0b2a19), qor yog‘adi, ikki katta xira qorparcha sekin aylanadi,
+pastda qor uyumi, gift ortida Shamrock Green nur. 0-kadr: tepada muz plita (x 60–1020, y 236–826), malina pill "TELEGRAM NFT SOVG‘A IJARASI",
+"Kuniga", malina "750" (250 px) + "so‘m" (Space Grotesk 700). Pastda katta Ice Cream (quti 1110, markaz 430,1196) shaffof muz bo‘lagi ichida;
+0,5 va 1,2 s da muz yoriladi (oq yoriq chiziqlari, titraydi), 1,8 s da parchalanadi, muzqaymoq sakrab ozod bo‘ladi. Har almashinuvda plita
+yoriladi, so‘zlar 4 kadrda so‘nadi (yarim so‘z qolmaydi), plita uchburchak parchalarga bo‘linib uchadi, tepadan yangi plita prujinadek tushadi.
+4,6 s "QAYERDA TURADI?" / "Telegram / profilingizda" / malina "3–30 kun"; 9,2 s "ICE CREAM #62286" / "Choco Almond / modeli" / "atigi 3%";
+13,4 s "Kuniga / 750 so‘m", 14,3 s @ArendagaGiftBot (shokolad pill, plitada), 15,4 s "↑ Havola profilda" (gift ostida; gift kichrayib ko‘tariladi).
+19,6 s, ovozsiz.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,3 s; A (6 so‘z) ~5,0–8,9 s (3,9 s); B (5 so‘z) ~9,7–13,0 s (3,3 s); narx ~13,8–19,6 s (5,8 s), bot
+14,3 s dan (5,3 s), havola 15,4 s dan (4,2 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 112–~900, y 286–~790; gift x ~210–760,
+y ~840–1530; havola y 1452–~1530. Birinchi renderda gift kichik edi (quti 1000 → 1110), yakunda havola pilli tayoqcha uchiga tegib turardi (gift
+0,82 ga kichrayib 30 px ko‘tariladi), muqovada parchalar giftni xiralashtirgan (uzoqroq va xiraroq qilindi). Sandbox renderida buzilgan
+Lottie kadri ko‘rinmadi.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 100–160 da qolishi kutiladi; o‘tkazib yuborish Ice Cream oilasidagi 40–53% da bo‘lsa,
+birinchi 2 soniyadagi "muz yoriladi" voqeasi ushlashni buzmagan; 40% dan past bo‘lsa — gift bilan erta voqea foydali degan zaif belgi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: muz bo‘lagi yorilib gift ozod bo‘ladi, xabarlar muz plitalarda, plita sinib yangisi tushadi (yangi).
+Tartib: matn tepada plitada x = 112, gift pastda x ≈ 480. Ko‘rinish: qishki tun, qor, shaffof muz, uchburchak parchalar, qorparcha, qor uyumi.
+Palitra: fon — to‘q shamrock-yashil (giftning Shamrock Green foni); urg‘u — malina #ff4d7d (yashilga komplementar); neytral — muz oqi
+#f5fcf7 / #d6eddf va shokolad siyoh #21130b; qo‘shimcha rang yo‘q. Shrift: Space Grotesk 700 (gift videolarida birinchi marta) + Manrope 800.
+Matn harakati: plita yoriladi va sinadi, yangisi tepadan tushadi. Musiqa: `calm`, 64 bpm, Ab-major (root 56), seed 6203, `bed_V20261209a`,
+ovoz 0,28. Tovush: yangi iceslab.wav (`pipeline/audio.py`, siqilgan qor-muzning bo‘g‘iq sinishi, chertish va jaranglashsiz) 4 marta past,
+silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: muz/parchalar, to‘q yashil + malina, Space Grotesk, "plita sinadi" almashuvini
+darhol takrorlamang.

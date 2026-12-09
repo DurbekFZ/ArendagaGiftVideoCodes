@@ -885,6 +885,19 @@ def yarn():
     save("yarn.wav", lowpass((wool + body) * np.minimum(1, x / 0.05), 1300))
 
 
+def iceslab():
+    """A slab of packed snow-ice breaking: a short, muffled crunch with a soft, low body that settles quickly,
+    rounded and dull, no high crackle, snap, click, tone or ring (about 0.5 s)."""
+    x = t(0.5)
+    noise = rng.standard_normal(len(x))
+    hit = np.minimum(1, x / 0.012) * np.exp(-x * 13)
+    grain = 0.7 + 0.3 * (lowpass(rng.random(len(x)), 120) > 0.5)
+    crunch = (lowpass(noise, 1400) - lowpass(noise, 240)) * hit * grain * 0.5
+    body = lowpass(noise, 200) * hit * 0.55
+    thump = np.sin(2 * np.pi * np.cumsum(80 + 40 * np.exp(-x * 30)) / SR) * np.exp(-x * 16) * 0.2
+    save("iceslab.wav", lowpass((crunch + body + thump) * np.minimum(1, x / 0.01), 1500))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -1049,6 +1062,8 @@ def ensure():
         paperwave()
     if not (OUT / "yarn.wav").exists():
         yarn()
+    if not (OUT / "iceslab.wav").exists():
+        iceslab()
 
 
 if __name__ == "__main__":

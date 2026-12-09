@@ -1,0 +1,24 @@
+{
+  "id": "V20261209a",
+  "slugs": [
+    "icecream-62286"
+  ],
+  "caption": "Ice Cream — Telegram NFT sovg‘a, ijaraga 🍫❄️\n\nKuniga 750 so‘m. Telegram profilingizda 3 kundan 30 kungacha turadi.\nChoco Almond modeli — atigi 3%.\n\nIjaraga olish: @ArendagaGiftBot — havola profilda.\n\n#telegram #nft #telegramgifts #nftsovga #ijara #uzbekistan",
+  "hero_ms": 300,
+  "music": {
+    "name": "bed_V20261209a",
+    "style": "calm",
+    "bpm": 64,
+    "root": 56,
+    "scale": "major",
+    "seconds": 21,
+    "seed": 6203
+  },
+  "concept": {
+    "title": "Muz ichida",
+    "hook": "Birinchi kadr — shamrock-yashil qishki tunda qor yog‘adi; tepada muz plitada malina yorliq \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga\" va ulkan malina \"750 so‘m\" (Space Grotesk 700). Pastda katta Ice Cream shaffof muz bo‘lagi ichida muzlab turibdi; 0,5 va 1,2 s da muz yoriladi, 1,8 s da parchalanib, muzqaymoq ozod bo‘ladi",
+    "format": "Muz plitalar: har xabar muz plitada yozilgan; almashishda plita yoriladi, so‘zlar so‘nadi, plita parchalarga bo‘linib uchadi, tepadan yangi plita tushadi. Ketma-ket: narx → qayerda turadi (Telegram profilingizda, 3–30 kun) → Choco Almond modeli atigi 3% (gift o‘z siklini bir marta o‘ynaydi) → narx, bot, havola",
+    "why": "Tarqatilgan har gift posti ~100–160 ko‘rishda, ushlashdan qat’i nazar; mikro-sinov yo‘q — sahifani birinchi ko‘rayotgan odam uchun eng yaxshi video. Ice Cream 6-dekabrdan beri ko‘rsatilmagan; #62286 nusxasi eng uzoq (4-dekabr) va available. Birinchi ikki soniyada gift bilan nimadir bo‘lishi (muz yorilib sinadi) — qolish sababi. Ovozsiz, lavha ko‘rinishisiz, qishki, diniy bayramsiz.",
+    "differs": "Format (muz bo‘lagi va muz plitalar sinadi — yangi), ko‘rinish (qishki tun, qor, shaffof muz, parchalar; oxirgi beshtada to‘qima sharf, qog‘oz dengiz, eshikchalar, parashyut, sonar), palitra (to‘q shamrock-yashil + muz oqi + malina + shokolad siyoh; oxirgi beshtada karamel/firuza, muz-ko‘k/laym, rosewood/yalpiz, shalfey/mandarin, dengiz-ko‘k/amber), shrift (Space Grotesk 700 — gift videolarida birinchi marta), matn harakati (plita yorilib sinadi, yangisi tepadan tushadi), musiqa (calm Ab-major 64 bpm, seed 6203), tovush (yangi iceslab.wav), ovoz yo‘q"
+  }
+}
