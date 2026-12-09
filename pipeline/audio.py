@@ -898,6 +898,20 @@ def iceslab():
     save("iceslab.wav", lowpass((crunch + body + thump) * np.minimum(1, x / 0.01), 1500))
 
 
+def rookslide():
+    """A felt-based chess piece pushed across a wooden board and set down: a short, soft felt hush that swells,
+    then a muffled, rounded wooden thock with no click, snap, tone or ring (about 0.7 s)."""
+    x = t(0.7)
+    noise = rng.standard_normal(len(x))
+    push = np.sin(np.pi * np.clip(x / 0.42, 0, 1)) ** 1.6 * (x < 0.42)
+    hush = (lowpass(noise, 900) - lowpass(noise, 160)) * push * 0.45
+    k = np.clip(x - 0.4, 0, None)
+    hit = (x >= 0.4) * np.minimum(1, k / 0.008) * np.exp(-k * 22)
+    thock = np.sin(2 * np.pi * np.cumsum(120 + 70 * np.exp(-k * 40)) / SR) * hit * 0.8
+    wood = lowpass(noise, 700) * hit * 0.35
+    save("rookslide.wav", lowpass((hush + thock + wood) * np.minimum(1, x / 0.03), 1400))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -1064,6 +1078,8 @@ def ensure():
         yarn()
     if not (OUT / "iceslab.wav").exists():
         iceslab()
+    if not (OUT / "rookslide.wav").exists():
+        rookslide()
 
 
 if __name__ == "__main__":

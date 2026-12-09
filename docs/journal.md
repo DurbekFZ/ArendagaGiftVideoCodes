@@ -2880,3 +2880,47 @@ videosi uchun: lentalar, tun-ko‘k + oltin, Bricolage ni takrorlamang.
 
 **Nimani kuzatish kerak.** Mezon yuqorida: ≤ 80% va ≥ 3 s — "ko‘p slayd birdan" qo‘llab-quvvatlanadi; ≥ 85% — 208b tasodif. Ulashish
 yoki saqlash bo‘lsa — qo‘shimcha belgi.
+
+## 2026-12-09 — V20261209c "Rook yurishi"
+
+**Tahlil (2026-12-09 ~14:20 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; `metrics_error` yo‘q).**
+09a "Muz ichida" (Ice Cream #62286, ~9 soat) 125 ko‘rish / o‘tkazib yuborish 41,4% / o‘rtacha 5,2 s, 1 ulashish — o‘n kunning ikkinchi eng
+yaxshi ushlashi, 06c "Radar" (159 / 38,2% / 6,7 s) dan keyin. 08c "To‘qima" (Holiday Drink) 142 / 60,9% / 4,6 s; 08a "Qog‘oz dengiz" (Surge Board)
+132 / 48,6% / 5,8 s; 07c "Eshikchalar" (Vice Cream) 106 / 46,4%; 07a "Parashyut" (Whip Cupcake) 117 / 50% / 5,3 s. "Birinchi ikki soniyada gift
+bilan voqea": ikki yaxshi (Radar, Muz ichida) va bir oddiy (Parashyut) natija — ishora, qoida emas. Yangi kuzatuv (zaif): 28-noyabrdan beri
+kechki (19–20) gift postlari o‘rtacha ~44% o‘tkazib yuborishda (38–48%, 08c 60,9% istisno), ertalabkilar (10) ~53% (41–69%) — slot ta’siri
+bo‘lishi mumkin, lekin oila va g‘oya ham farq qiladi; xulosa chiqarilmadi. 05a "Neon" hamon 2 ko‘rish, tarqatilmagan — solishtirilmadi.
+Tarqatilgan har gift posti ~100–160 ko‘rishda; saqlash va izoh yo‘q. Obunachi 7 (o‘zgarmagan). Navbat bo‘sh edi.
+
+**Gift tanlovi.** To‘rt ushlab turuvchi oiladan eng uzoq ko‘rsatilmagani — **Whip Cupcake #40503** (oxirgi 07a). Wasteland modeli 2,5%, Dark Green
+foni 1,2%, Rook belgisi 0,5%; kuniga 750 so‘m (katalogdan, available; chegirmalar 0/3/5/7%). Gift 0-pozada turadi (butun, tomoshabinga qaragan),
+o‘z siklini 28 va 296-kadrlarda bir martadan o‘ynaydi (07a tekshiruvi bo‘yicha); muqovada 0-poza. Yangi oilalar (Instant Ramen, Xmas Stocking)
+olinmadi: Stocking diniy bayramga bog‘lanadi, Ramen haqida ma’lumot yo‘q.
+
+**G‘oya.** Rook yurishi — giftning Rook belgisi shaxmat donasi. Tungi shaxmat klubi: to‘q o‘rmon-yashil movut, chiroq nuri, chang zarralari, pastda
+perspektivadagi katta doska (fil suyagi #cfc4a6 va yashil #3c5634 kataklar), uzoqda movutga singib ketadi. 0-kadr: tepada oltin yorliq
+"TELEGRAM NFT SOVG‘A IJARASI", "Kuniga", oltin "750" (230 px) + "so‘m" (Bodoni Moda 900/700). Pastda katta Whip Cupcake bir katak orqada, oldidagi
+katak oltin bilan belgilangan va pulslaydi, unda fil suyagi rangli tekis piyoda turibdi. 0,4 s da kekscha rookdek to‘g‘ri chiziqda oldinga
+sirpanadi (tezlik chiziqlari), 0,5 s da piyodani urib doskadan chiqaradi (aylanib chapga uchadi), 0,9 s da yog‘och taqillashi bilan to‘xtaydi,
+oltin halqa doska bo‘ylab tarqaladi, gift o‘z siklini o‘ynaydi. Har matn bloki rookdek: chapdan to‘g‘ri chiziqda kirib keskin to‘xtaydi, o‘ngga
+chiqib ketadi. 4,7 s "WHIP CUPCAKE" / oltin rook belgisi + "Rook belgisi" / "atigi 0,5%"; 9,4 s "IJARA MUDDATI" / "3–30 kun" / "Profilingizda
+turadi"; 14,1 s "Kuniga / 750 so‘m", 15,2 s @ArendagaGiftBot (fil suyagi pill), 16,3 s "↑ Havola profilda" (oltin). 19,7 s, ovozsiz.
+Birinchi renderda piyoda kichik edi va kekscha uni "yutib" yuborayotgandek ko‘rindi — piyoda 1,3 baravar kattalashtirildi, urilish 20 → 15-kadrga
+oldinga surildi; bot va havola bir soniyadan yaqin kelmasligi uchun 456/488-kadrlarga, video 19,7 s ga uzaytirildi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,1 s; A (6 so‘z) ~5,0–8,8 s (3,8 s); B (6 so‘z) ~9,7–13,5 s (3,8 s); narx ~14,5–19,7 s (5,2 s), bot 15,5 s dan
+(4,2 s), havola 16,6 s dan (3,1 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 72–~810, y 250–~720; gift x ~200–740,
+y ~860–1456; o‘ng tugmalar ustuni va pastki 380 px da faqat doska. Sandbox renderida buzilgan Lottie kadri ko‘rinmadi.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 100–160 da qolishi kutiladi; o‘tkazib yuborish Whip Cupcake oilasidagi 41–50% da yoki past
+bo‘lsa, to‘q fon va "gift yurish qiladi" ochilishi ushlashni buzmagan; 40% dan past bo‘lsa — erta voqea yo‘nalishiga yana bir zaif belgi.
+Kechki slotda chiqsa, slot farqini ham hisobga oling.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: shaxmat yurishi, gift piyodani oladi, matn bloklari rookdek to‘g‘ri chiziqda yuradi (yangi).
+Tartib: matn tepada x = 72, gift pastda x = 470 perspektivadagi doskada. Ko‘rinish: tungi shaxmat klubi, movut, chiroq nuri, chang, perspektivali
+katakli doska, tekis piyoda. Palitra: fon — to‘q o‘rmon-yashil movut (#24402b/#18301f/#0e1f14, giftning Dark Green foni); urg‘u — guruch-oltin
+#f0b545; neytral — fil suyagi #f7f0de / #cfc4a6 va yashil-qora siyoh #0f1d13; qo‘shimcha rang yo‘q. Shrift: Bodoni Moda 900/700 (gift videolarida
+18d dan beri birinchi) + Manrope 800. Matn harakati: chapdan to‘g‘ri chiziqda kirib keskin to‘xtash, o‘ngga chiqish. Musiqa: `calm`, 62 bpm,
+Eb-major (root 51), seed 5281, `bed_V20261209c`, ovoz 0,28. Tovush: yangi rookslide.wav (`pipeline/audio.py`, movut ostli donaning yog‘och doskada
+sirpanishi va bo‘g‘iq taqillashi, chertish va jaranglashsiz) 1 marta, silk.wav 4 marta past (bloklar, bot). Ovoz: yo‘q. Keyingi video uchun:
+shaxmat/doska, to‘q yashil + oltin, Bodoni, "rookdek kirish" harakatini darhol takrorlamang.
