@@ -2433,5 +2433,28 @@
    "differs": "Format (muz bo‘lagi va muz plitalar sinadi — yangi), ko‘rinish (qishki tun, qor, shaffof muz, parchalar; oxirgi beshtada to‘qima sharf, qog‘oz dengiz, eshikchalar, parashyut, sonar), palitra (to‘q shamrock-yashil + muz oqi + malina + shokolad siyoh; oxirgi beshtada karamel/firuza, muz-ko‘k/laym, rosewood/yalpiz, shalfey/mandarin, dengiz-ko‘k/amber), shrift (Space Grotesk 700 — gift videolarida birinchi marta), matn harakati (plita yorilib sinadi, yangisi tepadan tushadi), musiqa (calm Ab-major 64 bpm, seed 6203), tovush (yangi iceslab.wav), ovoz yo‘q"
   },
   "measured_at": "2026-12-09T07:27:56+00:00"
+ },
+ {
+  "name": "20261209-1229-V20261209b",
+  "published_at": "2026-12-09T07:32:02+00:00",
+  "style": "custom",
+  "hook": "V20261209b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.52,
+  "media_id": "17938649445144672",
+  "permalink": "https://www.instagram.com/reel/DguDFioMfqy/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261209b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Slayd lentalari",
+   "hook": "Birinchi kadrdanoq tun-ko‘k fonda to‘rtta qiya lentada ko‘plab haqiqiy slaydlar suzadi, oltin tanlov ramkasi bittasida turibdi; ostida juda katta \"Taqdimot / buyurtma / qiling\" (Bricolage Grotesque 800, \"Taqdimot\" oltin). 0,9 s da ramka slaydni lentadan ko‘tarib, to‘g‘rilab, katta o‘qiladigan qilib ushlaydi — qolish uchun sabab",
+   "format": "Slayd lentalari: qarama-qarshi yo‘nalishda suzuvchi to‘rt qiya lenta (36 slayd, olti deka); oltin ramka lentalar bo‘ylab yurib, beshta slaydni navbat bilan ko‘tarib ko‘rsatadi (suv/02, jahon/03, atom/02, healthy/03, marketing/01), har birini joyiga qaytaradi; oxirgisi yakunda tepada qoladi",
+   "why": "Dispetcher topshirig‘i: 208b \"Slayd devori\" (ko‘p slayd birdan) 77,2% yo‘qotish va 3,8 s o‘rtacha tomosha bilan 7b \"Ertaga\" dan keyingi eng yaxshi natija berdi, lekin bitta post — xulosa emas. Bugun shu yo‘nalishni boshqa video bilan bir marta qayta sinash: boshqa dekalar, joylashuv, palitra, shrift va musiqa. Mezon: ≤ 80% va ≥ 3 s — qo‘llab-quvvatlanadi; ≥ 85% — kechagi tasodif.",
+   "differs": "Format (qiya harakatlanuvchi lentalar va slaydni lentadan ko‘tarish — yangi; 208b da tekis 4×4 devor va kamera), ko‘rinish (tun-ko‘k, oltin chang, lenta izlari; 208b och tuman-firuza kanvas), palitra (tun-ko‘k + oltin + iliq oq), shrift (Bricolage Grotesque 800 — taqdimotda birinchi marta), matn harakati (qatorlar kichikdan kattalashib paydo bo‘ladi, pastga cho‘kib ketadi), musiqa (calm C-major 72 bpm, root 60, seed 9137), tovush (lift.wav ko‘tarishlarda), ovoz yo‘q, dekalar (suv, jahon, atom, healthy, quyosh, marketing; 208b da pvid, biznes, islom)"
+  }
  }
 ]
