@@ -1,0 +1,23 @@
+{
+  "id": "V20261209b",
+  "slugs": [],
+  "caption": "Taqdimot buyurtma qiling 📊\n\nTarix, kimyo, geografiya, iqtisodiyot va boshqa fanlardan namunalar. Slaydlar matni yozilgan holda tayyorlanadi. Botga kiring, narxlarni ko‘ring va buyurtma bering.\n\nTelegramda qidiring: @TaqdimotKerakBot\n\n#taqdimot #prezentatsiya #slayd #talaba #oqituvchi #uzbekistan",
+  "hero_ms": 300,
+  "music": {
+    "name": "bed_V20261209b",
+    "style": "calm",
+    "bpm": 72,
+    "root": 60,
+    "scale": "major",
+    "seconds": 21,
+    "seed": 9137
+  },
+  "concept": {
+    "product": "taqdimot",
+    "title": "Slayd lentalari",
+    "hook": "Birinchi kadrdanoq tun-ko‘k fonda to‘rtta qiya lentada ko‘plab haqiqiy slaydlar suzadi, oltin tanlov ramkasi bittasida turibdi; ostida juda katta \"Taqdimot / buyurtma / qiling\" (Bricolage Grotesque 800, \"Taqdimot\" oltin). 0,9 s da ramka slaydni lentadan ko‘tarib, to‘g‘rilab, katta o‘qiladigan qilib ushlaydi — qolish uchun sabab",
+    "format": "Slayd lentalari: qarama-qarshi yo‘nalishda suzuvchi to‘rt qiya lenta (36 slayd, olti deka); oltin ramka lentalar bo‘ylab yurib, beshta slaydni navbat bilan ko‘tarib ko‘rsatadi (suv/02, jahon/03, atom/02, healthy/03, marketing/01), har birini joyiga qaytaradi; oxirgisi yakunda tepada qoladi",
+    "why": "Dispetcher topshirig‘i: 208b \"Slayd devori\" (ko‘p slayd birdan) 77,2% yo‘qotish va 3,8 s o‘rtacha tomosha bilan 7b \"Ertaga\" dan keyingi eng yaxshi natija berdi, lekin bitta post — xulosa emas. Bugun shu yo‘nalishni boshqa video bilan bir marta qayta sinash: boshqa dekalar, joylashuv, palitra, shrift va musiqa. Mezon: ≤ 80% va ≥ 3 s — qo‘llab-quvvatlanadi; ≥ 85% — kechagi tasodif.",
+    "differs": "Format (qiya harakatlanuvchi lentalar va slaydni lentadan ko‘tarish — yangi; 208b da tekis 4×4 devor va kamera), ko‘rinish (tun-ko‘k, oltin chang, lenta izlari; 208b och tuman-firuza kanvas), palitra (tun-ko‘k + oltin + iliq oq), shrift (Bricolage Grotesque 800 — taqdimotda birinchi marta), matn harakati (qatorlar kichikdan kattalashib paydo bo‘ladi, pastga cho‘kib ketadi), musiqa (calm C-major 72 bpm, root 60, seed 9137), tovush (lift.wav ko‘tarishlarda), ovoz yo‘q, dekalar (suv, jahon, atom, healthy, quyosh, marketing; 208b da pvid, biznes, islom)"
+  }
+}

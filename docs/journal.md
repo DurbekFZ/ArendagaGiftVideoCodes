@@ -2836,3 +2836,47 @@ Matn harakati: plita yoriladi va sinadi, yangisi tepadan tushadi. Musiqa: `calm`
 ovoz 0,28. Tovush: yangi iceslab.wav (`pipeline/audio.py`, siqilgan qor-muzning bo‘g‘iq sinishi, chertish va jaranglashsiz) 4 marta past,
 silk.wav 1 marta (bot). Ovoz: yo‘q. Keyingi video uchun: muz/parchalar, to‘q yashil + malina, Space Grotesk, "plita sinadi" almashuvini
 darhol takrorlamang.
+
+## 2026-12-09 — V20261209b "Slayd lentalari" (@TaqdimotKerakBot, o‘n to‘rtinchi video)
+
+**Bashorat (qurishdan oldin yozildi).** Bu — 208b "Slayd devori" yo‘nalishining bitta qayta sinovi, boshqa video sifatida: birinchi kadrdanoq
+ko‘p slayd birdan ko‘rinadi, tanlov ular bo‘ylab yurib o‘qiladigan slaydlarda to‘xtaydi. Boshqa dekalar (suv, jahon, atom, healthy, quyosh,
+marketing; pvid, biznes, islom yo‘q), boshqa joylashuv (tekis 4×4 to‘r emas — qiya harakatlanuvchi to‘rt lenta), boshqa palitra, shrift va
+musiqa. O‘tish mezoni: birinchi 3 soniyada yo‘qotish **80% yoki past** va o‘rtacha tomosha **3 s yoki ko‘p** bo‘lsa — "ko‘p slayd birdan"
+yo‘nalishi qo‘llab-quvvatlanadi; **85% yoki yuqori** bo‘lsa — kechagi natija tasodif edi; 80–85% oralig‘i — aniqlanmagan.
+
+**Tahlil (dispetcher yangilagan o‘lchov; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** O‘n uch post, 101–115 ko‘rish, qamrov 72–93.
+208b "Slayd devori" 114 / qamrov 75 / o‘tkazib yuborish 77,2% / o‘rtacha 3,8 s, 1 like, 1 ulashish (7 va 22 soatlik o‘lchovlarda barqaror) —
+202b "Ertaga" (72,4%, 3,4 s; qayta sinovlarda tasodif chiqqan) dan keyingi eng yaxshisi va boshqa so‘nggi postlardan (1,8–2,6 s) ikki baravar
+uzoq tomosha. Qolgan o‘n ikkidan o‘n biri 80–94% ni yo‘qotgan: 207b 87,4% / 1,8 s, 206b 91,6%, 205b 80,8%, 204b 84,7%, 203b 81,8% (1 saqlash).
+126b "Uch qadam" 6,7 s o‘rtacha, lekin 90,2% o‘tkazib yuborish — kam sonli uzoq tomoshachi. Izoh yo‘q; ulashishlar (128b ×2, 129b, 207b, 208b)
+hammasi bir videoda bir nechta deka/slayd ko‘rsatilgan postlarda. Obunachi 7 (o‘zgarmagan). Bitta post xulosa emas — shuning uchun bugungi
+video o‘sha yo‘nalishni boshqa ko‘rinishda bir marta qayta sinaydi (bashorat yuqorida). Navbat bo‘sh edi.
+
+**G‘oya.** Slayd lentalari. Tun-ko‘k fon (#13224a → #0c1636 → #060b1e), sekin suzuvchi oltin va oq chang, yuqorida xira oltin nur. Yuqori
+yarmida −12° qiyalikdagi to‘rt lenta (har birida 9 ta slayd, 420×236), qo‘shni lentalar qarama-qarshi yo‘nalishda suzadi; lentalar y ≈ 850–990
+oralig‘ida fonga singib yo‘qoladi. 36 slayd: suv 01–04, jahon 01–10, atom 01–04, healthy 01–05, 07–11 (06 yo‘q), quyosh 01–04, marketing 01–04.
+0-kadr: lentalar to‘la slayd, oltin tanlov ramkasi (burchak nuqtalari bilan, slayd tashqarisida) suv/02 da turibdi; ostida "Taqdimot /
+buyurtma / qiling" (Bricolage Grotesque 800, 156 px, "Taqdimot" oltin). 0,9 s ramka slaydni lentadan ko‘tarib, to‘g‘rilab 960×540 qilib
+(y 278–818) ushlaydi, lentalar xiralashib deyarli to‘xtaydi, bo‘sh joyida oltin uzuq-uzuq chiziq qoladi; ~1,9 s ushlab, joyiga qaytaradi,
+ramka lentalar bo‘ylab keyingisiga yuradi. To‘xtashlar: suv/02, jahon/03, atom/02, healthy/03, marketing/01 (oxirgisi yakunda tepada qoladi).
+4,7 s "Matni / yozilgan / slaydlar"; 9,3 s "Narxlarni / botda / ko‘ring" (146 px, o‘rta qator oltin). 13,5 s oltin kartada "@TaqdimotKerakBot"
+(Manrope 800, 70 px), 14,2 s "Telegramda / qidiring" (134 px). 19,5 s, ovozsiz. Muqova — 0-kadr (lentalar + ramka + taklif).
+"haqiqiy" yo‘q; narx, muddat, tezlik, kafolat, "bepul", "Mavzuni botga yozing", "ertaga" yo‘q. pvid, biznes, islom, chatgpt, gemini
+ishlatilmadi. quyosh/03 ("≈ 8 daqiqa") va marketing/02 ("Narx") faqat lentada o‘tadi, ularda to‘xtalmaydi — vaqt yoki narx va’dasidek
+o‘qilmasin. Birinchi renderdan keyin: muqova ushlangan slayd o‘rniga 0-kadrga o‘zgartirildi (sinov — "ko‘p slayd birdan"), bot kartasi
+64 → 70 px.
+
+**O‘qish tezligi.** Ochilish (3 so‘z) 0–4,3 s; A (3 so‘z) ~5,0–8,7 s (3,7 s); B (3 so‘z) ~9,5–12,9 s (3,4 s); yakun ~13,6–19,5 s,
+"Telegramda qidiring" ~14,5–19,5 s (5,0 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 4 so‘z. Matn x 70–~830, y 1010–~1480. Ushlangan
+slayd x 60–1020, y 278–818. Sandbox renderida buzilgan kadr ko‘rinmadi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: qiya suzuvchi slayd lentalari, oltin ramka slaydni ko‘tarib ko‘rsatadi (yangi). Ko‘rinish:
+tun-ko‘k, chang, lenta izlari. Palitra: fon — tun-ko‘k (quyosh/jahon muqovalari); urg‘u — oltin #f5c451 (quyosh raqamlari, ko‘kka
+komplementar); neytral — iliq oq #f6f3ea va siyoh #0a1230; qo‘shimcha rang yo‘q. Shrift: Bricolage Grotesque 800 (taqdimotda birinchi
+marta) + Manrope 800. Matn harakati: qatorlar 0,88 dan kattalashib paydo bo‘ladi, blok pastga cho‘kib so‘nadi. Musiqa: `calm`, 72 bpm,
+C-major (root 60), seed 9137, `bed_V20261209b`, ovoz 0,26. Tovush: lift.wav 5 marta past (ko‘tarishlarda). Ovoz: yo‘q. Keyingi taqdimot
+videosi uchun: lentalar, tun-ko‘k + oltin, Bricolage ni takrorlamang.
+
+**Nimani kuzatish kerak.** Mezon yuqorida: ≤ 80% va ≥ 3 s — "ko‘p slayd birdan" qo‘llab-quvvatlanadi; ≥ 85% — 208b tasodif. Ulashish
+yoki saqlash bo‘lsa — qo‘shimcha belgi.
