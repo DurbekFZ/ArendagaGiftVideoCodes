@@ -2509,5 +2509,29 @@
    "differs": "Format (shaxmat yurishi, gift piyodani oladi — yangi), ko‘rinish (tungi shaxmat klubi: perspektivadagi doska, movut, chiroq nuri, chang; oxirgi beshtada muz, to‘qima sharf, qog‘oz dengiz, eshikchalar, parashyut), palitra (to‘q o‘rmon-yashil movut + guruch-oltin + fil suyagi + yashil-qora siyoh; oxirgi beshtada shamrock/malina, karamel/firuza, dengiz/amber, rosewood/yalpiz, shalfey/mandarin), shrift (Bodoni Moda 900/700 — gift videolarida 18-noyabrdan beri birinchi), matn harakati (rookdek to‘g‘ri chiziqli kirish va keskin to‘xtash), musiqa (calm Eb-major 62 bpm, seed 5281), tovush (yangi rookslide.wav), ovoz yo‘q"
   },
   "measured_at": "2026-12-10T05:30:17+00:00"
+ },
+ {
+  "name": "20261210-1032-V20261210a",
+  "published_at": "2026-12-10T05:34:40+00:00",
+  "style": "custom",
+  "hook": "V20261210a",
+  "gifts": [
+   "vicecream-388840"
+  ],
+  "slot_hour": 10,
+  "seconds": 19.52,
+  "media_id": "17995637285858159",
+  "permalink": "https://www.instagram.com/reel/DgwaeMyBKq5/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261210a",
+  "concept": {
+   "title": "Gilos",
+   "hook": "Birinchi kadr — quyoshli lemongrass muzqaymoq peshtaxtasi. Tepada gilos-qizil yorliq \"TELEGRAM NFT SOVG‘A IJARASI\", \"Kuniga\" va ulkan \"750 so‘m\" (Lilita One). Pastda katta ko‘k Vice Cream paketi, ustida tushib kelayotgan katta gilos; 0,13 s da gilos paketga uriladi, paket siqilib yoriladi (giftning o‘z animatsiyasi), gilos o‘ngga sakrab, 1,1 s da vanilli muzqaymoq ustiga qo‘nadi",
+   "format": "Bitta jismoniy gag: giftning Cherry belgisi — muzqaymoq ustidagi gilos. Gilos paketni yoradi va muzqaymoq ustiga qo‘nadi, keyin har yangi blok kelganda bir sakraydi. Matn yumshoq muzqaymoqdek siqilib kiradi va pastga erib chiqadi. Ketma-ket: narx → Vice Cream, Cherry belgisi atigi 0,4% → ijara muddati 3–30 kun, profilingizda turadi → narx, bot, havola",
+   "why": "Eng past o‘tkazib yuborishli to‘rt gift postidan uchtasi (Rook yurishi 33,2%, Radar 38,2%, Muz ichida 41,7%) birinchi ikki soniyada gift bilan voqea bilan ochilgan, eng yaxshisi butun sahnani giftning o‘z atributidan qurgan (Parashyut 50% — oddiy, shuning uchun bu ishora, qoida emas). Bu safar ham sahna giftning belgisidan (Cherry) quriladi va gift 0,13 s da jismoniy voqeaga kiradi. Vice Cream #388840 hali hech qachon ko‘rsatilmagan.",
+   "differs": "Format (gilos tushib paketni yoradi va ustiga qo‘nadi — yangi), ko‘rinish (yorug‘ quyoshli lemongrass peshtaxta, chiziqli soyabon cheti, sepilmalar; oxirgi beshtada tungi shaxmat, muz, to‘qima, qog‘oz dengiz, eshikchalar), palitra (lemongrass + gilos-qizil + vanil krem + zaytun siyoh; oxirgi beshtada o‘rmon-yashil/oltin, shamrock/malina, karamel/firuza, dengiz/amber, rosewood/yalpiz), shrift (Lilita One — gift videolarida 4-dekabrdan beri birinchi), matn harakati (muzqaymoqdek siqilib kirish, erib chiqish), musiqa (calm Bb-major 68 bpm, seed 3719), tovush (yangi cherryplop.wav), ovoz yo‘q"
+  }
  }
 ]
