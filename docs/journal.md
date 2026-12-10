@@ -2924,3 +2924,60 @@ katakli doska, tekis piyoda. Palitra: fon — to‘q o‘rmon-yashil movut (#244
 Eb-major (root 51), seed 5281, `bed_V20261209c`, ovoz 0,28. Tovush: yangi rookslide.wav (`pipeline/audio.py`, movut ostli donaning yog‘och doskada
 sirpanishi va bo‘g‘iq taqillashi, chertish va jaranglashsiz) 1 marta, silk.wav 4 marta past (bloklar, bot). Ovoz: yo‘q. Keyingi video uchun:
 shaxmat/doska, to‘q yashil + oltin, Bodoni, "rookdek kirish" harakatini darhol takrorlamang.
+
+## 2026-12-10 — V20261210a "Gilos"
+
+**Tahlil (2026-12-10 ~05:20 UTC o‘lchovi; Stars posti 118c, o‘chirilganlar va taqdimot postlari solishtirilmadi; 05a "Neon" 2 ko‘rish —
+tarqatilmagan, sababi noma’lum, solishtirilmadi; `metrics_error` yo‘q).** 09c "Rook yurishi" (Whip Cupcake #40503, kechki slot, ~15 soat) 448 ko‘rish,
+qamrov 372, o‘tkazib yuborish 33,2% (gift postlari ichida 18f dan beri eng past), o‘rtacha 6,7 s, 3 like, 2 saqlash — odatdagidan ~3 baravar ko‘p
+qamrov va 29a "To‘lqin" (~1 200 ko‘rish) dan beri eng ko‘p saqlash. 09a "Muz ichida" 129 / 41,7% / 5,2 s, 1 ulashish; 06c "Radar" 159 / 38,2% /
+6,7 s; 07a "Parashyut" 117 / 50% / 5,3 s; 08c "To‘qima" 143 / 61,2%; 08a 132 / 48,6%; 07c 106 / 46,4%. Obunachi 7 (o‘zgarmagan), izoh yo‘q.
+**Yo‘nalish (endi kuchliroq ishora, hali qonun emas, to‘rt holat):** so‘nggi ikki haftadagi eng past uchta o‘tkazib yuborish (Rook 33,2%, Radar 38,2%,
+Muz ichida 41,7%) birinchi ikki soniyada gift bilan jismoniy voqea bilan ochilgan; eng yaxshisi butun sahnani giftning o‘z atributidan (Rook belgisi)
+qurgan. Parashyut ham voqea bilan ochilgan, lekin oddiy (50%) — demak voqeaning o‘zi yetmaydi; farq, ehtimol, voqea giftning o‘zidan kelib
+chiqishi va aniq, bir qarashda tushunarli bo‘lishida (taxmin).
+**09c ning birinchi ikki soniyasi:** 0-kadrda taklif to‘liq ("TELEGRAM NFT SOVG‘A IJARASI / Kuniga 750 so‘m"), gift katta, oldidagi katak oltin
+pulslaydi va unda piyoda turibdi (nimadir bo‘lishi aniq); 0,4 s da kekscha oldinga sirpanadi, 0,5 s da piyodani uradi, 0,9 s da to‘xtab o‘z
+animatsiyasini o‘ynaydi. Muqova — 0-kadr (piyoda bilan). Caption: "Whip Cupcake — Telegram NFT sovg‘a, ijaraga ♟️🧁", narx, muddat, belgi, bot.
+**"To‘lqin" bilan umumiy jihatlar (taxmin):** (1) ikkalasida gift 0,3–0,5 s da katta, o‘ziga xos jismoniy harakatga kiradi (dengiz ko‘tariladi /
+rook yurishi), (2) sahna giftning o‘z atributi yoki tabiatidan (sörf taxtasi — to‘lqin; Rook — shaxmat), (3) gift fondan keskin ajralgan, bezak kam,
+(4) caption gift nomi bilan boshlanadi. Farqlari: slot (ertalab / kechqurun), palitra (yorug‘ / to‘q). Ikki post — xulosa emas.
+
+**Gift tanlovi.** **Vice Cream #388840** — katalogda yangi, hech qachon ko‘rsatilmagan (available). Vanilla modeli 2%, Lemongrass foni 1,5%,
+Cherry belgisi 0,4%; kuniga 750 so‘m (katalogdan; chegirmalar 0/3/5/7%). Belgi nomi — gilos: "muzqaymoq ustidagi gilos" aniq kichik sahna.
+Hex Pot (Scarecrow), Pool Float (Beanie) va Instant Ramen (Hedgehog) ham ko‘rib chiqildi; giloschalik aniq jismoniy sahna bermadi.
+
+**Gift haqida muhim.** Vice Cream #388840 Lottie: 180 kadrlik sikl (60 fps): 0–60 ko‘k paket (biroz qiyshiq turadi, 48–60 da kichrayib siqiladi),
+62–72 yorilish, 78–106 muzqaymoq chayqalib markazga keladi, 108–114 to‘g‘ri, butun, tomoshabinga qaragan (videoda 110 ushlanadi), 120+ kichrayib,
+132–174 qayta o‘raladi. 110-pozada qopqoq (sharik) tepasi qutining (0,475; 0,234) nuqtasida, konus tagi 0,75 da. Muqovada `{...gift, ip: 110}`.
+
+**G‘oya.** Gilos — quyoshli muzqaymoq peshtaxtasi. Lemongrass gradient fon, tepada (faqat hisob paneli ostida) krem-lemongrass chiziqli soyabon cheti,
+gift orqasida yumshoq krem nur, chetlarda sekin sepilmalar, pastda zaytun peshtaxta (y 1492 dan). 0-kadr: gilos-qizil pill "TELEGRAM NFT SOVG‘A
+IJARASI", "Kuniga", gilos-qizil "750" (siyoh soyali stiker) + "so‘m" (Lilita One 220 px); pastda katta ko‘k paket (quti 1100, markaz 497,1225),
+ustida tushib kelayotgan katta gilos (r 72) tezlik chiziqlari bilan. 0,13 s da gilos paketga uriladi, paket siqiladi, 0,3–0,5 s da yoriladi
+(giftning o‘z animatsiyasi, foil.wav), gilos o‘ngga yuqoriga sakraydi (matndan pastda) va 1,1 s da vanilli sharik ustiga qo‘nadi (yangi
+cherryplop.wav), konus biroz siqiladi. Keyin gilos har yangi blokda bir kichik sakraydi. 4,7 s pill "VICE CREAM" / "Cherry belgisi" / "atigi 0,4%";
+9,4 s pill "IJARA MUDDATI" / "3–30 kun" / "Profilingizda turadi"; 14,1 s "Kuniga 750 so‘m" (bir qatorda), 15,1 s @ArendagaGiftBot (krem pill),
+16,2 s "↑ Havola profilda" (gilos-qizil). 19,5 s, ovozsiz. Muqova: sharik ustida gilos + ochilish matni.
+Birinchi renderdan keyin: yakunda havola gilos bandiga tegardi — yakun bloki bir qatorga yig‘ildi, bot y 476 ga ko‘tarildi; sakrash balandligi
+120 → 45 px ("0,4%" ga yaqinlashmasligi uchun), "0,4%" 200 → 180 px; 0-kadrda gilos bandi va tezlik chiziqlari "so‘m" ga tegardi — gilos
+(600,786) ga tushirildi, bandi o‘ngga qaratildi, chiziqlar qisqartirildi.
+
+**O‘qish tezligi.** Ochilish (7 so‘z) 0–4,1 s; A (6 so‘z) ~5,0–8,8 s (3,8 s); B (6 so‘z) ~9,7–13,5 s (3,8 s); narx ~14,4–19,5 s (5,1 s), bot 15,3 s dan
+(4,2 s), havola 16,5 s dan (3,0 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 7 so‘z. Matn x 72–~920, y 250–~720 (o‘ng tugmalar zonasidan yuqorida);
+gift x ~260–750, y ~800–1500; pastki 380 px da faqat peshtaxta. Sandbox renderida buzilgan Lottie kadri ko‘rinmadi.
+
+**Bashorat (natijadan oldin).** Ko‘rishlar 130–250 (Rook qamrovi takrorlanishi kafolat emas — u qisman tasodif bo‘lishi mumkin), o‘tkazib yuborish
+36–42%, o‘rtacha 5,5–6,5 s. 40% dan past bo‘lsa — "atributdan qurilgan sahna + 0,5 s ichida jismoniy voqea" ga beshinchi tasdiq; 48% dan yuqori
+bo‘lsa — Parashyut kabi, demak ochilishdagi voqea yetarli emas, boshqa omil (slot, to‘q fon, oila) muhimroq. Ertalabki slotda chiqsa, slot farqini
+hisobga oling (ertalabkilar odatda yomonroq).
+
+**Tanlovlar (takrorlamaslik uchun).** Format: gilos tushib paketni yoradi va muzqaymoq ustiga qo‘nadi, keyin bloklarda sakraydi (yangi). Tartib:
+matn tepada x = 72, gift pastda x ≈ 470 peshtaxtada. Ko‘rinish: yorug‘ quyoshli peshtaxta, chiziqli soyabon cheti, sepilmalar, krem nur. Palitra:
+fon — lemongrass (#dce393 / #c5cd6c / #a6b44f, giftning foni) va zaytun peshtaxta (#5f6d22 / #4b5718); urg‘u — gilos-qizil #d42136 (yashilga
+komplementar, giftning belgisi); neytral — vanil krem #fff6df va zaytun siyoh #262c0c; qo‘shimcha rang yo‘q (ko‘k faqat paketda). Shrift: Lilita One
+(gift videolarida 4-dekabrdan beri birinchi) + Manrope 800; raqamlar siyoh soyali stiker. Matn harakati: yumshoq muzqaymoqdek siqilib kirish
+(pastki-chap burchakdan prujina), pastga erib chiqish. Musiqa: `calm`, 68 bpm, Bb-major (root 58), seed 3719, `bed_V20261210a`, ovoz 0,27.
+Tovush: foil.wav 1 marta (yorilish), yangi cherryplop.wav (`pipeline/audio.py`: gilosning yumshoq sharikka tushishi — bo‘g‘iq dumaloq "plop",
+chertish va jaranglashsiz) 1 marta + 3 marta past (sakrashlar). Ovoz: yo‘q. Keyingi video uchun: lemongrass + gilos-qizil, soyabon cheti,
+Lilita One, "siqilib kirish / erib chiqish" ni darhol takrorlamang.

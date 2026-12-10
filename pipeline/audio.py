@@ -912,6 +912,16 @@ def rookslide():
     save("rookslide.wav", lowpass((hush + thock + wood) * np.minimum(1, x / 0.03), 1400))
 
 
+def cherryplop():
+    """A cherry dropped onto a soft scoop of ice cream: a small, muffled, rounded plop with a hint of soft squish,
+    no click, tone or ring (about 0.3 s)."""
+    x = t(0.3)
+    body = np.sin(2 * np.pi * np.cumsum(95 + 120 * np.exp(-x * 45)) / SR) * np.exp(-x * 24)
+    noise = rng.standard_normal(len(x))
+    squish = (lowpass(noise, 1300) - lowpass(noise, 300)) * np.minimum(1, x / 0.01) * np.exp(-x * 38) * 0.3
+    save("cherryplop.wav", lowpass((body + squish) * np.minimum(1, x / 0.004), 1800))
+
+
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     # A minor / F / C / G flavours, voiced as MIDI notes.
@@ -1080,6 +1090,8 @@ def ensure():
         iceslab()
     if not (OUT / "rookslide.wav").exists():
         rookslide()
+    if not (OUT / "cherryplop.wav").exists():
+        cherryplop()
 
 
 if __name__ == "__main__":
