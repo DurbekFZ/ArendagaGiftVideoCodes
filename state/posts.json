@@ -2545,5 +2545,28 @@
    "differs": "Format (gilos tushib paketni yoradi va ustiga qo‘nadi — yangi), ko‘rinish (yorug‘ quyoshli lemongrass peshtaxta, chiziqli soyabon cheti, sepilmalar; oxirgi beshtada tungi shaxmat, muz, to‘qima, qog‘oz dengiz, eshikchalar), palitra (lemongrass + gilos-qizil + vanil krem + zaytun siyoh; oxirgi beshtada o‘rmon-yashil/oltin, shamrock/malina, karamel/firuza, dengiz/amber, rosewood/yalpiz), shrift (Lilita One — gift videolarida 4-dekabrdan beri birinchi), matn harakati (muzqaymoqdek siqilib kirish, erib chiqish), musiqa (calm Bb-major 68 bpm, seed 3719), tovush (yangi cherryplop.wav), ovoz yo‘q"
   },
   "measured_at": "2026-12-10T07:25:39+00:00"
+ },
+ {
+  "name": "20261210-1227-V20261210b",
+  "published_at": "2026-12-10T07:29:57+00:00",
+  "style": "custom",
+  "hook": "V20261210b",
+  "gifts": [],
+  "slot_hour": 12,
+  "seconds": 19.52,
+  "media_id": "18479688589189423",
+  "permalink": "https://www.instagram.com/reel/DgwnqnJzDM9/",
+  "metrics": null,
+  "score": null,
+  "comments": [],
+  "queue_id": "V20261210b",
+  "concept": {
+   "product": "taqdimot",
+   "title": "Boshidan oxirigacha",
+   "hook": "Birinchi kadr — tiniq moviy fonda suv dekasining muqova slaydi (suv/01) katta va o‘qiladigan, ostida dekaning to‘rtta slaydi kichik tasma bo‘lib turibdi (1-si qahrabo ramkada); pastda \"Tayyor / taqdimot\" (Unbounded 700) va qahrabo plashkada \"Buyurtma qiling\". Qolish uchun sabab: bitta butun taqdimotning qolgan uchta slaydi navbat kutmoqda",
+   "format": "Bitta taqdimotni boshidan oxirigacha ko‘rsatish: suv 01 → 02 → 03 → 04, har slayd ~4 s katta ushlanadi; almashishda keyingi miniatyura tasmadan ko‘tarilib katta joyga o‘sadi, joriy slayd o‘z joyiga kichrayib qaytadi; tasma ostida qahrabo taraqqiyot chizig‘i; yakunda xulosa slaydi tepada qoladi",
+   "why": "Dispetcher: o‘n to‘rt taqdimot postidan o‘n ikkitasi birinchi 3 soniyada 80–94% ni yo‘qotdi, ochilish qanday bo‘lmasin (xizmat, slayd, vaziyat, muddat, harakat, ko‘p slayd); 209b \"Slayd lentalari\" 88,8% / 2,1 s — 208b ning 76,5% i tasodif edi. Ochilish mikro-sinovlari tugadi. Maqsad — taqdimot kerak bo‘lgan talaba yoki o‘qituvchi uchun aniq va chiroyli reklama: bitta tayyor ish to‘liq, har slayd o‘qiladigan darajada katta va uzoq.",
+   "differs": "Format (bitta dekaning to‘liq ketma-ket ko‘rinishi miniatyura tasmasi bilan — noyabrdan beri yo‘q; oxirgi beshtada orbita, teginish, proyektor, devor, lentalar), ko‘rinish (tiniq moviy suv, sekin to‘lqin halqalari; oldingilarida binafsha tun, o‘rmon yashili, espresso xona, tuman-firuza kanvas, tun-ko‘k), palitra (moviy + qahrabo + oq), shrift (Unbounded 700 + Manrope), matn harakati (pastdan ko‘tarilib kirish, yuqoriga xiralashib chiqish), musiqa (calm E♭-major 66 bpm, root 51, seed 5408), tovush (depthswell.wav almashishlarda), ovoz yo‘q, deka (faqat suv, to‘rt slaydi to‘liq)"
+  }
  }
 ]
