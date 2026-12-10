@@ -2981,3 +2981,40 @@ komplementar, giftning belgisi); neytral — vanil krem #fff6df va zaytun siyoh 
 Tovush: foil.wav 1 marta (yorilish), yangi cherryplop.wav (`pipeline/audio.py`: gilosning yumshoq sharikka tushishi — bo‘g‘iq dumaloq "plop",
 chertish va jaranglashsiz) 1 marta + 3 marta past (sakrashlar). Ovoz: yo‘q. Keyingi video uchun: lemongrass + gilos-qizil, soyabon cheti,
 Lilita One, "siqilib kirish / erib chiqish" ni darhol takrorlamang.
+
+## 2026-12-10 — V20261210b "Boshidan oxirigacha" (@TaqdimotKerakBot, o‘n beshinchi video)
+
+**Tahlil (dispetcher yangilagan o‘lchov; faqat taqdimot postlari o‘zaro; `metrics_error` yo‘q).** O‘n to‘rt post, 101–115 ko‘rish, qamrov 72–94.
+209b "Slayd lentalari" 114 / qamrov 80 / o‘tkazib yuborish **88,8%** / o‘rtacha 2,1 s — o‘z mezoni bo‘yicha (≥ 85%) 208b "Slayd devori" ning
+76,5% / 3,8 s natijasi tasodif bo‘lgan. 209b 3 like va bitta izoh ("❤️❤️👏") oldi — taqdimot postlari ichida eng ko‘p, lekin bu ushlab qolishni
+o‘zgartirmadi. **Ochiq qayd: o‘n to‘rt postdan o‘n ikkitasi birinchi 3 soniyada 80–94% ni yo‘qotdi, ochilish qanday bo‘lmasin (xizmat, slayd,
+vaziyat, muddat, harakat, katta so‘zlar, ko‘p slayd). Ochilish mikro-sinovlari tugadi.** Taxmin (isbot emas): Instagram bu sahifani talabalarga
+emas, NFT sovg‘alariga qiziquvchilarga ko‘rsatadi; egasiga alohida sahifa ochish tavsiya qilingan, javob yo‘q. Ulashishlar jami 5 (128b ×2, 129b,
+207b, 208b), saqlash 2, obunachi 7 (o‘zgarmagan). Navbat bo‘sh edi. Bugungi maqsad — taqdimot kerak bo‘lgan talaba yoki o‘qituvchi uchun aniq,
+chiroyli reklama, vaqt bosimi so‘zlarisiz.
+
+**G‘oya.** Bitta taqdimot boshidan oxirigacha: suv dekasi ("Suvning tabiatda aylanishi", 4 slayd) tartib bilan 01 → 02 → 03 → 04, har biri ~4 s
+katta (1000×562, y 236–798) va o‘qiladigan. Ostida dekaning to‘rt miniaturasidan tasma (186×105, x 70–868, y 836) raqamli doirachalar bilan,
+joriysi qahrabo ramkada, ostida qahrabo taraqqiyot chizig‘i 1/4 dan 4/4 gacha to‘ladi. Almashishda (4,1 s, 8,5 s, 12,7 s) keyingi miniatura
+tasmadan ko‘tarilib katta joyga o‘sadi, joriy slayd o‘z joyiga kichrayib qaytadi (16 kadr). Fon: tiniq moviy suv gradienti, slayd ortidan sekin
+tarqaluvchi to‘lqin halqalari. 0-kadr: suv/01 katta, "Tayyor / taqdimot" (Unbounded 700, 124 px), qahrabo plashkada "Buyurtma qiling" (Manrope
+800). 4,9 s "Matni bilan, / muqovadan / xulosagacha" (92 px, birinchi qator qahrabo); 9,3 s "Narxlarni / botda / ko‘ring" (112 px); 13,5 s oq
+kartada "@TaqdimotKerakBot" (Manrope 800, 72 px, @ to‘q qahrabo), 14,3 s "Telegramda / qidiring" (112 px). Yakunda xulosa slaydi ("E’tiboringiz
+uchun rahmat!") tepada qoladi. 19,5 s, ovozsiz. Muqova — ochilish kadri. "haqiqiy" yo‘q; narx, muddat, tezlik, kafolat, "bepul", "Mavzuni
+botga yozing", "ertaga" yo‘q; boshqa deka ishlatilmadi. Birinchi renderdan keyin: A blokining to‘liq ko‘rinishi 2,5 s edi (4 so‘zga 2,8 s kerak) —
+3,1 s ga uzaytirildi; miniaturalardagi raqam doirachalari kichraytirildi (sarlavhalarni kamroq yopsin).
+
+**O‘qish tezligi.** Ochilish (4 so‘z) 0–3,9 s; A (4 so‘z) ~5,1–8,3 s (3,1 s); B (3 so‘z) ~9,5–12,5 s (3,0 s); yakun ~13,7–19,5 s, "Telegramda
+qidiring" ~14,5–19,5 s (5,0 s). Bir soniyada ikki yangi blok yo‘q, ekranda ≤ 4 so‘z (miniatura raqamlaridan tashqari). Matn x 70–~870,
+y 1000–~1430. Sandbox renderida buzilgan kadr ko‘rinmadi.
+
+**Tanlovlar (takrorlamaslik uchun).** Format: bitta dekani to‘liq ketma-ket ko‘rsatish, miniatura tasmasi + taraqqiyot chizig‘i, miniatura
+katta joyga o‘sadi (yangi). Ko‘rinish: tiniq moviy suv, to‘lqin halqalari. Palitra: fon — seruley moviy (#2384c8 → #1868a8 → #0f4c84, suv
+muqovasi); urg‘u — qahrabo #ffb03a (dekaning 1-bosqich doirasi, moviyga komplementar); neytral — oq va dengiz siyohi #0b2f52; qo‘shimcha rang
+yo‘q. Shrift: Unbounded 700 (taqdimotda 202b dan beri) + Manrope 800. Matn harakati: qatorlar pastdan ko‘tariladi, blok yuqoriga xiralashib
+chiqadi. Musiqa: `calm`, 66 bpm, E♭-major (root 51), seed 5408, `bed_V20261210b`, ovoz 0,26. Tovush: depthswell.wav 3 marta juda past
+(almashishlarda). Ovoz: yo‘q. Deka: suv 01/02/03/04. Keyingi taqdimot videosi uchun: moviy + qahrabo, miniatura tasmasi, Unbounded, suv
+dekasini darhol takrorlamang.
+
+**Nimani kuzatish kerak.** Bu sinov emas. Ko‘rishlar 100–115 da, o‘tkazib yuborish 80–94% da qolishi kutiladi. Ulashish, saqlash yoki izoh
+bo‘lsa — bitta to‘liq namunani ko‘rsatish foydali bo‘lgani belgisi.

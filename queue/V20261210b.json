@@ -1,0 +1,23 @@
+{
+  "id": "V20261210b",
+  "slugs": [],
+  "caption": "Tayyor taqdimot buyurtma qiling 📊\n\nNamuna: «Suvning tabiatda aylanishi» — muqovadan xulosagacha, har slaydi matni bilan. Botga kiring, narxlarni ko‘ring va buyurtma bering.\n\nTelegramda qidiring: @TaqdimotKerakBot\n\n#taqdimot #prezentatsiya #slayd #talaba #oqituvchi #uzbekistan",
+  "hero_ms": 300,
+  "music": {
+    "name": "bed_V20261210b",
+    "style": "calm",
+    "bpm": 66,
+    "root": 51,
+    "scale": "major",
+    "seconds": 21,
+    "seed": 5408
+  },
+  "concept": {
+    "product": "taqdimot",
+    "title": "Boshidan oxirigacha",
+    "hook": "Birinchi kadr — tiniq moviy fonda suv dekasining muqova slaydi (suv/01) katta va o‘qiladigan, ostida dekaning to‘rtta slaydi kichik tasma bo‘lib turibdi (1-si qahrabo ramkada); pastda \"Tayyor / taqdimot\" (Unbounded 700) va qahrabo plashkada \"Buyurtma qiling\". Qolish uchun sabab: bitta butun taqdimotning qolgan uchta slaydi navbat kutmoqda",
+    "format": "Bitta taqdimotni boshidan oxirigacha ko‘rsatish: suv 01 → 02 → 03 → 04, har slayd ~4 s katta ushlanadi; almashishda keyingi miniatyura tasmadan ko‘tarilib katta joyga o‘sadi, joriy slayd o‘z joyiga kichrayib qaytadi; tasma ostida qahrabo taraqqiyot chizig‘i; yakunda xulosa slaydi tepada qoladi",
+    "why": "Dispetcher: o‘n to‘rt taqdimot postidan o‘n ikkitasi birinchi 3 soniyada 80–94% ni yo‘qotdi, ochilish qanday bo‘lmasin (xizmat, slayd, vaziyat, muddat, harakat, ko‘p slayd); 209b \"Slayd lentalari\" 88,8% / 2,1 s — 208b ning 76,5% i tasodif edi. Ochilish mikro-sinovlari tugadi. Maqsad — taqdimot kerak bo‘lgan talaba yoki o‘qituvchi uchun aniq va chiroyli reklama: bitta tayyor ish to‘liq, har slayd o‘qiladigan darajada katta va uzoq.",
+    "differs": "Format (bitta dekaning to‘liq ketma-ket ko‘rinishi miniatyura tasmasi bilan — noyabrdan beri yo‘q; oxirgi beshtada orbita, teginish, proyektor, devor, lentalar), ko‘rinish (tiniq moviy suv, sekin to‘lqin halqalari; oldingilarida binafsha tun, o‘rmon yashili, espresso xona, tuman-firuza kanvas, tun-ko‘k), palitra (moviy + qahrabo + oq), shrift (Unbounded 700 + Manrope), matn harakati (pastdan ko‘tarilib kirish, yuqoriga xiralashib chiqish), musiqa (calm E♭-major 66 bpm, root 51, seed 5408), tovush (depthswell.wav almashishlarda), ovoz yo‘q, deka (faqat suv, to‘rt slaydi to‘liq)"
+  }
+}
