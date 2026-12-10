@@ -1,0 +1,39 @@
+name: Delete published posts
+
+# Started by hand only. Deletes from Instagram every post recorded in state/posts.json
+# (the owner asked for the page to be cleared on 10 December 2026) and records the result.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type DELETE to remove every recorded post from Instagram'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+env:
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
+  IG_LOGIN: ${{ vars.IG_LOGIN || 'auto' }}
+
+jobs:
+  cleanup:
+    if: inputs.confirm == 'DELETE'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Delete and record
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "reels-bot@users.noreply.github.com"
+          python3 -m pipeline.cleanup
+          git add -A state
+          git diff --cached --quiet || (git commit -q -m "Record deleted posts" && git pull -q --rebase && git push -q)
